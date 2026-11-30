@@ -1,0 +1,6 @@
+source_id,file_name,url,landing_url
+DB101,fertilizer_registrations.json,https://data.moa.gov.tw/Service/OpenData/FromM/FertilizerData.aspx,https://data.moa.gov.tw/open_detail.aspx?id=035
+DB102,es303525x_si_001.xlsx,https://ndownloader.figshare.com/files/4065586,https://doi.org/10.1021/es303525x
+DB102,figshare_metadata.json,https://api.figshare.com/v2/articles/2423794,https://doi.org/10.1021/es303525x
+DB090,2025 Competent Authority Report GB and NI Annual Data.ods,https://s3.eu-west-1.amazonaws.com/data.defra.gov.uk/PRIF/2025+Competent+Authority+Report+GB+and+NI+Annual+Data.ods,https://www.data.gov.uk/dataset/5d5028ef-9918-4ab7-8755-81f3ad06f308/pesticide-residues-in-food
+DB103,Plant_dissipation_data_August_2017.xlsx,https://www.mdpi.com/2306-5729/2/3/28/s1,https://doi.org/10.3390/data2030028

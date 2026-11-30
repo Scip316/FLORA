@@ -1,9 +1,11 @@
 # Project FLORA
 
+Current research direction: investigate how growth inputs and mixtures from different products, residues, transformations and foods may affect human health, including the magnitude and conditions of harm. Manufacturer labels supply composition; online examples/videos may seed provisional rate/dilution/timing baselines. The [current T1 research/source policy](specifications/T1_FOOD_ASSESSMENT.md#12-current-research-direction-and-source-policy) governs provenance and separates exploratory hypotheses/estimates from measured findings.
+
 **Agricultural research and decision support**  
 *Agricultural research, food science and cultivation optimisation platform*
 
-This document defines FLORA's overall scope, shared knowledge and scientific requirements. Detailed pipeline requirements are in [T1 — Food Assessment and Product Substitution](T1_FOOD_ASSESSMENT.md) and [T2 — Crop Rotation Planning](T2_PLANT_PLANNING.md). Implementation order, progress and remaining tasks belong in [workflow and TODO](TODO.md).
+This document defines FLORA's overall scope, shared knowledge and scientific requirements. Detailed pipeline requirements are in [T1 — Food Assessment and Product Substitution](specifications/T1_FOOD_ASSESSMENT.md) and [T2 — Crop Rotation Planning](specifications/T2_PLANT_PLANNING.md). Implementation order, progress and remaining tasks belong in [workflow and TODO](TODO.md).
 
 ## 1 Project overview
 
@@ -19,7 +21,7 @@ The project originated from questions about natural radioactivity in bananas: wh
 - Recommend suitable crops, fertilisers and three-cycle planting plans.
 - Optimise costs, yield, resource reuse and other farming objectives.
 - Assess potential impacts of cultivation practices on produce composition, quality and safety.
-- Make T1's main application a comparison of farming choices: can the same farming outcome be achieved with lower documented risks to human health and acceptable trade-offs? Use supported findings to influence T2's choices.
+- Make T1's central investigation the potential human-health effects and extent of harm from growth chemicals, cross-product mixtures, residues and combined food exposure. Use supported findings to compare farming choices and inform T2, preserving effectiveness and other trade-offs.
 
 ### 1.3 Scope and components
 
@@ -50,7 +52,7 @@ The research covers conventional and soilless agriculture. Hydroponics is the in
 - Three-cycle crop plans, product recommendations and compatible use of existing fertiliser stock.
 - Farming methods, cultivation systems, soil types and hydroponics, with method-specific requirements.
 
-Research collection spans the whole project and is organised in the [research hub](research/README.md). Retain relevant papers, theory, methods and project findings independently of whether they support a current claim or have linked data. Include mixtures inside fertilisers/pesticides, interactions between products, food transformations and human digestion, metabolism, cell/genetic effects and health outcomes. Correlations are KIV until dataset selection and our own EDA.
+Research collection spans the whole project and is organised in the [research hub](research/README.md). Retain relevant papers, theory, methods and project findings independently of whether they support a current claim or have linked data. Include mixtures inside fertilisers/pesticides, interactions between products, food transformations and human digestion, metabolism, cell/genetic effects and health outcomes. The latest request authorises acquisition and EDA; the [first descriptive batch](research/reports/EDA_BATCH_2026-11-30.md) is complete. Causal health effects and a general risk predictor remain unestablished.
 
 ### 1.6 Web application vision
 
@@ -172,7 +174,7 @@ Data collection begins with current-state research and continues throughout the 
 - Crop sequencing, disease, genetics, food composition and natural radioactivity.
 - Economics, market demand, resources, regulations and food safety standards.
 
-Research collection actively covers fruits and vegetables, with banana retained as one sample case. Collect crop/cultivar-specific growth conditions, fertilisers and other mixtures, natural composition, residues, handling/processing and human-response research. The [banana research plan](BANANA_RESEARCH.md) remains a worked collection example; the [crop properties and coverage topic](research/t09_crop_specific_properties.md) tracks broader coverage and gaps.
+Research collection actively covers fruits and vegetables, with banana retained as one sample case. Collect crop/cultivar-specific growth conditions, fertilisers and other mixtures, natural composition, residues, handling/processing and human-response research. The [banana research plan](research/plans/BANANA_RESEARCH.md) remains a worked collection example; the [crop properties and coverage topic](research/topics/t09_crop_specific_properties.md) tracks broader coverage and gaps.
 
 ### 4.2 Research registries
 
@@ -401,7 +403,7 @@ Deliver a web application backed by Python, where users submit farm or produce d
 ### 11.3 Implementation approach
 
 - Terminal-first Python implementation: `T1_Pipeline/` and `T2_Pipeline/` each accept Excel inputs stored under `data/` and produce reviewable results before the web app is built.
-- Use `code_template/` for shared reusable functions, `research/` for evidence and exploratory work, `test_cases/` for input examples and expected results, and `docs/` for detailed project documentation.
+- Use `code_template/` for shared reusable functions, `research notes/` for evidence and exploratory work, `test_cases/` for input examples and expected results, and `docs/` for detailed project documentation.
 - Keep task-specific logic in its respective pipeline. Reserve `app/` for future implementation until both pipelines work; it currently contains only its purpose README. The root README documents the agreed folder structure.
 - Create modules only when needed; avoid duplicate implementations.
 - Introduce machine learning only when data and a defined prediction task justify it.
