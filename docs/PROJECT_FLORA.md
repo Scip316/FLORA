@@ -50,6 +50,8 @@ The research covers conventional and soilless agriculture. Hydroponics is the in
 - Three-cycle crop plans, product recommendations and compatible use of existing fertiliser stock.
 - Farming methods, cultivation systems, soil types and hydroponics, with method-specific requirements.
 
+Research collection spans the whole project and is organised in the [research hub](research/README.md). Retain relevant papers, theory, methods and project findings independently of whether they support a current claim or have linked data. Include mixtures inside fertilisers/pesticides, interactions between products, food transformations and human digestion, metabolism, cell/genetic effects and health outcomes. Correlations are KIV until dataset selection and our own EDA.
+
 ### 1.6 Web application vision
 
 T1's primary endpoint is human health, including evidence about cancer and harmful changes to human cells where relevant. Crop damage and changes in produce properties are separate findings that may inform this assessment; they are not substitutes for evidence of human harm. Investigate direct application, irrigation water, environmental exposure, substance interactions and transformation products where evidence supports them.
@@ -170,6 +172,8 @@ Data collection begins with current-state research and continues throughout the 
 - Crop sequencing, disease, genetics, food composition and natural radioactivity.
 - Economics, market demand, resources, regulations and food safety standards.
 
+Research collection actively covers fruits and vegetables, with banana retained as one sample case. Collect crop/cultivar-specific growth conditions, fertilisers and other mixtures, natural composition, residues, handling/processing and human-response research. The [banana research plan](BANANA_RESEARCH.md) remains a worked collection example; the [crop properties and coverage topic](research/t09_crop_specific_properties.md) tracks broader coverage and gaps.
+
 ### 4.2 Research registries
 
 | Registry | Contents |
@@ -215,6 +219,7 @@ Data collection begins with current-state research and continues throughout the 
 - Nutrient antagonism and synergy, salinity, toxicity and biological interactions.
 - Chemical–chemical, chemical–plant, chemical–soil, chemical–water and environmental interactions.
 - Fertiliser–fertiliser, fertiliser–pesticide and pesticide–plant compatibility.
+- Product-to-product contact, including tank mixtures and sequential applications whose residues meet on produce or in the growing environment. Individual-product findings do not establish combination compatibility.
 - Potential dietary exposure and human health implications.
 
 #### 6.1.2 Interaction records
@@ -222,6 +227,7 @@ Data collection begins with current-state research and continues throughout the 
 - Substance identities, interaction mechanism, concentration range and conditions.
 - Affected species, cultivar, growth stage and cultivation method.
 - Cause, observed impact, severity, uncertainty and supporting references.
+- Linked product formulations and ingredients, application timing, contact location, residue overlap, relevant conditions, reaction products or combined toxicity, and affected plant, applicator or consumer endpoints where supported.
 - Example research question: under what conditions does chloride affect nitrate uptake? Do not assume that mixing the ions causes a harmful direct reaction.
 
 ### 6.2 Plant properties
@@ -288,12 +294,13 @@ For the initial public-facing tab, start with fruit or vegetable type and collec
 #### 8.2.1 Natural food properties
 
 - Natural radioactivity, including potassium-40; distinguish total activity from activity per unit mass.
-- Compare bananas initially, then other fruits and vegetables across cultivars and origins where data permit.
+- Compare fruits and vegetables across cultivars and origins where data permit; retain banana as a sample case for the original radioactivity question.
 - Nutritional composition, minerals, vitamins and physical quality.
 
 #### 8.2.2 Agricultural and environmental impacts
 
 - Fertiliser effects, nutrient accumulation and chemical interactions.
+- Assess products individually and in contact with other products or residues; explain supported combined effects and recheck compatibility when proposing substitutes, as specified in T1.
 - Potential impacts of excessive fertiliser or pesticide usage, assessed using application amounts, timing and relevant measurements or validated models.
 - Pesticide residues, potential exposure and regulatory comparison.
 - Heavy metals, environmental contaminants, pathogens and biological hazards.

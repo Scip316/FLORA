@@ -1,0 +1,25 @@
+﻿source_id,url,method,outcome,local_file,reviewed_on
+DB028,https://ice.ntp.niehs.nih.gov/downloads/DataonICE/ADME_Parameters.xlsx,PowerShell Invoke-WebRequest with normal certificate validation,Failed: connection closed / unexpected receive error,,2026-11-30
+DB021,https://dataverse.cirad.fr/api/access/datafile/33980,PowerShell TLS 1.2 with normal certificate validation,Failed: connection closed / unexpected receive error,,2026-11-30
+DB054,https://www.fda.gov/media/113052/download?attachment=,Web reader link resolution,Endpoint returned XLSX MIME; web reader does not decode binary; no local file acquired,,2026-11-30
+DB055,https://pmc.ncbi.nlm.nih.gov/articles/instance/11281031/bin/toxics-12-00481-s001.zip,Web reader link resolution,CAPTCHA page returned; archive not acquired,,2026-11-30
+DB058,https://www.fda.gov/media/190254/download?attachment=,Web reader link resolution,Endpoint returned XLSX MIME; web reader does not decode binary; no local file acquired,,2026-11-30
+DB060,https://exposome-explorer.iarc.fr/system/downloads/current/microbial_metabolites.csv.zip,Web reader link resolution,Endpoint returned ZIP MIME; web reader does not decode binary; no local file acquired,,2026-11-30
+DB060,https://exposome-explorer.iarc.fr/system/downloads/current/concentrations.csv.zip,Web reader link resolution,Endpoint returned ZIP MIME; web reader does not decode binary; no local file acquired,,2026-11-30
+DB066,https://www.fao.org/fileadmin/templates/food_composition/documents/PhyFoodComp_1.0.xlsx,Web reader link/page resolution,XLSX MIME returned; web reader cannot decode binary,,2026-11-30
+DB067,https://www.fao.org/fileadmin/user_upload/faoweb/2020/WAFCT_2019.xlsx,Web reader link/page resolution,XLSX MIME returned; web reader cannot decode binary,,2026-11-30
+DB070,https://assets.publishing.service.gov.uk/media/60538b91e90e07527df82ae4/McCance_Widdowsons_Composition_of_Foods_Integrated_Dataset_2021..xlsx,Web reader link/page resolution,XLSX MIME returned; web reader cannot decode binary,,2026-11-30
+DB075,https://www.food.gov.uk/research/chemical-hazards-in-food-and-feed/nitrate-monitoring-in-spinach-and-lettuce-surveillance-programme,Web reader link/page resolution,HTTP 410 Gone; indexed lead retained; official archive needed,,2026-11-30
+DB078,https://datadryad.org/downloads/file_stream/4803597,Web reader link/page resolution,HTTP 403; workbook not acquired,,2026-11-30
+DB079,https://zenodo.org/records/17794636/files/Raw%20data%20Dosing%20Experiment.xlsx?download=1,Web reader link/page resolution,Web reader Unicode decoding error; workbook not acquired,,2026-11-30
+DB086,https://zenodo.org/records/15852269/files/S112_FCCMIGEX.csv?download=1,Web reader link/page resolution,Unicode decoding error; original CSV not acquired,,2026-11-30
+DB090,https://s3.eu-west-1.amazonaws.com/data.defra.gov.uk/PRIF/2025%2BCompetent%2BAuthority%2BReport%2BGB%2Band%2BNI%2BAnnual%2BData.ods,Web reader link/page resolution,HTTP 403; ODS not acquired,,2026-11-30
+DB091,https://www.anses.fr/fr/system/files?file=Donnees_BPA_EAT2_LHN.XLSX,Web reader link/page resolution,Unreadable response reported by web reader as (400) OK; workbook not acquired,,2026-11-30
+DB093,https://pmc.ncbi.nlm.nih.gov/articles/instance/11137871/bin/es3c06685_si_001.pdf,Web reader link/page resolution,Reader cache miss; supplement not acquired,,2026-11-30
+DB096,https://www.bfr.bund.de/cm/343/2024-04-23_Occurrence_of_cadmium_in_prepared_foods_of_BfR_MEAL_study.xlsx,Web reader link/page resolution,XLSX MIME; binary unsupported by web reader,,2026-11-30
+DB096,https://www.bfr.bund.de/cm/343/2024-04-23_Occurrence_of_arsenic_in_prepared_foods_of_BfR_MEAL_study.xlsx,Web reader link/page resolution,XLSX MIME; binary unsupported by web reader,,2026-11-30
+DB097,https://www.fda.gov/media/195049/download?attachment=,Web reader link/page resolution,ZIP MIME; binary unsupported by web reader,,2026-11-30
+DB097,https://www.fda.gov/media/195047/download?attachment=,Web reader link/page resolution,ZIP MIME; binary unsupported by web reader,,2026-11-30
+DB098,https://open.canada.ca/data/en/dataset/33cebf9e-c10c-437e-bea4-8080ec1a89c5,Web reader link/page resolution,Landing page HTTP 403; indexed resource metadata retained,,2026-11-30
+DB099,https://www.cdpr.ca.gov/wp-content/uploads/2025/07/annual_residue_data_2023.xlsx,Web reader link/page resolution,XLSX MIME; binary unsupported by web reader,,2026-11-30
+DB100,https://pmc.ncbi.nlm.nih.gov/articles/instance/11054258/bin/toxics-12-00269-s001.zip,Web reader link/page resolution,Reader cache miss; archive not acquired,,2026-11-30

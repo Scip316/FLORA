@@ -117,6 +117,8 @@ Plant Planning uses supported comparisons from FLORA Vitality to influence crop,
 
 Retain T1's evidence and uncertainty in the plan explanation. Missing human-health evidence must remain unknown and must not be rewarded as a safer choice. Planned product use must remain distinct from measured residues or consumer exposure. Public food assessment must also remain usable independently of this planning tab.
 
+Apply supported T1 product-combination restrictions when selecting products or planning their use, including contact between sequential applications and persistent residues. Recheck a substitute against the other planned products; individual-product suitability does not establish compatibility. Explain unknown compatibility and the conditions attached to each finding.
+
 ## 10 Implementation constraints
 
 The optimisation and application libraries listed in the overall plan remain candidates. Select tools based on the validated problem and integration needs; machine learning is not a prerequisite.
