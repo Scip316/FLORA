@@ -6,9 +6,14 @@ Detailed requirements and plans for FLORA. READMEs give brief purpose and scope 
 
 | Document | Purpose |
 |---|---|
+| [EDA report index](research/reports/README.md) | Current findings and workbooks, reading order and historical batch snapshots |
+| [Monitoring EDA follow-up](research/reports/MONITORING_FOLLOWUP_2026-11-30.md) | Reporting states, 37 origin contrasts, expanded parent/by-product identities and origin descriptions for existing clusters |
+| [Continued EDA and K-means/EM](research/reports/RAW_FRUIT_EDA_2026-11-30.md) | Four monitoring programmes, all eligible concentration cohorts, associations, cluster stability and fresh-fruit findings |
+| [Whole-fruit lifecycle research](research/notes/FRUIT_LIFECYCLE_RESEARCH.md) | Fresh-fruit pathway through ordinary washing; supplied-source reviews, background references and exposure/health context |
+| [140-hypothesis EDA](research/reports/HYPOTHESIS_EDA_2026-11-30.md) | Concentration target, association screens, clustering, by-product links and explicit data gaps |
 | [Database downloads](../downloads/README.md) | API/file acquisition, source plans and raw database location |
 | [EDA workflow](../EDA/README.md) | Analysis scripts, dependencies and generated outputs |
-| [Complete acquired-data EDA](research/reports/EDA_COMPLETE_2026-11-30.md) | Latest findings for all 52 acquired files, completion matrices, Excel results and consolidated follow-up |
+| [Complete acquired-data EDA](research/reports/EDA_COMPLETE_2026-11-30.md) | Completed source-specific baseline for all 52 acquired files; later extensions are indexed above |
 | [EDA readiness and data gaps](research/reports/DATA_READINESS.md) | What the completed EDA enables, what is missing and how to obtain it |
 | [Research hub by topic](research/README.md) | Project-wide research scope, nine topic streams, independent literature, datasets and file inventories |
 | [First acquired-data EDA](research/reports/EDA_BATCH_2026-11-30.md) | Downloaded datasets, product catalogue, quantitative findings, quality issues and reproducible Excel/CSV outputs |

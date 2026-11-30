@@ -78,7 +78,7 @@ def add_access_profiles(expanded,baseline):
     files.loc[files.source_id=="DB068","status"]="profiled; all 10 scientific/reference tables reconciled to source row counts"
     eda.save(inventory,"table_inventory");eda.save(columns,"column_profiles");eda.save(files,"file_coverage")
     baseline["batch"]["tables"]=len(inventory);baseline["batch"]["unsupported"]=[]
-    (OUT/"metrics.json").write_text(json.dumps(baseline,indent=2,default=eda.scalar),encoding="utf-8")
+    (eda.METADATA/"metrics.json").write_text(json.dumps(baseline,indent=2,default=eda.scalar),encoding="utf-8")
     return inventory,files
 
 
@@ -232,8 +232,8 @@ def workbook_export(file_matrix,table_matrix,crops,base,expanded):
 
 
 def main():
-    base=json.loads((OUT/"metrics.json").read_text(encoding="utf-8"))
-    expanded=json.loads((OUT/"complete_metrics.json").read_text(encoding="utf-8"))
+    base=json.loads((eda.METADATA/"metrics.json").read_text(encoding="utf-8"))
+    expanded=json.loads((eda.METADATA/"complete_metrics.json").read_text(encoding="utf-8"))
     inventory,files=add_access_profiles(expanded,base)
     manifest=pd.read_csv(eda.ACQUISITION/"acquisition_manifest.csv",keep_default_na=False)
     acquired=manifest[manifest.status=="acquired"]
@@ -246,12 +246,12 @@ def main():
         "access_adapter":"primary-key metadata uses column ID, not position; source header row counts checked for all 10 tables"}
     for package in ["pandas","numpy","openpyxl","matplotlib","pypdf"]:
         environment["packages"][package]=importlib.metadata.version(package)
-    (OUT/"complete_environment.json").write_text(json.dumps(environment,indent=2),encoding="utf-8")
+    (eda.METADATA/"complete_environment.json").write_text(json.dumps(environment,indent=2),encoding="utf-8")
     counts=dict(acquired_files=len(file_matrix),source_ids=file_matrix.source_id.nunique(),
         structural_tables=len(table_matrix),tabular_files=int(file_matrix.profiled_tables.gt(0).sum()),
         references_or_metadata=int(file_matrix.profiled_tables.eq(0).sum()),derived_csv_files=len(artifacts)+1,
         workbook_sheets=sheets,raw_sha256_verified=len(file_matrix),analysis_groups=len(complete_eda.GROUPS))
-    (OUT/"completion.json").write_text(json.dumps(counts,indent=2),encoding="utf-8")
+    (eda.METADATA/"completion.json").write_text(json.dumps(counts,indent=2),encoding="utf-8")
     print(json.dumps(counts),flush=True)
 
 

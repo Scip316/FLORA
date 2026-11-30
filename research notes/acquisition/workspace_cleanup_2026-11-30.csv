@@ -1,0 +1,8 @@
+﻿"old_path","new_path","sha256_at_move","bytes_at_move"
+"EDA/metrics.json","EDA/metadata/metrics.json","3e1596f481d93d29df745ccfb7c0b9e5a114ac9d2989c9bc6f41807f6980d776","12850"
+"EDA/environment.json","EDA/metadata/environment.json","690a4e6be67ca7a6b028cacd2403b8c6550e168a69f496cee9a5606c1c3b98eb","194"
+"EDA/complete_metrics.json","EDA/metadata/complete_metrics.json","eac37762cc00e4866296f804d1459790e8dce4bf5b736765cd1e55c5fe6f6adb","18144"
+"EDA/complete_environment.json","EDA/metadata/complete_environment.json","5237736796bb1a7c40158497cff72fbd73bf328ef1268de5b9f3258496787269","464"
+"EDA/completion.json","EDA/metadata/completion.json","e4bf6cb586d0dd33e235b67c840a87973acec0e5334d27a1732537aa67c122e9","245"
+"research notes/Dietary Behaviors and Risk Awareness Influencing Dietary Chemical Hazard Exposure_ A Comparative Study of Singapore Residents Aged 18–25 and 26 and Above - ScienceDirect.pdf","research notes/papers/Dietary Behaviors and Risk Awareness Influencing Dietary Chemical Hazard Exposure_ A Comparative Study of Singapore Residents Aged 18–25 and 26 and Above - ScienceDirect.pdf","05039ec2f9dfd3591909ce974554a1e24f7edc286c65ed1c7e7de735c5cefc36","1320063"
+"test_cases/Purpose","test_cases/README.md","7b4cd6170895d094419615ca6570dc2dd690a688593eaaeb0983e5a7c08bcce9","56"

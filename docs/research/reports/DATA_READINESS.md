@@ -6,6 +6,8 @@ Current scope clarification: proceed with manufacturer-label composition and pro
 
 **The comprehensive first EDA pass is complete for the acquired batch.** The next phase is to choose a bounded crop/product/health question and target the missing links identified below. The [complete EDA report](EDA_COMPLETE_2026-11-30.md) contains findings and the consolidated follow-up list. The present data do not yet support a general health-risk prediction from product and plant names alone.
 
+Subsequent completed passes include [140 hypotheses](HYPOTHESIS_EDA_2026-11-30.md), [254 associations and K-means/EM](RAW_FRUIT_EDA_2026-11-30.md), and [reporting-state/origin/identity follow-up](MONITORING_FOLLOWUP_2026-11-30.md). The active assessment targets raw fruit before eating; broader EDA continues. The [report index](README.md) distinguishes these current extensions from historical batch snapshots.
+
 ## What is ready
 
 Current acquisition comprises 52 source files from 27 source IDs. Forty-seven tabular files have been profiled across 340 sheets/tables. Five files are references/reports/metadata; the Access database is now extracted and its ten scientific/reference table counts are reconciled. The patulin report also contributes an explicitly transcribed aggregate table. These counts include related tables and alternative formats, rather than independent experiments.

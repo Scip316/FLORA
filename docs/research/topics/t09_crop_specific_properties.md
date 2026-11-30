@@ -4,9 +4,11 @@ Use crop, cultivar, edible part and food properties to investigate uptake, trans
 
 [Research hub](../README.md) | [Crop coverage map](<../../../research notes/catalogues/crop_coverage.csv>) | [Database catalogue](<../../../research notes/catalogues/database_catalog.csv>) | [Independent research](<../../../research notes/catalogues/literature.csv>)
 
-**Reviewed:** 30 November 2026. **Phase:** research and findings; consolidation, correlations and EDA remain pending.
+**Reviewed:** 30 November 2026. **Phase:** research and findings. Acquired-batch EDA is complete; validated crop profiles and assessment consolidation remain pending.
 
 FLORA aims to cover most fruits and vegetables. Banana is one worked example. Research collection now actively includes other produce; it does not wait for a completed banana assessment. This page connects the existing eight topics with crop-specific questions and a coverage inventory.
+
+The [whole-fruit lifecycle review](../notes/FRUIT_LIFECYCLE_RESEARCH.md) adds stage-specific banana, apple, strawberry, pear, orange and leafy-vegetable examples. Crop membership in the map is not a complete treatment history or validated safety assessment.
 
 ## What the crop map means
 

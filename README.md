@@ -1,6 +1,6 @@
 # Project FLORA (Food, Land, Optimisation, Research and Agriculture)
 
-FLORA's central research question is how chemicals used throughout plant growth, residues and transformations, and combinations across products and foods may affect human health, and to what extent. For now, use manufacturer product labels for composition and traceable online examples/videos to infer provisional usage baselines. See [current T1 research/source policy](docs/specifications/T1_FOOD_ASSESSMENT.md#12-current-research-direction-and-source-policy); estimates, hypotheses and unknowns remain distinct from observed effects.
+FLORA's current focus is fresh fruit before consumption: natural composition, growing conditions and inputs, harvest and ripening, commercial washing and coatings, packaging, transport, storage and ordinary household washing. Assess what remains on or in the raw edible portion and its potential human-health relevance. Cooking, frying, juicing and manufactured fruit products are background research. Broader fruit/vegetable coverage remains available. For now, use manufacturer product labels for composition and traceable online examples/videos to infer provisional usage baselines. See [current T1 research/source policy](docs/specifications/T1_FOOD_ASSESSMENT.md#12-current-research-direction-and-source-policy); estimates, hypotheses and unknowns remain distinct from observed effects.
 
 ## Research into farming choices
 
@@ -37,10 +37,15 @@ docs/           Project plans and documentation
 
 ## Documentation
 
+- [EDA report index and reading order](docs/research/reports/README.md)
+- [Latest EDA: reporting states, origin and by-products](docs/research/reports/MONITORING_FOLLOWUP_2026-11-30.md)
+- [Continued EDA and K-means/EM findings](docs/research/reports/RAW_FRUIT_EDA_2026-11-30.md)
+- [Whole-fruit journey: supplied-source reviews and related research](docs/research/notes/FRUIT_LIFECYCLE_RESEARCH.md)
 - [Research files and folder guide](<research notes/README.md>)
 - [Database download commands](downloads/README.md)
 - [EDA commands and outputs](EDA/README.md)
 - [Complete acquired-data EDA and follow-up](docs/research/reports/EDA_COMPLETE_2026-11-30.md)
+- [140-hypothesis EDA: residues and by-products](docs/research/reports/HYPOTHESIS_EDA_2026-11-30.md)
 - [EDA readiness and remaining data gaps](docs/research/reports/DATA_READINESS.md)
 - [Project plan](docs/PROJECT_FLORA.md)
 - [T1 — Food Assessment and Product Substitution](docs/specifications/T1_FOOD_ASSESSMENT.md)

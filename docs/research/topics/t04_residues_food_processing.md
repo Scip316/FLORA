@@ -17,6 +17,8 @@ Investigate what happens between applying a substance and consuming the food, in
 
 ## Research notes
 
+The active [fresh-fruit pathway](../notes/FRUIT_LIFECYCLE_RESEARCH.md) follows harvest/ripening, commercial washing, coatings, packaging, storage and ordinary household washing, ending before eating. Prioritise raw-fruit measurements and applicable wash studies; banana-chip, juice and other cooked/processed-product studies remain background. Review depths and unacquired data remain explicit.
+
 The [focused chemical-food-health notes](../notes/chemical_food_health.md) collect the latest pathway findings, human-risk research and data limitations. The [study-note CSV](<../../../research notes/notes/chemical_food_notes.csv>) separates source observations, health relevance and gaps.
 
 The [EU processing-factor database](https://zenodo.org/records/6827098) lists DB_Processing_factors_v2.xlsx. Its entries apply to particular pesticide/food/process combinations. USDA and EFSA residue collections remain candidates for measured food observations.

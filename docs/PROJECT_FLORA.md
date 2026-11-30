@@ -7,6 +7,8 @@ Current research direction: investigate how growth inputs and mixtures from diff
 
 This document defines FLORA's overall scope, shared knowledge and scientific requirements. Detailed pipeline requirements are in [T1 — Food Assessment and Product Substitution](specifications/T1_FOOD_ASSESSMENT.md) and [T2 — Crop Rotation Planning](specifications/T2_PLANT_PLANNING.md). Implementation order, progress and remaining tasks belong in [workflow and TODO](TODO.md).
 
+The current T1 priority is fresh fruit through ordinary washing, immediately before eating: natural composition, growth inputs/mixtures, ripening, commercial sanitation/coatings, packaging, transport and storage. Cooking and manufactured fruit products remain background; human-health research interprets exposure to substances in raw fruit. EDA continues across available datasets. See the [current report index](research/reports/README.md) for completed passes and their limits.
+
 ## 1 Project overview
 
 ### 1.1 Background

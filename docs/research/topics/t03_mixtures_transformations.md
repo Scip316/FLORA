@@ -10,6 +10,8 @@ Collect research on ingredients within fertilisers/pesticides, product-to-produc
 
 ## Streams investigated
 
+The [whole-fruit lifecycle review](../notes/FRUIT_LIFECYCLE_RESEARCH.md) adds sanitizer by-products, maturity/cooking precursors, preservation, coatings and packaging pathways. Keep chemical reactions distinct from combined biological effects and record reductions or unchanged outcomes too.
+
 - Physical compatibility, precipitation and nutrient availability
 - Chemical reactions, degradation and transformation products
 - Biological combined effects, addition, synergy and antagonism

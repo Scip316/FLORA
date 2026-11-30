@@ -4,22 +4,32 @@ Current research direction follows the [current T1 research/source policy](../do
 
 The [topic hub](../docs/research/README.md) holds research notes. Read the [complete acquired-data EDA](../docs/research/reports/EDA_COMPLETE_2026-11-30.md). All 52 acquired files / 27 sources have a first descriptive/structural EDA pass: 47 tabular files, 340 sheets/tables and five reference/report/metadata files. Earlier batch reports remain historical snapshots.
 
+Current priority is fresh fruit through ordinary washing, immediately before eating. Cooking and manufactured fruit products remain background; human-health research interprets the substances present in raw fruit. Start with the [whole-fruit lifecycle review](../docs/research/notes/FRUIT_LIFECYCLE_RESEARCH.md) and [13-stage coverage CSV](notes/fruit_lifecycle_coverage.csv). The catalogues now hold 128 literature/reference records and 104 database/reference candidates. The latest additions include the supplied sources and non-pesticide research; DB104's aggregate Singapore Total Diet Study supplement remains unacquired. Source discovery and completed raw-data EDA are separate statuses.
+
 | Location | Contents |
 |---|---|
 | `catalogues/` | Database/literature inventories, crop coverage and their Excel view. An entry does not mean a dataset was acquired. |
 | `acquisition/` | Download candidates, access checks, acquisition manifest, follow-up plan and the file-relocation audit. The manifest records original URLs, timestamps, local paths, byte sizes and SHA-256 checksums. |
 | `notes/` | Structured qualitative chemical/food research notes. |
+| `papers/` | Supplied full-text research documents, with original filenames preserved. |
+| `hypotheses/` | 140 questions, selected concentration target, methods and result/gap statuses. |
 | `../downloads/` | API/HTTPS acquisition script and download instructions. |
 | `../data/raw/DBxxx/` | Original downloaded databases, grouped by catalogue ID. Never clean these files in place. |
 | `../EDA/scripts/` | Reproducible EDA and export commands, plus pinned analysis dependencies. |
 | `../EDA/tables/` | Derived CSVs grouped by topic, including completion and quality checks. |
 | `../EDA/figures/` | Exportable descriptive-analysis plots. |
-| `../EDA/*.json` | Baseline/expanded findings, environment and completion counts. |
-| `../EDA/workbooks/complete_eda_summary.xlsx` | Latest 33-sheet workbook. The earlier `eda_summary.xlsx` retains the detailed product catalogue. |
+| `../EDA/metadata/` | Global baseline/expanded findings, environment and completion JSON; per-pass JSON stays beside its tables. |
+| `../EDA/workbooks/` | Latest monitoring follow-up plus concentration, hypothesis, complete-baseline and original product workbooks; see the report index. |
 
 Catalogue access descriptions reflect discovery-time reviews. Use the acquisition manifest and EDA completion matrices for current local availability and analysis status.
 
+Use the [EDA report index](../docs/research/reports/README.md) for current findings, workbook links and historical snapshots. The [latest cleanup audit](acquisition/workspace_cleanup_2026-11-30.csv) records seven byte-checked relocations. The supplied PDF is now under `papers/`; the test-folder purpose note is now `test_cases/README.md`. Original source datasets and completed EDA results remain intact.
+
 The former `research/` folder is now `research notes/`. Databases moved to `data/raw/`, download logic to `downloads/`, and analysis scripts/results to `EDA/`. The [workspace relocation audit](acquisition/workspace_relocations_2026-11-30.csv) records the moves and hashes. Documentation remains under `docs/specifications/` and `docs/research/`; the blank workbook remains under `data/templates/`. Start with the [complete EDA report](../docs/research/reports/EDA_COMPLETE_2026-11-30.md) for findings and follow-up needs.
+
+The [hypothesis EDA report](../docs/research/reports/HYPOTHESIS_EDA_2026-11-30.md) extends the original batch with residue associations, K-means/GMM diagnostics and explicit by-product/health-reference links. Browse [all 140 questions](hypotheses/HYPOTHESES.md) by topic.
+
+The [continued EDA report](../docs/research/reports/RAW_FRUIT_EDA_2026-11-30.md) and [new workbook](../EDA/workbooks/raw_fruit_eda.xlsx) extend the concentration target across four programmes, with 254 association tests and 74 K-means/EM fits. Broader acquired-data EDA continues in its own context; raw-fruit priorities do not discard processing, growth, mixture or health-reference results. Run instructions are in the [EDA guide](../EDA/README.md#continued-eda-and-concentration-clustering).
 
 ## Reproduce
 

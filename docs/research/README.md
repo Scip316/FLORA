@@ -4,19 +4,29 @@ Current research/source policy: manufacturer labels for product composition; tra
 
 **Current phase:** Research / findings. **Updated:** 30 November 2026.
 
-**Latest result:** [Complete acquired-data EDA](reports/EDA_COMPLETE_2026-11-30.md): all 52 acquired files / 27 sources reviewed, 340 tables, 107 derived CSVs and a [33-sheet workbook](../../EDA/workbooks/complete_eda_summary.xlsx). The final section lists the follow-up decisions and targeted data needs. Current inventories: 103 database/reference candidates, 104 independent research notes/reference records, 58 file routes and 29 access checks; earlier dated collection totals below are snapshots.
+**Latest research review:** [The whole fruit journey](notes/FRUIT_LIFECYCLE_RESEARCH.md): ten supplied sources, 14 additional references beyond pesticides, a 13-stage coverage map and one new aggregate-data candidate. Current inventories: 104 database/reference candidates, 128 literature/reference records, 58 file routes and 29 access checks. The new supplement candidate is not an acquired file; earlier dated collection totals below are snapshots.
+
+**Acquired-data result:** [Complete acquired-data EDA](reports/EDA_COMPLETE_2026-11-30.md): all 52 acquired files / 27 sources reviewed, 340 tables, 107 derived CSVs and a [33-sheet workbook](../../EDA/workbooks/complete_eda_summary.xlsx). The final section lists follow-up decisions and targeted data needs.
+
+**Hypothesis pass:** [140 questions by topic](<../../research notes/hypotheses/HYPOTHESES.md>) and the [residue/by-product EDA report](reports/HYPOTHESIS_EDA_2026-11-30.md). The chosen target is measured food residue concentration; human-health links remain a separate exposure/endpoint investigation.
+
+**Continued EDA:** [Four-programme concentration and K-means/EM report](reports/RAW_FRUIT_EDA_2026-11-30.md), [23-sheet workbook](../../EDA/workbooks/raw_fruit_eda.xlsx): 20,943 exact-positive records, 254 association tests, 37 profiles / 74 selected method fits. All eligible background-food cohorts are analysed alongside the raw-fruit priority; twelve fresh-fruit associations pass the exploratory BY screen. Earlier source-specific EDA and the 140-hypothesis results remain available.
+
+**Latest EDA follow-up:** [Reporting states, origin and by-products](reports/MONITORING_FOLLOWUP_2026-11-30.md), [17-sheet workbook](../../EDA/workbooks/monitoring_followup.xlsx). All 13,730 monitoring sample units receive a reporting state; 37 origin contrasts yield three exploratory BY signals. Exact chemical matches expand to 181 labels; five fresh-fruit parent/metabolite co-measurement rows are identified. All 74 earlier cluster fits receive origin descriptions without refitting. Earlier numerical outputs remain preserved.
 
 ## Agreed research scope
 
 Research is a project-wide collection in its own right. Keep useful papers, theses, theory, project work, reports, methods and datasets across related topics. A source does not have to support a claim, link to a project report or come with a downloadable dataset to be retained. Record provenance and review depth; consolidation will follow collection.
 
-The goal is broad coverage of fruits and vegetables; banana is one sample case. Collection now actively spans other produce, cultivation systems and farming inputs. Retain crop/cultivar identity, edible part, preparation, growing conditions and exposure context because properties and interactions differ. Cover natural composition and growth; mixtures inside fertilisers, pesticides and other products; mixtures between products; application history and residue contact; food handling and processing; and how substances or transformation products behave in the human body. Human-body research includes ingestion, digestion, absorption, distribution, metabolism, excretion, gut microbiota, cellular effects, mutation/genetic damage, endocrine activity and other health endpoints.
+The current priority is fresh fruit immediately before consumption: natural composition, soil/water, growth inputs and their mixtures, harvest/ripening, commercial washing/treatments/coatings, packaging, transport/storage and ordinary household washing. Compare fruit as sold and its raw edible portion after washing, with peel/flesh and peeling context where applicable. Cooking, frying, juicing and manufactured fruit products remain background. The broader fruit/vegetable catalogue is retained. Digestion, internal exposure, cell effects and human health remain relevant interpretation streams for substances in raw fruit. The [coverage map](<../../research notes/notes/fruit_lifecycle_coverage.csv>) distinguishes active stages, background and downstream interpretation; it does not claim that every batch receives every treatment.
 
 The latest request authorises acquisition and EDA, superseding the earlier KIV decision. The [first batch report](reports/EDA_BATCH_2026-11-30.md) covers 48 acquired files from 24 sources, 212 readable tables and focused descriptive analyses. Preserve study design and source context; a collection entry or statistical association is not a conclusion about a food's harmfulness.
 
 ## Acquired files and EDA
 
-Start with the [latest follow-up EDA](reports/EDA_FOLLOWUP_2026-11-30.md), [first batch snapshot](reports/EDA_BATCH_2026-11-30.md), [Excel results/product catalogue](../../EDA/workbooks/eda_summary.xlsx), [manifest](<../../research notes/acquisition/acquisition_manifest.csv>) and [reproduction guide](<../../research notes/README.md>). Cumulative acquisition is 52 files / 27 source IDs, with 330 readable tables. New records cover fertiliser composition, plant/matrix persistence and UK residues. Discovery inventories now have 103 resources, 104 research records and 58 file routes. Acquisition failures and the unread ACCDB remain explicit. The discovery-pass summaries below are historical snapshots; their statements about no acquired raw data describe those earlier passes.
+Use the [report index](reports/README.md) for reading order and current versus historical passes. Global JSON is in `EDA/metadata/`; per-pass tables and validation stay together. The [folder guide](<../../research notes/README.md>) and [cleanup audit](<../../research notes/acquisition/workspace_cleanup_2026-11-30.csv>) describe the current locations.
+
+Start with the [complete EDA](reports/EDA_COMPLETE_2026-11-30.md), [follow-up snapshot](reports/EDA_FOLLOWUP_2026-11-30.md), [first batch snapshot](reports/EDA_BATCH_2026-11-30.md), [Excel results/product catalogue](../../EDA/workbooks/eda_summary.xlsx), [manifest](<../../research notes/acquisition/acquisition_manifest.csv>) and [reproduction guide](<../../research notes/README.md>). Cumulative acquisition is 52 files / 27 source IDs, with 340 profiled tables, including ten reconciled Access tables. Acquisition failures remain explicit. The discovery-pass summaries below are historical snapshots; their statements about no acquired raw data describe those earlier passes.
 
 ## Current collection priority
 
@@ -40,8 +50,8 @@ Start with the [focused chemical-food-health notes](notes/chemical_food_health.m
 
 ## Inventories
 
-- [Database/data catalogue](<../../research notes/catalogues/database_catalog.csv>): **103 entries**, including the original 20. Original metadata and IDs are retained; `topic_ids` is added for filtering. Several entries are study datasets or provisional access leads rather than standalone databases.
-- [Independent literature collection](<../../research notes/catalogues/literature.csv>): **104 records** covering papers, theory, theses, reports, technical references and discovery indexes. Related preprint/final versions remain linked and are not independent replications.
+- [Database/data catalogue](<../../research notes/catalogues/database_catalog.csv>): **104 entries**, including the original 20. Original metadata and IDs are retained; `topic_ids` is added for filtering. Several entries are study datasets or provisional access leads rather than standalone databases.
+- [Independent literature collection](<../../research notes/catalogues/literature.csv>): **128 records** covering papers, theory, theses, reports, technical references and discovery indexes. Related preprint/final versions remain linked and are not independent replications.
 - [Chemical-food study notes](<../../research notes/notes/chemical_food_notes.csv>): **22 qualitative records**; original source observations, applicability and evidence gaps, not a harmonised numeric dataset.
 - [Crop coverage map](<../../research notes/catalogues/crop_coverage.csv>): **86 produce entries**, with review depth, candidate sources and remaining gaps. Reference-index coverage and expansion targets are distinct from inspected chemical profiles.
 - [Excel research catalogue](<../../research notes/catalogues/research_catalog.xlsx>): the same inventories plus crop coverage, qualitative study notes, topic and access notes, for browsing in Excel. This is source metadata, not a populated scientific-results database.
@@ -49,6 +59,10 @@ Start with the [focused chemical-food-health notes](notes/chemical_food_health.m
 - [Access checks](<../../research notes/acquisition/access_checks.csv>): specific attempted file retrievals and their outcomes.
 - [Earlier source review](notes/T1_SOURCE_REVIEW.md) and [dated research log](logs/RESEARCH_LOG.md): preserved investigation history.
 - [Banana collection schema](plans/BANANA_RESEARCH.md) and [blank observation workbook](../../data/templates/banana_research_template.xlsx): future scientific record collection.
+
+## Historical discovery snapshots
+
+The sections below preserve earlier discovery passes and their then-current access/review status. For current counts and acquired/analysed data, use the inventories and reports above.
 
 ## Closely matched data found in this pass
 

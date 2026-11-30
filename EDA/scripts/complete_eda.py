@@ -604,7 +604,8 @@ def main():
     parser=argparse.ArgumentParser();parser.add_argument("--only",nargs="+",choices=list(GROUPS))
     parser.add_argument("--access-package-path",type=Path);args=parser.parse_args()
     ACCESS_PACKAGE_PATH=args.access_package_path
-    metrics_path=OUT/"complete_metrics.json"
+    eda.METADATA.mkdir(parents=True,exist_ok=True)
+    metrics_path=eda.METADATA/"complete_metrics.json"
     if args.only and metrics_path.exists():RESULTS.update(json.loads(metrics_path.read_text(encoding="utf-8")))
     manifest=list(csv.DictReader((eda.ACQUISITION/"acquisition_manifest.csv").open(encoding="utf-8-sig")))
     acquired=[r for r in manifest if r["status"]=="acquired"]

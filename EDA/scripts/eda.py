@@ -28,6 +28,7 @@ PROJECT_ROOT = Path(__file__).resolve().parents[2]
 ROOT = PROJECT_ROOT / "data"
 ACQUISITION = PROJECT_ROOT / "research notes" / "acquisition"
 OUT = PROJECT_ROOT / "EDA"
+METADATA = OUT / "metadata"
 TABLES = OUT / "tables"
 FIGURES = OUT / "figures"
 WORKBOOKS = OUT / "workbooks"
@@ -920,18 +921,19 @@ def main():
     args = parser.parse_args()
     TABLES.mkdir(parents=True,exist_ok=True)
     FIGURES.mkdir(parents=True,exist_ok=True)
+    METADATA.mkdir(parents=True,exist_ok=True)
     with (ACQUISITION/"acquisition_manifest.csv").open(encoding="utf-8-sig",newline="") as f:
         manifest = list(csv.DictReader(f))
     if args.analyses:
-        METRICS.update(json.loads((OUT/"metrics.json").read_text(encoding="utf-8")))
+        METRICS.update(json.loads((METADATA/"metrics.json").read_text(encoding="utf-8")))
     profile_batch(manifest)
     for function in analyses:
         if args.analyses and function.__name__ not in args.analyses:
             continue
         print("Analyzing",function.__name__,flush=True)
         function()
-    (OUT/"metrics.json").write_text(json.dumps(METRICS,indent=2,ensure_ascii=False,default=scalar),encoding="utf-8")
-    (OUT/"environment.json").write_text(json.dumps(dict(python=sys.version,pandas=pd.__version__,
+    (METADATA/"metrics.json").write_text(json.dumps(METRICS,indent=2,ensure_ascii=False,default=scalar),encoding="utf-8")
+    (METADATA/"environment.json").write_text(json.dumps(dict(python=sys.version,pandas=pd.__version__,
         openpyxl=openpyxl.__version__,numpy=np.__version__,matplotlib=matplotlib.__version__),indent=2),encoding="utf-8")
     export_workbook()
     print(json.dumps(METRICS,default=scalar),flush=True)

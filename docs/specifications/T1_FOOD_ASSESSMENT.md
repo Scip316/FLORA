@@ -6,9 +6,13 @@ This specification describes planned behaviour. The [first batch](../research/re
 
 ## 1 Purpose and intended experience
 
-The central research question is: **How can chemicals used before and during plant growth, their residues and transformation products, and combinations across products and foods affect human health, and to what extent under particular exposure conditions?**
+The central research question is: **What do fresh fruits contain after growing, harvesting, commercial handling, storage and ordinary washing, how do substances and residues interact along that route, and what could exposure through eating the raw edible portion mean for human health?**
+
+The active fruit pathway ends immediately before eating: species/cultivar and edible part; soil and irrigation; fertilisers, pesticides and other growth inputs; harvest and ripening; commercial washing, sanitation and coatings; packaging, transport, storage and spoilage; ordinary household washing and peeling where applicable. Compare the fruit as sold with the raw edible portion after ordinary washing where compatible measurements exist. Washing is an operation to investigate, not an assumption that all residues disappear. Cooking, frying, juicing, jams and other manufactured fruit products are retained as background rather than the active assessment pathway. Digestion and human-health research remain relevant for interpreting exposure to what is present in the raw fruit; they do not extend the fruit-treatment history beyond this boundary. Broader fruit/vegetable collection and the selected concentration target remain applicable. Record useful, unchanged and adverse outcomes. The [whole-fruit lifecycle review](../research/notes/FRUIT_LIFECYCLE_RESEARCH.md) maps sources and gaps.
 
 Uncertain chemical-food-health relationships are a core FLORA investigation. Explore dose-response, duration, repeated exposure, mechanisms and combined effects through research, EDA, scientific calculations and evaluated models. Record observed findings, published interpretations, inferred scenarios, model estimates, hypotheses and unknowns separately. Where the available data cannot establish the degree of harm, identify the missing measurement or experiment and keep the question in the research backlog.
+
+Continue EDA across all acquired datasets alongside the fresh-fruit assessment. Background cooking/processed-food, growth, composition, mixture and health-reference analyses remain useful in their own contexts. Run concentration associations and K-means/EM on compatible cohorts now; missing clinical or application data does not stop analyses that the available observations support. Keep source programmes, commodity/portion bases and targets separate. See the [continued EDA](../research/reports/RAW_FRUIT_EDA_2026-11-30.md).
 
 Compare the current product or practice with alternatives for a particular crop and purpose. Explain why each option is used and compare farming effectiveness, nutritional effects, costs and short- and long-term human-health evidence where data permit. The public food-assessment experience remains part of this tab: what can the available evidence tell someone about their produce, and what remains unknown?
 
@@ -53,6 +57,7 @@ The example of two individually acceptable dishes becoming harmful together moti
 | Growing conditions | Soil, water, cultivation method and environmental conditions | Identify relevant context and possible exposure pathways |
 | Genetics and bioengineering | Known cultivar, trait or modification and supporting information | Retrieve evidence about the specific trait or product |
 | Produce and handling details | Size, weight, maturity, harvest date, storage and transport | Support applicable composition and handling assessments |
+| Post-harvest and washing history | Known commercial washing/sanitation, coatings, packaging contact, ripening, storage, household washing and edible portion; peeling where applicable | Identify changes between harvested fruit, fruit as sold and the raw edible portion before eating |
 | Measurements | Laboratory results, sample date, units and test method | Support sample-specific findings where appropriate |
 
 Only produce type is the starting input. Other fields should allow an explicit unknown value. The app must distinguish user-reported information from independently verified records and measurements.

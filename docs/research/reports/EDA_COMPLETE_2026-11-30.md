@@ -12,7 +12,7 @@ The first comprehensive descriptive and structural EDA of **all 52 acquired file
 - [File completion matrix](../../../EDA/tables/profiles/eda_file_completion.csv): all 52 files, original URLs, hashes, analysis stream and output locations.
 - [Table completion matrix](../../../EDA/tables/profiles/eda_table_completion.csv): all 340 profiled tables, their role and analysis references.
 - [Derived-table index](../../../EDA/tables/profiles/eda_artifact_index.csv): navigation to the other 106 CSV exports; long-form records remain outside Excel where appropriate.
-- [Baseline metrics](../../../EDA/metrics.json), [expanded metrics](../../../EDA/complete_metrics.json), [completion counts](../../../EDA/completion.json) and [environment](../../../EDA/complete_environment.json).
+- [Baseline metrics](../../../EDA/metadata/metrics.json), [expanded metrics](../../../EDA/metadata/complete_metrics.json), [completion counts](../../../EDA/metadata/completion.json) and [environment](../../../EDA/metadata/complete_environment.json).
 
 All 52 raw-file SHA-256 hashes were verified. No source observations were overwritten, and no missing residues, unreported constituents or health outcomes were invented. The earlier [batch](EDA_BATCH_2026-11-30.md) and [follow-up](EDA_FOLLOWUP_2026-11-30.md) reports remain dated snapshots; this report supersedes their incomplete-coverage statements.
 
