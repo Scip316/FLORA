@@ -1,6 +1,6 @@
 # Complete acquired-data EDA — 30 November 2026
 
-Current scope follows the [T1 research and source policy](../../specifications/T1_FOOD_ASSESSMENT.md#12-current-research-direction-and-source-policy): fruits and vegetables broadly, manufacturer labels for composition, and traceable online examples/videos for provisional usage assumptions. Investigating the extent of chemical-related human harm remains central, including mixtures within products, between applications and after ingestion.
+> Historical report. Findings and original source scope are retained; earlier priorities and follow-up proposals describe this pass. Current work: [chemicals to human health](../../research/chemical_health/README.md).
 
 ## Completion and outputs
 
@@ -109,7 +109,7 @@ The central missing bridge is still **application history → edible-food concen
 
 The EDA therefore supports selecting bounded hypotheses and building traceable scenario calculations. It does not support a universal “these products make this food poisonous” rule, an estimate of individual disease probability, or training a general human-harm predictor from the current heterogeneous rows. The extent of harm remains a research target, rather than an assumed conclusion.
 
-## Follow-up after this EDA
+## Follow-up proposed at this report date
 
 No further download or user input was needed to finish this batch. The next decisions and acquisitions are now specific:
 

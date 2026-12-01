@@ -1,10 +1,10 @@
 # T04: Crop uptake, food residues, handling and processing
 
-Connect manufacturer-label ingredients and example/video-based application baselines to uptake, parent/metabolite residues and preparation. Investigate their contribution to human exposure and combined effects; source rates are assumptions rather than measured food concentrations. Missing application-to-residue links are active research targets. See [current T1 research/source policy](../../specifications/T1_FOOD_ASSESSMENT.md#12-current-research-direction-and-source-policy).
+Supporting research for later crop/food integration. Growth-period uptake, persistence and transformations may inform harvest outcomes. Post-harvest washing, storage, packaging and processing sections are background, excluded from farming scenario inputs; washing is not a baseline.
 
-[Research hub](../README.md) | [Database catalogue](<../../../research notes/catalogues/database_catalog.csv>) | [Independent literature](<../../../research notes/catalogues/literature.csv>)
+[Research hub](../README.md) | [Current T1 contract](../../specifications/T1_FOOD_ASSESSMENT.md)
 
-**Reviewed:** 30 November 2026. **Phase:** research, source review and EDA; current assumptions follow the T1 source policy.
+**Source collection reviewed:** 30 November 2026. **Scope/status reconciled:** 1 December 2026. Discovery access notes describe that review, not a current service check. Acquisition manifests and dated EDA reports establish later local availability and analysis.
 
 Investigate what happens between applying a substance and consuming the food, including uptake, surface residues, edible portions, storage, food processing and relevant contamination.
 
@@ -17,11 +17,11 @@ Investigate what happens between applying a substance and consuming the food, in
 
 ## Research notes
 
-The active [fresh-fruit pathway](../notes/FRUIT_LIFECYCLE_RESEARCH.md) follows harvest/ripening, commercial washing, coatings, packaging, storage and ordinary household washing, ending before eating. Prioritise raw-fruit measurements and applicable wash studies; banana-chip, juice and other cooked/processed-product studies remain background. Review depths and unacquired data remain explicit.
+The later [crop-growth pathway](../notes/FRUIT_LIFECYCLE_RESEARCH.md) runs from planting through harvest. Prioritise uptake, persistence, transformations and measured composition/residues linked to growth-period products/applications. Post-harvest washing, coatings, packaging, storage and processing are background; washing is not a baseline. Preserve source stage and review depth, including unknowns.
 
-The [focused chemical-food-health notes](../notes/chemical_food_health.md) collect the latest pathway findings, human-risk research and data limitations. The [study-note CSV](<../../../research notes/notes/chemical_food_notes.csv>) separates source observations, health relevance and gaps.
+The [focused chemical-food-health notes](../chemical_health/chemical_food_health.md) retain earlier pathway findings, human-risk research and data limitations. The [study-note CSV](<../../../research notes/notes/chemical_food_notes.csv>) separates source observations, health relevance and gaps.
 
-The [EU processing-factor database](https://zenodo.org/records/6827098) lists DB_Processing_factors_v2.xlsx. Its entries apply to particular pesticide/food/process combinations. USDA and EFSA residue collections remain candidates for measured food observations.
+The original version-2 discovery lead was superseded for EDA by the [version-5 EU processing-factor dataset](https://zenodo.org/records/15363279). Its entries apply to particular pesticide/food/process combinations. Other USDA/EFSA collections remain separate leads; acquired monitoring sources and their analyses are indexed in the dated EDA reports.
 
 Keep sample ID, edible portion, preparation, dates, analyte, units and reporting limits. Product applied to a crop, residue measured in food, and amount reaching the human body are different records. Food-safety and handling research can be retained independently of whether the same chemicals appear in a selected banana trial.
 
@@ -137,7 +137,7 @@ These papers, reports, references and discovery indexes are retained for their r
 
 ## Acquired persistence and monitoring data: follow-up
 
-DB102 supplies 4,513 historical plant/matrix dissipation half-lives, with source references and incomplete condition flags. DB090's UK annual workbook was recovered: 3,550 samples across 57 food/region strata, with sample-detail totals reconciled against every analytical-summary table. See the [follow-up EDA](../reports/EDA_FOLLOWUP_2026-11-30.md). Preserve residue definitions, reporting limits, crop/part and storage conditions; no global half-life or co-occurrence-to-toxicity rule follows. DB103/RS104, the PPDB 2017 data descriptor, remains useful independent research while its supplement is inaccessible.
+DB102 supplies 4,513 historical plant/matrix dissipation half-lives, with source references and incomplete condition flags. DB090's UK annual workbook was recovered: 3,550 samples across 57 food/region strata, with sample-detail totals reconciled against every analytical-summary table. See the [follow-up EDA](../../archive/reports/EDA_FOLLOWUP_2026-11-30.md). Preserve residue definitions, reporting limits, crop/part and storage conditions; no global half-life or co-occurrence-to-toxicity rule follows. DB103/RS104, the PPDB 2017 data descriptor, remains useful independent research while its supplement is inaccessible.
 
 ## Collection next steps
 

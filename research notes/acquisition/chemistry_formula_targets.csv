@@ -1,0 +1,16 @@
+name,casrn,scope
+malathion,121-75-5,pesticide parent
+nitrate ion,14797-55-8,fertiliser/plant nitrogen
+cadmium,7440-43-9,elemental identity; soil/fertiliser contaminant
+nitrite ion,14797-65-0,nitrogen transformation; health mechanism context
+ammonium ion,14798-03-9,fertiliser nitrogen
+ammonia,7664-41-7,nitrogen transformation; handling exposure
+urea,57-13-6,fertiliser nitrogen
+malaoxon,1634-78-2,pesticide transformation product
+glyphosate,1071-83-6,pesticide parent; exact salt/form still relevant
+aminomethylphosphonic acid,1066-51-9,transformation product; harm not inferred
+arsenic,7440-38-2,elemental identity only; inorganic/organic species differ
+copper octanoate,20543-04-8,reviewed pesticide active
+alpha-solanine,20562-02-1,natural plant glycoalkaloid
+alpha-chaconine,20562-03-2,natural plant glycoalkaloid
+N-nitrosodimethylamine,62-75-9,downstream nitrosamine reference; not an active growth scenario

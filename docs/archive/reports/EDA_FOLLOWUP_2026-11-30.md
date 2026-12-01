@@ -1,6 +1,6 @@
 # Follow-up EDA: fertiliser composition, residue persistence and UK monitoring
 
-Current direction after this follow-up: manufacturer-label composition and traceable online/video usage baselines feed research into potential human harm and its extent, including chemicals from different products meeting during growth, in food or after ingestion. Follow the [current T1 research/source policy](../../specifications/T1_FOOD_ASSESSMENT.md#12-current-research-direction-and-source-policy); registered labels are optional, while the reported data gaps remain questions for investigation and validation.
+> Historical report. Findings and original source scope are retained; earlier priorities and follow-up proposals describe this pass. Current work: [chemicals to human health](../../research/chemical_health/README.md).
 
 **Date:** 30 November 2026. This extends the [first batch](EDA_BATCH_2026-11-30.md); its findings and source limitations remain applicable.
 

@@ -1,0 +1,10 @@
+product_id,chemical,casrn,amount_original,unit_original,quantity_basis,limits,asset_id,source_locator
+PH_YARA_CALCINIT_US,total nitrogen,,15.5,percent,guaranteed nutrient declaration,Includes ammoniacal-N and nitrate-N; do not add them again,LABEL_CALCINIT,PDF page 1
+PH_YARA_CALCINIT_US,ammoniacal nitrogen,,1.0,percent as N,guaranteed nutrient declaration,Not ammonium sulfate percentage; no molecular salt inferred,LABEL_CALCINIT,PDF page 1
+PH_YARA_CALCINIT_US,nitrate nitrogen,,14.5,percent as N,guaranteed nutrient declaration,Nitrate-N is not nitrate mass; part of total N,LABEL_CALCINIT,PDF page 1
+PH_YARA_CALCINIT_US,calcium,,19.0,percent as Ca,guaranteed nutrient declaration,Not calcium nitrate molecular mass; chemical form is double salt,LABEL_CALCINIT,PDF page 1
+PH_YARA_CALCINIT_US,ammonium calcium nitrate double salt,,,,declared source material; quantitative molecular composition unresolved,No CAS or salt fraction invented,LABEL_CALCINIT,PDF page 1
+PH_BONIDE_SULFUR_US,sulfur,7704-34-9,90,percent,label percentage; mass basis not independently asserted,CAS corroborated by EPA PC 077501 exact identity; not printed in reviewed label,LABEL_SULFUR,PDF page 2
+PH_BONIDE_SULFUR_US,other ingredients (undisclosed aggregate),,10,percent,label percentage; undisclosed remainder,Aggregate is not resolved compounds,LABEL_SULFUR,PDF page 2
+PH_BONIDE_COPPER_US,copper octanoate,20543-04-8,10.00,percent,label percentage; mass basis not independently asserted,CAS printed on label; no metallic-Cu equivalence used for molecular toxicity,LABEL_COPPER,PDF page 1
+PH_BONIDE_COPPER_US,other ingredients (undisclosed aggregate),,90.00,percent,label percentage; undisclosed remainder,Aggregate is not resolved compounds,LABEL_COPPER,PDF page 1

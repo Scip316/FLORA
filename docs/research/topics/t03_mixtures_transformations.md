@@ -1,10 +1,10 @@
 # T03: Mixtures, contact, compatibility and transformation products
 
-Investigate A+B+C combinations within and across products, sequential residue overlap, food preparation and combined ingestion. Ask whether chemical transformations or biological combined effects change the extent of human harm. The dishes analogy is a motivating hypothesis, not proof that a named food pair is poisonous. Retain dose, ratios, timing, contact conditions and endpoint uncertainty. Inputs use manufacturer-label composition and traceable online/video usage baselines. See [current T1 research/source policy](../../specifications/T1_FOOD_ASSESSMENT.md#12-current-research-direction-and-source-policy).
+Core supporting research for chemical-to-health analysis. Separate chemical reactions, physical incompatibility, plant injury and combined biological effects. Retain participants, dose/ratio, matrix, conditions, time and measured endpoint; downstream food-processing examples remain background.
 
-[Research hub](../README.md) | [Database catalogue](<../../../research notes/catalogues/database_catalog.csv>) | [Independent literature](<../../../research notes/catalogues/literature.csv>)
+[Research hub](../README.md) | [Current T1 contract](../../specifications/T1_FOOD_ASSESSMENT.md)
 
-**Reviewed:** 30 November 2026. **Phase:** research, source review and EDA; current assumptions follow the T1 source policy.
+**Source collection reviewed:** 30 November 2026. **Scope/status reconciled:** 1 December 2026. Discovery access notes describe that review, not a current service check. Acquisition manifests and dated EDA reports establish later local availability and analysis.
 
 Collect research on ingredients within fertilisers/pesticides, product-to-product combinations, food-chemical contact and mixtures inside biological systems. Include combinations of more than two participants.
 
@@ -19,9 +19,9 @@ The [whole-fruit lifecycle review](../notes/FRUIT_LIFECYCLE_RESEARCH.md) adds sa
 
 ## Research notes
 
-The [focused chemical-food-health notes](../notes/chemical_food_health.md) collect the latest pathway findings, human-risk research and data limitations. The [study-note CSV](<../../../research notes/notes/chemical_food_notes.csv>) separates source observations, health relevance and gaps.
+The [focused chemical-food-health notes](../chemical_health/chemical_food_health.md) retain earlier pathway findings, human-risk research and data limitations. The [study-note CSV](<../../../research notes/notes/chemical_food_notes.csv>) separates source observations, health relevance and gaps.
 
-The [UMass compatibility reference](https://www.umass.edu/agriculture-food-environment/book/export/html/9854) discusses incompatibility in concentrated nutrient solutions. This is a separate stream from human toxicity. [PHREEQC](https://www.usgs.gov/software/phreeqc-version-3) supplies existing aqueous-chemistry data/models worth investigating later.
+The [UMass compatibility reference](https://www.umass.edu/agriculture-food-environment/book/export/html/9854) discusses incompatibility in concentrated nutrient solutions. This is a separate stream from human toxicity. [PHREEQC](https://www.usgs.gov/software/phreeqc-version-3) supplies aqueous-chemistry data/models; 252 equations were subsequently exported in the pre-harvest EDA. They do not establish farming-mixture toxicity.
 
 PANORAMIX, the EPA mixture repository and the three-pyrethroid study remain direct mixture research candidates. Preserve ingredient identities, ratios, dose, environment, time and measured endpoint. A physical incompatibility, a new chemical product and a combined cellular response should retain their distinct meanings. Source papers and theory remain useful without an immediate FLORA claim or selected model.
 

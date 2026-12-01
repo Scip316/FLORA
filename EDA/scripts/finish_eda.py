@@ -18,7 +18,7 @@ import complete_eda
 
 ROOT=eda.ROOT
 OUT=eda.OUT
-REPORT="docs/research/reports/EDA_COMPLETE_2026-11-30.md"
+REPORT="docs/archive/reports/EDA_COMPLETE_2026-11-30.md"
 
 STREAMS={
     "DB001":("Mixture response experiments","mixture_responses","mixtures/panoramix_dose_response_coverage.csv"),

@@ -1,13 +1,74 @@
-# T1 — Food Assessment and Product Substitution
+# Historical T1 evidence retrieval
 
-The main research task is to investigate potential human harm and its extent from growth chemicals and combinations across products, residues and foods. The [current T1 research/source policy](../docs/specifications/T1_FOOD_ASSESSMENT.md#12-current-research-direction-and-source-policy) uses manufacturer-label composition and traceable online/video usage baselines; registered labels are optional cross-checks for now. Scientific models, EDA and hypotheses contribute with their applicability and uncertainty recorded.
+The first terminal/Excel research prototype is implemented in [assess.py](assess.py). Select a fruit and optional manufacturer products to retrieve declared composition, source-labelled usage scenarios, observed concentration summaries, exploratory associations, reference/by-product coverage, paired-study measurements and explicit gaps. Immediate T1 research now focuses on chemicals to human health. Later product/crop integration covers planting through harvest, inclusive, with post-harvest factors excluded and no washing baseline.
 
-Python pipeline with two tasks: Food Assessment evaluates potential human-health effects of known growing inputs; Product Substitution compares replacement fertilisers, pesticides and other farming inputs for lower documented health risks while maintaining farming effectiveness and explaining trade-offs. Supported findings inform T2's Crop Rotation Planning.
+**Historical executable; scope reconciled 1 December 2026:** The existing orange example and all four curated usage scenarios are post-harvest. Commands below demonstrate the existing research-retrieval workflow; they do not implement or validate a pre-harvest assessment. Reviewed growth-period scenarios and outcome links remain to build. Existing source records and outputs are retained as historical/background evidence, not relabelled as pre-harvest. The current executable still retrieves that broader evidence; this documentation update does not add stage filtering. Do not use its output as a cultivation recommendation or assume stage-unknown monitoring samples represent harvest conditions.
 
-The current assessment prioritises fresh fruit immediately before eating, including commercial handling and ordinary household washing. Broader EDA remains available. The [report index](../docs/research/reports/README.md) links completed analyses and workbooks; this folder still describes the planned terminal pipeline rather than an implemented assessment application.
+This implements evidence retrieval and a limited applied-mass calculation. Product Substitution, a general product-to-fruit-residue model, dietary/internal-dose assessment, clinical prediction, T2 exchange and the web app remain future work. Monitoring samples are not attributed to the selected products.
 
-The product-and-plant workflow starts with selecting a crop and the farming products used. The planned pipeline resolves manufacturer-label composition and provisional online/video usage assumptions, handles conversions and optional actual-use overrides, runs supported calculations and interaction checks, and returns findings with sources and uncertainty. Rules, reusable scientific models and evaluated trained models may contribute where appropriate.
+## Inputs and worked case
 
-Planned to run from the terminal with Excel inputs before the web interface. **Current state:** the [first batch](../docs/research/reports/EDA_BATCH_2026-11-30.md) and [follow-up EDA](../docs/research/reports/EDA_FOLLOWUP_2026-11-30.md) are complete under `research notes/`, including pesticide/fertiliser extracts, residues and persistence data. This T1 directory contains documentation only. Manufacturer-label records, sourced usage baselines, quantity bases, assessment-method selection and executable implementation remain pending. Public produce-only exploration and alternative-product comparisons remain in scope.
+The prototype consumes the validated full [consolidated tables](../docs/research/notes/T1_DATA_CONTRACT.md) in `data/processed/t1/`, curated manufacturer records in `data/catalogues/`, and orange treatment inventories in `research notes/notes/`. The [manufacturer/treatment review](../docs/archive/notes/ORANGE_PRODUCTS_AND_TREATMENTS.md) records provenance and access limits. If derived inputs are absent, run:
 
-See the [detailed specification](../docs/specifications/T1_FOOD_ASSESSMENT.md) and [workflow and TODO](../docs/TODO.md).
+```powershell
+python -B EDA/scripts/consolidate_assessment.py --sample
+python -B EDA/scripts/consolidate_assessment.py
+```
+
+Orange is the worked case, with `US_DECCOZIL_EC289` (imazalil) and `US_CITRUSSTOR` (thiabendazole). These are reviewed source-label records, not a use recommendation or assertion of local availability. CitrusStor declares 22.8% w/w. Deccozil's reviewed percentage basis and label/reference CAS equivalence remain unresolved. Other-ingredient remainders remain undisclosed aggregates, not identified coformulants.
+
+## Run from the repository root
+
+Produce-only exploration requires no products:
+
+```powershell
+python -B T1_Pipeline/assess.py --crop orange
+```
+
+Select products to retrieve nominal ingredient findings and automatic label scenarios:
+
+```powershell
+python -B T1_Pipeline/assess.py --crop orange --products US_DECCOZIL_EC289 US_CITRUSSTOR
+```
+
+An actual user-reported product mass is an optional override:
+
+```powershell
+python -B T1_Pipeline/assess.py --crop orange --products US_CITRUSSTOR --product-mass-g US_CITRUSSTOR=100
+```
+
+Here 100 g is an illustrative explicit input, not a farming default. It gives 22.8 g of declared thiabendazole in that product quantity, not a fruit concentration or absorbed dose. Missing mass stays unknown. Negative, NaN and infinite inputs fail. Unspecified percentages, volume concentrations, density and salt/base equivalences are not inferred as mass fractions.
+
+Use the [Excel template](../data/templates/t1_assessment.xlsx) for the same workflow:
+
+```powershell
+python -B T1_Pipeline/assess.py --input data/templates/t1_assessment.xlsx
+```
+
+The `Assessment` sheet has `crop`, `product_id`, `scenario_id` and `actual_product_mass_g`. Use one crop and one row per product. For produce-only lookup, keep one crop row and leave the other fields blank. A blank scenario retrieves applicable source directions; multiple Deccozil methods remain alternatives rather than stacked treatments. A specified scenario must match product and crop. Duplicate product rows are rejected because repeated-application histories are not implemented.
+
+Crop matching uses explicit canonical fruit groups or exact source food labels, not substring matching: grape does not include grapefruit and orange does not include orange juice. Common plurals have explicit aliases. Unknown crop/product/scenario IDs fail clearly. A known product without a curated crop scenario still returns findings plus a usage gap.
+
+## Outputs and limits
+
+Each run writes `t1_assessment.json` and `t1_assessment.xlsx` to a unique UTC-stamped directory under `data/processed/t1_runs/`. Use `--output-dir` for a chosen fresh directory. Existing assessment files are not silently overwritten.
+
+Concentration summaries retain programme, source food, matrix/portion and analyte separately. They describe exact reported positives; trace/nondetection states appear separately. Product identity links expose nominal-name matches, unresolved formulation identity and CAS conflicts. Groupings/correlations and parent/metabolite references do not establish chemical reaction, toxic synergy or human harm.
+
+Paired-study rows preserve matrix, treatment, timing, temperature, qualifiers and original values. Printed `0.00` and below-detection results are not converted to exact concentration zeros. Experimental washing/storage conditions are not applied as generic factors to monitoring records. Washing and edible-flesh basis remain unresolved unless measured by a source.
+
+The output includes the consolidated source manifest and SHA-256/byte fingerprints for the exact consolidated inputs, validation file, curated label/scenario/study CSVs and input workbook when used. These identify the source snapshot used by a run; they do not validate the applicability of every source.
+
+Generated data and runs are ignored by Git; scripts, curated catalogues, template and documentation remain versionable. Existing EDA and raw measurements remain unchanged. See the [report index](../docs/research/reports/README.md), [T1 specification](../docs/specifications/T1_FOOD_ASSESSMENT.md) and [workflow](../docs/TODO.md).
+
+## Targeted checks
+
+```powershell
+python -B -m unittest discover -s test_cases -p test_t1_assessment.py -v
+```
+
+The synthetic fixtures exercise source separation, exact crop matching, invalid/missing mass, compatible quantity bases, alternative/absent scenarios, unresolved coformulants/CAS identity, pilot-data refusal, Excel input, JSON/Excel output and qualified treatment measurements. They are not scientific observations.
+
+## Pre-harvest research batch
+
+The [1 December 2026 catalogue/reaction EDA](../docs/research/reports/PREHARVEST_CATALOGUE_EDA_2026-12-01.md) adds three reviewed pre-harvest formulation records, a reaction-equation export, condition-specific restrictions and route-specific hazard references. It uses separate [research inventories](<../research notes/notes/PREHARVEST_RESEARCH.md>) and a standalone EDA command. Existing orange commands below/above retain their historical behaviour; the new research records do not add pre-harvest stage enforcement, a general reaction predictor or a health-risk score to `assess.py`. Matched application-to-harvest outcomes and endpoint validation remain pending.

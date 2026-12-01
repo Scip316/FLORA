@@ -1,10 +1,10 @@
 # T05: Human ingestion, digestion, metabolism and internal exposure
 
-The central task is to investigate how much harm may arise after ingestion of growth chemicals, residues, metabolites and combinations across foods. Examine dose, duration, absorption, metabolism and combined action, including effects without a new chemical reaction. Preserve the distinction between inferred use, dietary exposure, measured biological effects and hypotheses. Inputs use manufacturer-label composition and traceable online/video usage baselines. See [current T1 research/source policy](../../specifications/T1_FOOD_ASSESSMENT.md#12-current-research-direction-and-source-policy).
+Core supporting research for chemical-to-human-health analysis. Retain route, dose, duration, absorption, metabolism and test-system context. Source-specific ingestion/internal-exposure evidence informs interpretation; consumption behaviour is not an input to the later pre-harvest cultivation scenario.
 
-[Research hub](../README.md) | [Database catalogue](<../../../research notes/catalogues/database_catalog.csv>) | [Independent literature](<../../../research notes/catalogues/literature.csv>)
+[Research hub](../README.md) | [Current T1 contract](../../specifications/T1_FOOD_ASSESSMENT.md)
 
-**Reviewed:** 30 November 2026. **Phase:** research, source review and EDA; current assumptions follow the T1 source policy.
+**Source collection reviewed:** 30 November 2026. **Scope/status reconciled:** 1 December 2026. Discovery access notes describe that review, not a current service check. Acquisition manifests and dated EDA reports establish later local availability and analysis.
 
 Collect research on how agricultural chemicals, their mixtures, food constituents and transformation products behave after ingestion. Include digestion, absorption, distribution, metabolism, excretion and internal exposure.
 
@@ -17,7 +17,7 @@ Collect research on how agricultural chemicals, their mixtures, food constituent
 
 ## Research notes
 
-The [focused chemical-food-health notes](../notes/chemical_food_health.md) collect the latest pathway findings, human-risk research and data limitations. The [study-note CSV](<../../../research notes/notes/chemical_food_notes.csv>) separates source observations, health relevance and gaps.
+The [focused chemical-food-health notes](../chemical_health/chemical_food_health.md) retain earlier pathway findings, human-risk research and data limitations. The [study-note CSV](<../../../research notes/notes/chemical_food_notes.csv>) separates source observations, health relevance and gaps.
 
 [httk](https://github.com/USEPA/CompTox-ExpoCast-httk) and the [ICE files](https://ice.ntp.niehs.nih.gov/downloads/DataonICE/) provide parameter-data candidates. NHANES, GIFT and EFSA food-consumption sources address different parts of exposure research.
 
@@ -27,7 +27,7 @@ The archived [NPIC chlorpyrifos reference](https://npic.orst.edu/factsheets/arch
 
 ### Additional collection: 30 November 2026
 
-[Exposome-Explorer](https://exposome-explorer.iarc.fr/downloads) supplies CSV routes for exposure biomarkers, microbial metabolites and concentrations. Published associations can remain source metadata while our own correlations stay KIV. [HMDB](https://hmdb.ca/about) offers metabolite/biological context, with evidence categories and reuse restrictions to inspect. The independent [INFOGEST protocol](https://www.nature.com/articles/s41596-018-0119-1) provides a digestion-method stream: bioaccessibility is distinct from absorption or a complete human ADME model.
+[Exposome-Explorer](https://exposome-explorer.iarc.fr/downloads) supplies CSV routes for exposure biomarkers, microbial metabolites and concentrations. Published associations retain their original evidence context. Existing FLORA concentration associations are exploratory; chemical-to-health endpoint analysis remains to build. [HMDB](https://hmdb.ca/about) offers metabolite/biological context, with evidence categories and reuse restrictions to inspect. The independent [INFOGEST protocol](https://www.nature.com/articles/s41596-018-0119-1) provides a digestion-method stream: bioaccessibility is distinct from absorption or a complete human ADME model.
 
 ## Database and dataset candidates
 
@@ -50,7 +50,7 @@ Source descriptions and file inventories are discovery evidence. See the catalog
 | DB039 | [EFSA Comprehensive Food Consumption Database](https://www.efsa.europa.eu/en/data-report/food-consumption) | Download/visualisation routes; underlying microdata access differs |
 | DB046 | [Pesticide-gut bacteria metabolomics study data](https://www.nature.com/articles/s41467-025-59747-6) | Study supplement XLSX and MassIVE raw files reported |
 | DB048 | [ChEMBL](https://www.ebi.ac.uk/training/online/courses/chembl-quick-tour/accessing-chembl-data/) | SQLite/PostgreSQL/MySQL; API; targeted downloads |
-| DB054 | [FDA DILIrank 2.0](https://www.fda.gov/science-research notes/liver-toxicity-knowledge-base-ltkb/drug-induced-liver-injury-rank-dilirank-20-dataset) | XLSX and web table |
+| DB054 | [FDA DILIrank 2.0](https://www.fda.gov/science-research/liver-toxicity-knowledge-base-ltkb/drug-induced-liver-injury-rank-dilirank-20-dataset) | XLSX and web table |
 | DB057 | [FDA Total Diet Study analytical results](https://www.fda.gov/food/fda-total-diet-study-tds/fda-total-diet-study-tds-results) | ZIP tab-delimited files; TXT; XLSX; dashboard exports |
 | DB058 | [FDA PFAS food analytical results](https://www.fda.gov/food/environmental-contaminants-food/analytical-results-testing-food-pfas-environmental-contamination) | XLSX and PDF by collection |
 | DB059 | [Human Metabolome Database (HMDB)](https://www.hmdb.ca/downloads) | XML, SDF, spectral files and other exports |

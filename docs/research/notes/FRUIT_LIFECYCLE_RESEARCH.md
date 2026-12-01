@@ -1,10 +1,10 @@
 # The whole fruit journey: research review and coverage map
 
-Reviewed: 30 November 2026. Current priority: fresh fruit before consumption, with banana as one example. Broader fruit/vegetable and processed-food references are retained. This is a literature/discovery pass, not a new numerical EDA or a completed health-risk model.
+Sources reviewed: 30 November 2026. Scope updated: 1 December 2026. Immediate T1 work is chemicals to human health; later product/crop integration covers planting through harvest, inclusive, with banana as one example. This broader lifecycle source review is retained as background where it extends beyond harvest; it is not a new numerical EDA or a completed health-risk model.
 
-The active journey is natural composition and growing environment → applied products → harvest and ripening → commercial washing/treatments/coatings → packaging, transport and storage → ordinary household washing → raw fruit immediately before eating. These events can introduce substances, remove them, change their concentrations or create transformation products. Compare fruit as sold and its raw edible portion after washing; distinguish peel and flesh, with peeling where applicable. Do not assume washing removes every residue. Research includes benefits, adverse findings and little or no change. Pesticides are one part of the scope.
+The later crop-integration pathway is planting and growing environment → products and application history → crop growth, uptake and interactions → composition and residues at harvest. The goal is prevention through cultivation choices. Record species/cultivar, farming method, location, soil/substrate, water, climate, application conditions and compatible crop outcomes. Research includes benefits, adverse findings and little or no change. Pesticides are one part of the scope.
 
-**Scope clarification:** Cooking, frying, juicing, jam-making and manufactured fruit products are background, not the current fruit pathway. The previously collected banana-chip, orange-juice, beverage and preservative-project references remain available for wider research, but cannot directly describe raw-fruit concentrations. Digestion, internal exposure and human effects remain interpretation streams for the substances in raw fruit, rather than extra fruit-handling stages.
+**Scope clarification:** All post-harvest washing, sanitation, coatings, packaging, transport, storage, preparation and consumption factors are outside the active assessment. Washing varies by crop/product and method, so neither ordinarily washed fruit nor a generic washing reduction is the baseline. Existing post-harvest and processed-food references remain background. Health-reference research can inform concerns arising during growth without adding downstream inputs to the scenario. This boundary prioritises preventive action during cultivation; it does not assume that chemical concentrations always peak before harvest.
 
 Use the [stage coverage CSV](<../../../research notes/notes/fruit_lifecycle_coverage.csv>) to navigate questions and data requirements, the [literature catalogue](<../../../research notes/catalogues/literature.csv>) for individual references, and its [Excel view](<../../../research notes/catalogues/research_catalog.xlsx>). Existing topic IDs remain unchanged. A reference entry means a source was retained; its review status states how much was accessible.
 
@@ -31,29 +31,29 @@ These sources are useful for different purposes. The pesticide reviews map mecha
 
 ## 2. Stage-by-stage coverage
 
-L01–L08 and L10 describe the active pre-consumption pathway. L09 is retained as background. L11–L13 provide downstream exposure/health interpretation. Coatings, irradiation and particular preservatives are not applied to every crop or batch. Missing history remains unknown.
+L01–L03 cover active growth-period questions; L04 is active only for maturity and outcomes through harvest. Post-harvest ripening and L05–L10 are background, excluded from active assessment factors. L11–L12 are background exposure references, not scenario inputs; L13 supplies applicable health-endpoint context. The table below retains the wider source inventory, not a list of required user inputs. Missing stage/history remains unknown.
 
 | Stage | Questions and useful observations | Sources already held or added in this pass |
 |---|---|---|
 | L01: Species, cultivar and natural composition | What differs in flesh, peel or seeds? How do acids, sugars, nutrients and naturally occurring toxins vary? | Existing RS032/RS033 ripening/composition studies, RS043 natural toxins and crop-specific T09 notes. |
 | L02: Soil, irrigation and environment | Which substances enter plants? How do soil pH, water chemistry and edible-part uptake change the result? | New RS124 strawberry soil/fruit study; existing RS081 cucumber uptake and RS099 reclaimed-water lettuce research. |
 | L03: Inputs during growth | Fertilisers, pesticides, coformulants, growth regulators and mixtures within/across products; timing and overlapping residues. | Existing product catalogues and processing/dissipation records; supplied RS109/RS111 for reference discovery. Manufacturer-label composition and traceable example-based usage policy remain applicable. |
-| L04: Harvest, maturity and ripening | Ripeness, injury, ethylene, respiration and changing composition in raw fruit. | Existing RS032/RS033 and DB074 UC Davis; RS117/RS118 cooking outcomes are background only. |
-| L05: Washing and sanitation | Removal of contaminants, sanitizer dose, water chemistry/reuse, rinsing and formation of disinfection by-products. | New RS119 laboratory and RS120 commercial wash studies; existing RS049 chlorate context. |
-| L06: Coatings and post-harvest treatments | Formulation, contact time, shelf life, quality, ingredient transfer and possible sensitivities. Include physical treatments. | New RS123 strawberry coatings and RS127 FDA irradiation guidance. |
-| L07: Packaging and food contact | Material composition, actual-food migration, peel/flesh distribution and contact conditions. | New RS125 pear/cardboard experiment; existing DB086 FCCmigex and DB087/DB088 inventories. |
-| L08: Transport, storage and spoilage | Temperature, humidity, atmosphere, duration, bruising and fungal toxin formation. | New RS116 FAO guide, RS121 apple/patulin experiment; existing DB074 and DB085 patulin survey. |
+| L04: Maturity and harvest endpoint — active through harvest | Crop maturity, ripeness, injury and composition at harvest; later ripening is background. | Existing RS032/RS033 and DB074 references require stage review; RS117/RS118 cooking outcomes are background. |
+| L05: Washing and sanitation — background | Post-harvest wash/sanitizer conditions and observations; excluded from active inputs and baselines. | Retain RS119/RS120 and RS049 as source-specific background. |
+| L06: Coatings and post-harvest treatments — background | Post-harvest treatment observations; excluded from active assessment factors. | Retain RS123 and RS127 in their source contexts. |
+| L07: Packaging and food contact — background | Post-harvest material/migration observations; excluded from active assessment factors. | Retain RS125 and DB086–DB088 in their source contexts. |
+| L08: Transport, storage and spoilage — background | Later storage/transport and fungal-toxin observations; excluded from active assessment factors. | Retain RS116/RS121 and DB074/DB085 as background. |
 | L09: Processed products — background | Cooking, frying, juicing and manufactured fruit products sit outside the current raw-fruit pathway. | Retain RS117/RS118, RS122, RS128 and RS007 as background references. |
-| L10: Retail and ordinary household washing | Storage after purchase, washing, edible part and peeling where applicable; compare as-sold and washed raw fruit. | Existing T04 records only where applicable to raw fruit; RS126/DB104 require compatible fresh-fruit categories. |
-| L11: Exposure interpretation | Raw edible-part concentrations, portion/frequency, body weight and other dietary contributions. | Existing DB073 and relevant TDS sources; RS126/DB104 require raw-fruit subset review. RS114 concerns reported behavior. |
-| L12: Internal-exposure interpretation | Bioaccessibility, absorption, metabolism, excretion and medicine interactions relevant to raw-fruit substances. | Existing RS040 INFOGEST, RS054 grapefruit–medicine evidence and RS124 bioaccessibility; not fruit-treatment stages. |
-| L13: Health interpretation | Endpoint-specific dose-response, repeated exposure, susceptibility and mixture effects. | Existing health/mixture resources and RS109/RS111 trails; distinguish laboratory findings from human outcomes. |
+| L10: Retail and ordinary household washing — background | Post-harvest washing, storage and peeling; no generic washing baseline or reduction factor. | Retain applicable T04 and RS126/DB104 leads as background, not growth scenarios. |
+| L11: Consumption/exposure references — background | Consumption and population assumptions are excluded as active scenario factors. | Retain DB073, TDS and RS114/RS126/DB104 as separately labelled research context. |
+| L12: Internal-exposure references — background | Digestion and metabolism references do not add post-harvest inputs to the growth-period scenario. | Retain RS040/RS054/RS124 with their original conditions and limitations. |
+| L13: Health interpretation — reference context | Applicable endpoint/mechanism evidence informs growth-related concerns; retain dose, test system and uncertainty. | Existing health/mixture resources and RS109/RS111; laboratory activity is not proof of human harm. |
 
 ## 3. Related research beyond pesticides
 
 The following references were added after reviewing the supplied material. Primary experiments are distinguished from reviews, methods and guidance. Abstract-level access is sufficient for discovery, but quantitative extraction needs the full methods, results and units.
 
-For the active raw-fruit scope, prioritise RS116, RS121 and RS123–RS125. RS119/RS120 are vegetable-washing method leads requiring fruit-specific applicability checks. RS126 is useful only where raw-fruit categories can be identified. RS106/RS107, RS117/RS118, RS122/RS128 and the RS007 beverage example remain background; their processed-food results are not raw-fruit findings.
+The wider source collection includes post-harvest coating, washing, packaging and storage studies. Those sources remain background; none becomes a default for the planting-to-harvest assessment. Use pre-harvest portions of sources only when stage and matrix are supported.
 
 | ID and source | Connection to FLORA | Review depth / qualification |
 |---|---|---|
@@ -87,28 +87,22 @@ Other routes are already catalogued: DB074 for crop handling, DB085 for apple-pr
 
 ## 5. How the pieces connect
 
-The organizing unit is a **fresh-fruit batch with a sequence of events ending before eating**. Each event can carry a product/formulation, substances, quantities and bases, location, time, conditions and before/after observations. The food measurement target is the raw edible portion, ideally with paired as-sold and ordinarily washed samples. Intake, digestion/internal exposure and defined health endpoints explain relevance downstream. An unknown step stays explicit.
+For later integration, the organizing unit is a **crop batch with events from planting through harvest**. Each growth-period event can carry product/formulation, substances, quantities and bases, location, time, conditions and compatible observations. Target crop condition, composition and residues at harvest, retaining plant part and original measurement basis. Post-harvest events and stage-unknown observations remain separately labelled background; neither washed-food measurements nor consumption assumptions define the baseline. An unknown step stays explicit.
 
 Retain three different combination questions:
 
-1. Products or residues physically meet and react before consumption.
-2. Chemicals change raw-fruit composition or generate products during growth, ripening, washing or storage. Digestion-related transformations are downstream interpretation.
+1. Products or residues physically meet and react during cultivation, through harvest.
+2. Chemicals change crop composition or generate products during growth through harvest. Later ripening, washing, storage and digestion studies remain separately labelled background.
 3. Substances jointly affect biology even without forming a new chemical, including interactions with medicines.
 
 Possible directions include increased effects, reduced effects or no meaningful change. A concentration correlation does not prove any of these mechanisms. “Two individually acceptable products become poisonous together” remains a testable scenario requiring named substances, conditions and dose evidence.
 
-## 6. Current findings and next research
+## 6. Recorded findings and later integration needs
 
-Relevant pre-consumption research connects wash systems to by-products, storage to fungal toxins, packaging to migration and soil properties to edible-part uptake. Cooking studies are background. These findings do not establish that every treatment harms consumers. Benefit, hazard, exposure and observed disease are different outcomes.
+The wider historical review connects wash systems to by-products, storage to fungal toxins, packaging to migration and soil properties to edible-part uptake. Cooking studies are background. These findings do not establish that every treatment harms consumers. Benefit, hazard, exposure and observed disease are different outcomes.
 
-The completed [140-hypothesis EDA](../reports/HYPOTHESIS_EDA_2026-11-30.md) remains a concentration-focused pass on the acquired data. This review does not rerun it or relabel its clusters as safety classes. Coverage of natural composition, packaging, sanitation, preservation and exposure needs further quantitative acquisition; broad literature coverage is not equivalent to a linked numerical dataset.
+The completed [140-hypothesis EDA](../../archive/reports/HYPOTHESIS_EDA_2026-11-30.md) remains a concentration-focused pass on the acquired data. This review does not rerun it or relabel its clusters as safety classes. Coverage of natural composition, packaging, sanitation, preservation and exposure needs further quantitative acquisition; broad literature coverage is not equivalent to a linked numerical dataset.
 
-Next actions:
-
-1. Prioritise raw-fruit measurements before/after ordinary washing, separating surface, peel and flesh and retaining all relevant pre-harvest/post-harvest histories.
-2. Obtain reusable tables for selected RS121 and RS123–RS125 cases. Review RS119/RS120 for transferable washing methods; recover DB104 only as a raw-fruit subset candidate, with native units preserved.
-3. Add source-level extraction fields for crop/cultivar, part, ripeness, treatment and control, concentration basis, time, temperature, pH, detection limits and sample size. Capture unchanged outcomes and treatment benefits too.
-4. Expand the existing hypothesis backlog across these stages after checking available variables; choose endpoints per experiment. Preserve the current 140-hypothesis results as their own completed pass.
-5. Build a first connected case only when the treatment-to-food and food-to-exposure links are supported. Keep manufacturer labels, provisional usage assumptions and actual observations distinct; the farmer-friendly plant/product selection workflow remains the intended interface.
+Later integration needs include sourced growth-period product/application histories, growing conditions and measured crop/part outcomes at harvest; exact formulation and source-unit extraction; and a bounded endpoint with validation. Stage-unknown monitoring remains unknown. The immediate work is the [chemical-to-health evidence base](../chemical_health/README.md); see [current work](../../TODO.md).
 
 This pass adds 24 literature records (RS105–RS128), one aggregate-data candidate (DB104) and 13 stage-coverage records. It adds no newly acquired raw scientific dataset, trained model or clinical risk estimate. Existing measurements, raw files, the supplied PDF and earlier EDA outputs are preserved.

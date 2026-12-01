@@ -1,10 +1,10 @@
 # T07: Food composition, nutrition and natural radioactivity
 
-Retain natural crop/food constituents when investigating chemicals and mixtures: preparation or combined ingestion may change exposure or biological action. Investigate interaction hypotheses and their potential extent without assuming a food pair is toxic. Manufacturer declarations and inferred usage remain separate from measured food composition and activity. Inputs use manufacturer-label composition and traceable online/video usage baselines. See [current T1 research/source policy](../../specifications/T1_FOOD_ASSESSMENT.md#12-current-research-direction-and-source-policy).
+Supporting references for natural constituents and later crop/food integration. Preparation/combined-ingestion and radioactivity examples retain their source context; they do not imply a universal food-pair toxicity rule. Immediate work is chemical identity and human-health evidence.
 
-[Research hub](../README.md) | [Database catalogue](<../../../research notes/catalogues/database_catalog.csv>) | [Independent literature](<../../../research notes/catalogues/literature.csv>)
+[Research hub](../README.md) | [Current T1 contract](../../specifications/T1_FOOD_ASSESSMENT.md)
 
-**Reviewed:** 30 November 2026. **Phase:** research, source review and EDA; current assumptions follow the T1 source policy.
+**Source collection reviewed:** 30 November 2026. **Scope/status reconciled:** 1 December 2026. Discovery access notes describe that review, not a current service check. Acquisition manifests and dated EDA reports establish later local availability and analysis.
 
 Preserve the original banana-composition and potassium-40 research alongside nutrition, bioactive constituents, cultivar/ripeness variation and broader fruit/vegetable composition research.
 

@@ -1,10 +1,40 @@
 # FLORA research and findings log
 
+> Dated research history. Counts, access notes and proposed work describe their individual entries; later milestones supersede earlier implementation/status statements. See [current work](../../TODO.md).
+
+## 1 December 2026: pre-harvest catalogue, reaction and hazard EDA
+
+Completed the first six-outcome planting-to-harvest research batch; see the [findings report](../../research/reports/PREHARVEST_CATALOGUE_EDA_2026-12-01.md). Reviewed online product/reactivity/health sources and acquired 14/14 separate snapshots. Reused existing EPA/Taiwan datasets rather than duplicating earlier raw acquisition.
+
+The full EDA screens 3,303 growth-period pesticide candidates from 19,629 all-sector EPA products, retains 3,958 active declarations / 464 PC codes and 291 co-declared pairs, and analyses 8,988 fertilisers / 33,818 component declarations. Exact-CAS matching retains 47 ambiguous codes and 99 absent crosswalk entries; 137 PC codes link to selected health-reference values. Eight products without ingredient exports, four unresolved pesticide percentages and 97 missing fertiliser values remain explicit.
+
+Added three reviewed growth-period formulation records, nine label declarations, six condition-specific interaction records, nine route/product-specific hazard records and 252 source-line-linked aqueous/phase equations. NIOSH references, label restrictions, precipitation/speciation and consumer-risk questions remain distinct. Source-label use restrictions and unknown coformulants are retained. Original declared lexical amounts and units are preserved; nutrient fractions are not added to totals again.
+
+Representative/full source validation and EDA passed; ten new offline regression cases cover data grain, missingness, scope and acquisition integrity. Complete CSVs, summary/validation/provenance, review workbook and figure are under new pre-harvest EDA paths. Existing source datasets, prior results and T1 executable behaviour are unchanged. No risk model was trained; product/application-to-harvest outcome links and applicability/model validation remain pending.
+
+## 1 December 2026: planting-through-harvest scope and prevention priority
+
+Active T1 conditions now run from planting through harvest, inclusive: plant type, farming method, location, soil/substrate, water, climate, products and application/interaction history. The purpose is to inform preventive cultivation choices. Post-harvest factors are excluded; washing varies by crop/product and method and must not define a baseline or generic reduction factor. This decision boundary does not establish that chemical concentrations are universally greatest before harvest.
+
+Aligned the current specification, guides, workflow and lifecycle coverage classifications. All four curated orange scenarios are post-harvest and remain historical retrieval examples; reviewed growth-period scenarios, matched application-to-harvest outcomes, prototype stage applicability and endpoint validation remain pending. Existing scientific data, source identifiers, historical results and executable behaviour have not been relabelled or changed. Earlier entries describing a through-washing priority are historical, superseded by this entry and the current specification.
+
+## 30 November 2026: parallel consolidation, manufacturer/study collection and first T1 prototype
+
+The user authorised the next workstreams in parallel. Built validated linked T1 views, collected two reviewed citrus manufacturer products and their source-labelled method scenarios, and implemented a bounded terminal/Excel evidence-retrieval workflow. The [worked-case report](../reports/T1_ORANGE_PROTOTYPE_2026-11-30.md) links commands, inputs, output examples and remaining gaps. Orange is a worked case; broader EDA and crop coverage continue.
+
+Consolidation retains 20,943 exact-positive measurements, 13,730 source units, 309 analyte labels / 181 unique reference matches, 254 original associations and 48 linked parent/metabolite rows. Stable IDs and all original source-column values are checked; origin and cluster evidence is carried forward without refitting. Generated tables and per-run assessments are under ignored `data/processed/`.
+
+Curated records retain two products, four ingredient statements and four manufacturer-label scenarios. Deccozil's percentage basis and label/name/CAS equivalence remain unresolved; CitrusStor's explicit 22.8% w/w supports declared ingredient mass only for a known user-reported product mass. Undisclosed remainders are not identified coformulants. Three study records and 26 extracted measurements preserve matrix, treatment conditions, group/trial design and original qualifiers, including three printed zeros that are not treated as exact concentration zeros. Four additional PDFs have a separate manifest and reproducible supplemental downloader; the original 52-file manifest is preserved.
+
+The prototype supports produce-only and crop/product selection, Excel input, label-method alternatives, optional mass overrides, monitoring findings, source-qualified study results and explicit gaps. The reviewed orange product case returns 216 observed records in four source/matrix/analyte groups, eight existing associations and a 17-sheet workbook. It flags the label CAS conflict, does not stack alternative methods, and does not apply study washing factors to monitoring values. Product-to-fruit concentration, clinical prediction, substitutions and T2 exchange remain pending.
+
+Representative/full consolidation, CLI/Excel runs, targeted quantity/source/qualifier tests and supplemental immutable-download tests are completed. Earlier EDA results and raw source bytes are checked and preserved. Source fingerprints identify the exact consolidated/curated inputs used by each report. No inference from selected product to measured fruit concentration or human harm is invented.
+
 ## 30 November 2026: folder cleanup and documentation navigation
 
 Retained the existing top-level structure and per-pass EDA folders. Moved five global metric/environment/completion JSON files into `EDA/metadata/`, the supplied Singapore PDF into `research notes/papers/`, and the extensionless test-folder purpose note to `test_cases/README.md`. Verified a representative PDF move before the batch; all seven moves were byte-checked and recorded in the [cleanup audit](<../../../research notes/acquisition/workspace_cleanup_2026-11-30.csv>). The test README was then clarified as documentation. Earlier relocation audits remain historical records of their original moves.
 
-Updated shared EDA path consumers and ignore rules for the metadata folder. Added the [report reading-order index](../reports/README.md), a supplied-paper index and current folder descriptions. Corrected current inventory counts to 104 database/reference candidates and 128 literature/reference records; historical discovery totals are explicitly separated from current status. Linked the completed concentration/clustering and monitoring follow-up passes from readiness and workflow documentation. The fresh-fruit-through-washing assessment priority and broader ongoing EDA remain unchanged.
+Updated shared EDA path consumers and ignore rules for the metadata folder. Added the [report reading-order index](../../research/reports/README.md), a supplied-paper index and current folder descriptions. Corrected current inventory counts to 104 database/reference candidates and 128 literature/reference records; historical discovery totals are explicitly separated from current status. Linked the completed concentration/clustering and monitoring follow-up passes from readiness and workflow documentation. The fresh-fruit-through-washing assessment priority and broader ongoing EDA remain unchanged.
 
 Scientific source files, the supplied PDF's content, catalogues, existing tables, figures and workbooks are preserved. Generated Python caches are removed after verification. No new scientific analysis, model fit or finding is introduced by the cleanup.
 
@@ -20,7 +50,7 @@ Saved the [follow-up report](../reports/MONITORING_FOLLOWUP_2026-11-30.md), [17-
 
 ## 30 November 2026: continued EDA and all-cohort K-means/EM
 
-The user explicitly requested that EDA continue across available data while K-means and expectation-maximisation/Gaussian mixtures investigate the selected concentration target. Fresh fruit before eating remains the assessment priority; broader food, growth, composition, processing, mixture and health-reference EDA is retained and continues in its own context.
+The user explicitly requested that EDA continue across available data while K-means and expectation-maximisation/Gaussian mixtures investigate the selected concentration target. The analysis at that date focused on fresh fruit before eating; broader food, growth, composition, processing, mixture and health-reference EDA is retained and continues in its own context.
 
 Created `EDA/scripts/raw_fruit_eda.py`, reusing established numeric, monitoring, rank-association and explicit metabolite-link logic. After representative pilots, the full run reconciled 32,283 monitoring adapter rows, 20,943 exact-positive analyte records and 13,730 source sample units across UK, FDA, California and Canada. Source programmes, food labels and FDA portion codes remain separate. Qualified/trace/nondetected results are not assigned zero. Fresh-fruit candidate labels provide 10,369 positive records / 3,453 positive sample units; preparation/washing remains unresolved.
 
@@ -30,7 +60,7 @@ Both requested clustering methods were run for every eligible profile: 37 profil
 
 Saved the [continued EDA report](../reports/RAW_FRUIT_EDA_2026-11-30.md), [23-sheet workbook](../../../EDA/workbooks/raw_fruit_eda.xlsx), 22 top-level review CSVs, reference audits and figures. Updated EDA instructions, target-register navigation, T1 and workflow state. All 52 raw hashes, all 340 prior table statuses/output paths, every selected model assignment and workbook/CSV counts reconcile. The original 140-hypothesis register/results remain unchanged. Paired washing, product/application-to-fruit and exposure/health links remain analysis inputs to acquire; DB104 is still an unacquired candidate.
 
-## Current scope clarification — 30 November 2026
+## Scope clarification recorded on 30 November 2026
 
 The user clarified that the active research subject is fresh fruit before cooking or eating, ordinarily washed and eaten raw. Follow composition, growth inputs and mixtures, harvest/ripening, commercial washing/treatments/coatings, packaging, transport, storage and household washing up to the raw edible portion immediately before eating. Prioritise paired as-sold/washed measurements, separating peel/flesh and noting peeling where applicable. Do not assume washing removes all residues.
 
@@ -41,11 +71,11 @@ Current decisions are recorded in the latest entry and the [current T1 research/
 **Phase:** Research / findings (active).  
 **Last reviewed:** 30 November 2026.
 
-This is the ongoing record of source discovery, independent literature, project reports, theory, candidate datasets and open questions across FLORA. Start with the [topic-based research hub](../README.md). Useful related research is retained without requiring it to support a claim or link to a dataset. Correlations are KIV for later dataset selection and EDA. Implementation milestones remain later work. Entries describe the evidence actually reviewed; finding a source is not validation of a FLORA recommendation.
+This is the ongoing record of source discovery, independent literature, project reports, theory, candidate datasets and open questions across FLORA. Start with the [topic-based research hub](../../research/README.md). Useful related research is retained without requiring it to support a claim or link to a dataset. Correlations are KIV for later dataset selection and EDA. Implementation milestones remain later work. Entries describe the evidence actually reviewed; finding a source is not validation of a FLORA recommendation.
 
 ## Research records
 
-- [Initial GitHub, database and paper review](../notes/T1_SOURCE_REVIEW.md): preserves the five user-supplied links, earlier candidates, banana papers and their applicability limits.
+- [Initial GitHub, database and paper review](../../research/notes/T1_SOURCE_REVIEW.md): preserves the five user-supplied links, earlier candidates, banana papers and their applicability limits.
 - [Database catalogue](<../../../research notes/catalogues/database_catalog.csv>): 50 entries that can be opened in Excel. Each has an ID, contents, evidence type, scope, access/format, reuse status, source links, review date and next check. Includes earlier databases and newly discovered resources.
 - [Banana collection plan](../plans/BANANA_RESEARCH.md): growth conditions, products, mixtures, composition and end-product records.
 - [Blank research workbook](../../../data/templates/banana_research_template.xlsx): collection template; no scientific observations have been populated yet.
@@ -171,7 +201,7 @@ Completion for this pass: earlier findings remain linked, 20 database/dataset en
 
 Current scope clarified: research is an independent collection across the whole project, including mixtures inside fertilisers/pesticides as well as between products, food residues and transformations, human digestion/metabolism, cellular effects and health outcomes. A useful source does not need a supporting-claim role, linked report or downloadable dataset. Correlations and causal analysis remain KIV for later EDA. Earlier entries and their snapshot counts remain investigation history.
 
-Created the [research hub](../README.md) with eight topic pages, expanded the [data catalogue](<../../../research notes/catalogues/database_catalog.csv>) from 20 to 50 entries while preserving original metadata/IDs, and added [28 independent literature/reference records](<../../../research notes/catalogues/literature.csv>). An [Excel view](<../../../research notes/catalogues/research_catalog.xlsx>), [16 named-file groups/routes](<../../../research notes/acquisition/downloads.csv>), and [access checks](<../../../research notes/acquisition/access_checks.csv>) make the collection navigable.
+Created the [research hub](../../research/README.md) with eight topic pages, expanded the [data catalogue](<../../../research notes/catalogues/database_catalog.csv>) from 20 to 50 entries while preserving original metadata/IDs, and added [28 independent literature/reference records](<../../../research notes/catalogues/literature.csv>). An [Excel view](<../../../research notes/catalogues/research_catalog.xlsx>), [16 named-file groups/routes](<../../../research notes/acquisition/downloads.csv>), and [access checks](<../../../research notes/acquisition/access_checks.csv>) make the collection navigable.
 
 New closely matched resources include CIRAD banana multi-cycle growth/nitrogen files, a Colombian irrigation CSV, a banana soil/fertiliser raw Excel supplement, public fertiliser analyses and pesticide labels, NIEHS mutation/genetox and endpoint files, toxicokinetic parameters, human biomonitoring, gut-microbe metabolomics, and cellular expression studies. Topic notes preserve source types, versions and review limits.
 
@@ -258,7 +288,7 @@ Extended the shared EDA, CSV/Excel outputs, source catalogue, independent litera
 
 Retained all eight original top-level project folders. Grouped 76 files into specification, research-topic/plan/note/log/report, catalogue, acquisition, script, template, EDA-workbook and EDA-table subfolders. The 52 original raw files retained their paths and content. Validated representative document links before the batch, checked byte identity at each move, and recorded a [relocation audit](<../../../research notes/acquisition/file_relocations_2026-11-30.csv>). Updated Markdown navigation, workbook references and script input/output routing.
 
-The [readiness assessment](../reports/DATA_READINESS.md) concludes that focused EDA/consolidation can proceed now. The next work is compatible identifier/unit mappings and crop/chemical-specific analysis, alongside targeted acquisition of labels, application-to-edible-residue trials and exposure context. General product-to-human-risk prediction still lacks those links, applicable mixture endpoints and a validation/reuse plan. Official EPA label, FAO/JMPR trial, USDA monitoring and EFSA exposure routes are documented. The organisation/readiness update adds no new scientific datasets or model training; a representative existing analysis is rerun to check the relocated pipeline.
+The [readiness assessment](../../research/reports/DATA_READINESS.md) concludes that focused EDA/consolidation can proceed now. The next work is compatible identifier/unit mappings and crop/chemical-specific analysis, alongside targeted acquisition of labels, application-to-edible-residue trials and exposure context. General product-to-human-risk prediction still lacks those links, applicable mixture endpoints and a validation/reuse plan. Official EPA label, FAO/JMPR trial, USDA monitoring and EFSA exposure routes are documented. The organisation/readiness update adds no new scientific datasets or model training; a representative existing analysis is rerun to check the relocated pipeline.
 
 ## 30 November 2026: manufacturer labels, inferred usage and the central health investigation
 
@@ -295,7 +325,7 @@ The user clarified that pesticide exposure is only one part of FLORA: investigat
 
 Added RS105–RS128: ten supplied sources plus 14 related research/guidance references. New cases cover banana maturity/frying chemistry, laboratory and commercial produce washing, apple storage/patulin and preservation, strawberry coatings, soil-to-strawberry metal transfer/bioaccessibility, cardboard-to-pear migration, orange-juice processing and food-as-eaten exposure. Keep primary experiments, reviews, educational reports, guidance and secondary communication distinct. Retain benefits, unchanged outcomes and adverse findings without requiring every source to support a claim.
 
-Created the [whole-fruit lifecycle review](../notes/FRUIT_LIFECYCLE_RESEARCH.md) and [13-stage coverage CSV](<../../../research notes/notes/fruit_lifecycle_coverage.csv>). Updated the T1 scope, research navigation and workflow state. Current inventories: 128 literature/reference records, 104 database/reference candidates, 58 file routes and 29 access checks. Updated the Excel catalogue and repaired two earlier folder-rename corruptions in external URL cells against their existing CSV values (DB002 and DB054); earlier scientific records were retained.
+Created the [whole-fruit lifecycle review](../../research/notes/FRUIT_LIFECYCLE_RESEARCH.md) and [13-stage coverage CSV](<../../../research notes/notes/fruit_lifecycle_coverage.csv>). Updated the T1 scope, research navigation and workflow state. Current inventories: 128 literature/reference records, 104 database/reference candidates, 58 file routes and 29 access checks. Updated the Excel catalogue and repaired two earlier folder-rename corruptions in external URL cells against their existing CSV values (DB002 and DB054); earlier scientific records were retained.
 
 DB104 identifies the Singapore Total Diet Study's article/aggregate supplement tables. The supplement route was inaccessible; no new raw source file or individual microdata is claimed acquired. Its 2,014-person dietary survey is distinct from the 1,040-person awareness survey in the user's PDF. Published aggregate concentrations, reported behavior, laboratory effects and human disease outcomes remain different kinds of evidence.
 

@@ -1,0 +1,15 @@
+asset_id,source_id,file_name,url,landing_url,kind,required_markers,user_agent
+PHREEQC_DAT,PHREEQC,phreeqc.dat,https://raw.githubusercontent.com/phreeqc-dev/phreeqc/master/database/phreeqc.dat,https://www.usgs.gov/software/phreeqc-version-3/,dat,SOLUTION_SPECIES;PHASES,
+CAMEO_GROUPS,DB003,reactive_groups.html,https://cameochemicals.noaa.gov/browse/react,https://cameochemicals.noaa.gov/,html,Reactive Group,
+CAMEO_AMMONIUM,DB003,ammonium_sulfate.html,https://cameochemicals.noaa.gov/chemical/10477,https://cameochemicals.noaa.gov/,html,AMMONIUM SULFATE;7783-20-2,
+CAMEO_LIME,DB003,calcium_hydroxide.html,https://cameochemicals.noaa.gov/chemical/8386,https://cameochemicals.noaa.gov/,html,CALCIUM HYDROXIDE;1305-62-0,
+CAMEO_BORIC,DB003,boric_acid.html,https://cameochemicals.noaa.gov/chemical/8334,https://cameochemicals.noaa.gov/,html,BORIC ACID;10043-35-3,
+NIOSH_AMMONIA,NIOSH,ammonia.html,https://www.cdc.gov/niosh/npg/npgd0028.html,https://www.cdc.gov/niosh/npg/,html,7664-41-7;Ammonia,
+NIOSH_LIME,NIOSH,calcium_hydroxide.html,https://www.cdc.gov/niosh/npg/npgd0092.html,https://www.cdc.gov/niosh/npg/,html,1305-62-0;Calcium hydroxide,
+NIOSH_COPPER,NIOSH,copper.html,https://www.cdc.gov/niosh/npg/npgd0150.html,https://www.cdc.gov/niosh/npg/,html,7440-50-8;Copper,
+YARA_PAGE,MFR_YARA,calcinit.html,https://www.yara.us/crop-nutrition/fertilizer-products/yaraliva/yaraliva-calcinit15.5-0-0/,https://www.yara.us/,html,CALCINIT,Mozilla/5.0
+LABEL_CALCINIT,MFR_YARA,calcinit_label.pdf,https://www.yara.us/contentassets/280676bbae1c466799e9d22b57225584/yaraliva-calcinit-50lb-label.pdf,https://www.yara.us/crop-nutrition/fertilizer-products/yaraliva/yaraliva-calcinit15.5-0-0/,pdf,Ammonium Calcium Nitrate Double Salt;15.5,Mozilla/5.0
+BONIDE_SULFUR_PAGE,MFR_BONIDE,sulfur.html,https://bonide.com/product/sulfur-plant-fungicide-dust/,https://bonide.com/,html,Sulfur,Mozilla/5.0
+LABEL_SULFUR,MFR_BONIDE,sulfur_label.pdf,https://www3.epa.gov/pesticides/chem_search/ppls/000004-00062-20210401.pdf,https://bonide.com/product/sulfur-plant-fungicide-dust/,pdf,Sulfur;4-62,
+BONIDE_COPPER_PAGE,MFR_BONIDE,copper.html,https://bonide.com/captain-jacks/product/liquid-copper-fungicide-conc,https://bonide.com/,html,Copper,Mozilla/5.0
+LABEL_COPPER,MFR_BONIDE,copper_label.pdf,https://files.plytix.com/api/v1.1/file/public_files/pim/private/assets/43/37/8d/5e/5e8d3743202d9eba64d3af60/texts/23/9b/42/60/60429b2369f6e37cd386c0ca/l811.pdf,https://bonide.com/captain-jacks/product/liquid-copper-fungicide-conc,pdf,Copper Octanoate;67702-2-4,

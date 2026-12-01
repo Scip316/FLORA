@@ -1,64 +1,91 @@
 # Exploratory data analysis
 
-Latest extension: [reporting states, origin and full-reference by-products](../docs/research/reports/MONITORING_FOLLOWUP_2026-11-30.md), with a [17-sheet workbook](workbooks/monitoring_followup.xlsx). It distinguishes nondetection/trace states, adds 37 origin-label tests, expands exact identities to 181 labels and describes origin composition for the 74 existing cluster fits. The earlier concentration/cluster outputs are preserved.
+Immediate focus: [chemical identity and human-health evidence](../docs/research/chemical_health/README.md). Existing scripts implement distinct historical/supporting passes; none is a validated general health-risk predictor.
 
-After `raw_fruit_eda.py` outputs exist, reproduce this follow-up with:
+## Layout and dependencies
 
-```powershell
-python EDA/scripts/monitoring_followup.py --sample
-python EDA/scripts/monitoring_followup.py
-```
-
-Outputs are under `tables/monitoring_followup/` and `figures/monitoring_followup/`; sample runs use their own subfolders. Named-result counts can be zero within a reporting scope; no missing or nondetected concentration is replaced with zero. Origin contrasts are conditional on positive concentrations, and exact identity matches do not establish exposure or harm.
-
-Analysis scripts and generated results live here. The [complete EDA report](../docs/research/reports/EDA_COMPLETE_2026-11-30.md) records findings for the 52 acquired files / 27 sources, covering 340 tables. Original databases live in `data/raw/`; notes and source inventories live in `research notes/`.
-
-| Location | Contents |
+| Folder | Contents |
 |---|---|
-| `scripts/` | Baseline, expanded and completion/export scripts, plus pinned EDA dependencies. |
-| `metadata/` | Global baseline/expanded metrics, environment snapshots and acquired-batch completion JSON. |
-| `tables/` | Derived CSVs by topic, file/table completion matrices and quality exceptions. |
-| `figures/` | Exportable analysis figures. |
-| `workbooks/` | Excel results and navigation. |
-| `tables/<pass>/*.json` | Per-pass run summaries, clustering diagnostics and validation beside the corresponding tables. |
+| scripts/ | Analysis/export code and requirements.txt |
+| metadata/ | Global acquired-batch profiles, metrics and environment snapshots |
+| tables/ | Complete CSV results, per-pass summaries/validation and input fingerprints |
+| figures/ | Exportable figures |
+| workbooks/ | Review workbooks, with preview limits where stated |
 
-Generated outputs are ignored by Git; scripts and this guide remain tracked candidates. Download the source files with the [download workflow](../downloads/README.md), then run from the repository root:
+Generated folders are ignored by Git. Source scripts and [pinned dependencies](scripts/requirements.txt) remain versionable. [req.txt](../req.txt) is a full historical environment freeze, not a minimal installation manifest.
+
+Run commands from the repository root in the existing compatible Python environment. Acquire source files via the [download guide](../downloads/README.md). Source bytes are checked against manifests; preserve original units, qualified/nondetected values and source-specific record grain.
+
+## Formula identity export
+
+[chemistry_formulas.py](scripts/chemistry_formulas.py) was recovered from a complete staging file. Its outputs have not yet been validated. It requires the original DB005 workbook, acquired chemistry JSON snapshots/manifests and the full pre-harvest EPA ingredient-summary table.
 
 ```powershell
-python EDA/scripts/eda.py
-python EDA/scripts/complete_eda.py
-python EDA/scripts/finish_eda.py
+python -B EDA/scripts/chemistry_formulas.py
 ```
 
-Use the [pinned EDA dependencies](scripts/requirements.txt) for these analyses. The root [req.txt](../req.txt) records the full default Python environment from `python -m pip freeze`; it is an environment snapshot, rather than a minimal project dependency list. The optional Access-reader packages came from an isolated installation and are included in the EDA dependency list.
+Outputs under tables/chemistry/: original formula/structure fields, exact-CAS candidates, pesticide formula coverage, summary, validation and input fingerprints. Multiple formulas, lexical differences and unknown matches remain explicit. This is identity analysis, not chemical-to-health endpoint EDA.
 
-Raw files are verified against the [acquisition manifest](<../research notes/acquisition/acquisition_manifest.csv>) before analysis. Preserve missing/qualified results, source-specific units and the distinction between measured observations, reference records, calculations and hypotheses. Further EDA follows defined questions and new data; no universal mixture-safety or human-harm predictor is implied by these outputs.
+## Pre-harvest product, reaction and hazard EDA
 
+The [completed supporting report](../docs/research/reports/PREHARVEST_CATALOGUE_EDA_2026-12-01.md) covers 3,303 screened EPA growth candidates, 8,988 fertiliser registrations, three reviewed formulations, 252 aqueous/phase equations, six condition records and selected health-reference coverage.
+
+```powershell
+python -B EDA/scripts/preharvest_products.py --sample
+python -B EDA/scripts/preharvest_products.py
+```
+
+Requires the acquired original and pre-harvest sources plus validated upstream product/reference exports used by the script. Full CSVs and validation live under tables/preharvest/; sample outputs are separate. The [workbook](workbooks/preharvest_products.xlsx) previews long tables to 2,000 rows and links complete CSVs. The figure is under figures/preharvest/full/.
+
+Co-declaration, precipitation, plant injury and human toxicity remain distinct. Source hazards and illustrative speciation are not measured crop exposure.
+
+## Historical acquired-data baseline
+
+The [archived original-batch report](../docs/archive/reports/EDA_COMPLETE_2026-11-30.md) covers 52 files / 27 source IDs / 340 profiled tables. Reproduce in dependency order:
+
+```powershell
+python -B EDA/scripts/eda.py
+python -B EDA/scripts/complete_eda.py
+python -B EDA/scripts/finish_eda.py
+```
+
+The completion pass uses access-parser for DB068, with the existing narrow column-ID metadata correction; the upstream row decoder is unchanged. The earlier isolated installation can be selected using complete_eda.py --access-package-path. No system ODBC driver is required for that path.
+
+Generic profiles identify candidate headers and structural coverage; explicit source adapters establish observation meaning. Preserve malformed-identity exceptions and unresolved quantity bases rather than replacing them with guessed values.
 
 ## Hypothesis-driven pass
 
-The user selected measured residue concentration, with by-products and human-health links, as the first target. The [140-hypothesis register](<../research notes/hypotheses/HYPOTHESES.md>) has a result or explicit data gap for every question. Read the [findings report](../docs/research/reports/HYPOTHESIS_EDA_2026-11-30.md) and [review workbook](workbooks/hypothesis_eda.xlsx): 77 association/descriptive analyses, 10 coverage audits, 25 insufficient comparisons and 28 paired-data requirements. Three of 88 inferential contrasts pass the global BY screen. K-means/GMM fits are exploratory joint concentration profiles, with fragile partitions; they are not a health-risk predictor.
-
-After the baseline tables above exist, run:
+The [140-question register](<../research notes/hypotheses/HYPOTHESES.md>) and [dated report](../docs/archive/reports/HYPOTHESIS_EDA_2026-11-30.md) describe the earlier concentration, processing, persistence, crop, assay and by-product analyses. Run after baseline exports exist:
 
 ```powershell
-python EDA/scripts/hypothesis_eda.py --sample
-python EDA/scripts/hypothesis_eda.py
+python -B EDA/scripts/hypothesis_eda.py --sample
+python -B EDA/scripts/hypothesis_eda.py
 ```
 
-Results are under `tables/hypotheses/`, the figure under `figures/hypotheses/`, and the workbook under `workbooks/`. The tracked register and target contract stay in `research notes/hypotheses/`. Current source raw data and earlier scientific outputs are preserved.
+Outputs: tables/hypotheses/, figures/hypotheses/, workbooks/hypothesis_eda.xlsx. These are exploratory analyses, not a preregistered health model.
 
 ## Continued EDA and concentration clustering
 
-The [continued EDA report](../docs/research/reports/RAW_FRUIT_EDA_2026-11-30.md) extends all four acquired monitoring programmes: UK, FDA, California and Canada. The first-pass EDA of every acquired source and the 140-hypothesis pass remain available. Fresh fruit before eating is the assessment priority; broader vegetable, processed-food, growth, composition, mixture and health-reference EDA continues in its own source context.
+The [dated extension](../docs/archive/reports/RAW_FRUIT_EDA_2026-11-30.md) adds UK, FDA, California and Canada concentration analyses. After upstream exports:
 
 ```powershell
-python EDA/scripts/raw_fruit_eda.py --sample
-python EDA/scripts/raw_fruit_eda.py
+python -B EDA/scripts/raw_fruit_eda.py --sample
+python -B EDA/scripts/raw_fruit_eda.py
+python -B EDA/scripts/monitoring_followup.py --sample
+python -B EDA/scripts/monitoring_followup.py
 ```
 
-The script reuses existing source tables, strict numeric parsing, rank-correlation and explicit metabolite-link adapters. It adds California/Canada concentration extraction, all-cohort distributions, eligible within-cohort associations, K-means and EM/GMM, resampling diagnostics, origin/influence sensitivities and cross-programme comparison tables. Programmes, commodity labels and FDA portion codes remain separate. No missing or nondetected concentration is filled with zero.
+Outputs stay under tables/raw_fruit/ and tables/monitoring_followup/, with corresponding figures and workbooks. Sample runs use separate subfolders. The [monitoring report](../docs/archive/reports/MONITORING_FOLLOWUP_2026-11-30.md) documents reporting states, origin tests and expanded identities.
 
-K-means uses standardised log10 joint concentrations and searches k=2–6 by silhouette. Full-covariance EM/GMM searches 1–5 components by BIC. Both methods receive twenty 80% subsample refits including preprocessing. Candidate groups under five samples or with median ARI below 0.7 are flagged; these are exploratory checks, not validated safety thresholds. Both concentration axes define the clusters; separate association tests quantify field relationships. Preparation and washing are unresolved unless measured by the source.
+Source programmes, matrices, portions and detection states remain separate. Clusters, positive-only associations and origin contrasts do not establish causal effects or safety classes. These commands reproduce historical broad EDA; they do not filter all records to pre-harvest observations.
 
-Outputs: [review workbook](workbooks/raw_fruit_eda.xlsx), `tables/raw_fruit/` and `figures/raw_fruit/`. Sample outputs have their own `sample/` subfolders. The full run includes background-food analyses while keeping their scope labels distinct from the raw-fruit target. Detailed source and stage coverage identify measurements still unavailable for further EDA.
+## Historical T1 consolidation
+
+[consolidate_assessment.py](scripts/consolidate_assessment.py) builds linked views from validated full monitoring exports for the [retrieval executable](../T1_Pipeline/README.md):
+
+```powershell
+python -B EDA/scripts/consolidate_assessment.py --sample
+python -B EDA/scripts/consolidate_assessment.py
+```
+
+Outputs: data/processed/t1/ and its separate sample/ folder. The [contract](../docs/research/notes/T1_DATA_CONTRACT.md) defines original-field preservation, IDs, validation flags and unresolved stage/preparation metadata. Consolidation does not refit the earlier analyses or infer product-to-crop transfer.

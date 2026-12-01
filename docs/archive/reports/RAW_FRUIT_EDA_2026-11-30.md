@@ -1,6 +1,10 @@
 # Continued EDA: concentrations, K-means and EM
 
-Date: 30 November 2026. Active assessment: fresh fruit through ordinary washing, immediately before eating. Broader EDA continues, including background foods in separate cohorts.
+> Historical report. Findings and original source scope are retained; earlier priorities and follow-up proposals describe this pass. Current work: [chemicals to human health](../../research/chemical_health/README.md).
+
+> Scope update, 1 December 2026: The later T1 cultivation window is planting through harvest. This dated report retains its original broader scope and results. Post-harvest evidence is background; stage-unknown monitoring is not automatically harvest data. Washing is not an active assessment baseline.
+
+Date: 30 November 2026. Original analysis scope at the report date: fresh fruit through ordinary washing, immediately before eating. This is outside the later cultivation scenario boundary. Broader EDA continues, including background foods in separate cohorts.
 
 ## Outcome
 

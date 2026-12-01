@@ -1,10 +1,10 @@
 # T01: Crop growth, varieties and end-product outcomes
 
-Track chemicals added before and during growth, manufacturer-label composition and provisional online/video usage baselines alongside crop development. Link treatment, crop/part and timing to edible-food properties and potential human-health pathways; dose-response uncertainty remains a research task. See [current T1 research/source policy](../../specifications/T1_FOOD_ASSESSMENT.md#12-current-research-direction-and-source-policy).
+Supporting research for later crop/application-to-harvest integration. Immediate T1 work is chemicals to human health. Crop growth/quality findings do not establish consumer-health outcomes.
 
-[Research hub](../README.md) | [Database catalogue](<../../../research notes/catalogues/database_catalog.csv>) | [Independent literature](<../../../research notes/catalogues/literature.csv>)
+[Research hub](../README.md) | [Current T1 contract](../../specifications/T1_FOOD_ASSESSMENT.md)
 
-**Reviewed:** 30 November 2026. **Phase:** research, source review and EDA; current assumptions follow the T1 source policy.
+**Source collection reviewed:** 30 November 2026. **Scope/status reconciled:** 1 December 2026. Discovery access notes describe that review, not a current service check. Acquisition manifests and dated EDA reports establish later local availability and analysis.
 
 Collect fruit and vegetable research on cultivation conditions, growth and the harvested product. Banana remains a worked example; broader collection is active. Keep trial designs and datasets even when they do not address human toxicity.
 
@@ -17,7 +17,7 @@ Collect fruit and vegetable research on cultivation conditions, growth and the h
 
 ## Research notes
 
-The [CIRAD trial](https://doi.org/10.18167/DVN1/XWSCXO) is a close candidate: its public listing separates climate, management, three crop cycles, cover crops and soil nitrogen into seven tabular files. It reports cyclone-related missing observations. The [Colombian irrigation record](https://data.mendeley.com/datasets/wyhw7zyxmm/1) describes a repeated-plant CSV with sensor and weather variables. File contents still need inspection.
+The [CIRAD trial](https://doi.org/10.18167/DVN1/XWSCXO) is a close candidate: its public listing separates climate, management, three crop cycles, cover crops and soil nitrogen into seven tabular files. It reports cyclone-related missing observations. The [Colombian irrigation record](https://data.mendeley.com/datasets/wyhw7zyxmm/1) describes a repeated-plant CSV with sensor and weather variables. Selected CIRAD data were subsequently acquired and analysed in the original-batch EDA. Additional files and the Colombian record remain separate coverage questions.
 
 The [banana NPK/soil-microbiome paper](https://doi.org/10.7717/peerj.21912) lists raw Excel data and sequencing accession PRJNA1152543. Existing Zhang, Bukomeko and Kumar studies remain relevant collection candidates. Retain their methods and datasets without requiring each to answer the same question.
 
@@ -25,7 +25,7 @@ The [banana NPK/soil-microbiome paper](https://doi.org/10.7717/peerj.21912) list
 
 The [Musa leaf chemotype dataset](https://data.mendeley.com/datasets/r9dz44644w/1) adds development/genotype measurements, while the [fruit-quality package](https://data.mendeley.com/datasets/rntnvdyb8s/1) lists pulp/peel instrument data and two Excel outputs. These are different tissues and experiments. Retain sample, cultivar, year and analytical basis before considering comparison. The independent collection also now includes multi-omics ripening research and a six-cultivar NMR paper; their data availability is recorded separately.
 
-### Active expansion across crops
+### Broader crop references
 
 The [crop properties and coverage topic](t09_crop_specific_properties.md) connects this stream to the broader fruit/vegetable collection. New close candidates include tomato irrigation/fertiliser quality files (DB078) and lettuce nutrient-solution chemistry (DB079), alongside multi-crop reference and phenotype resources. A crop growth/quality finding does not establish consumer-health effects.
 

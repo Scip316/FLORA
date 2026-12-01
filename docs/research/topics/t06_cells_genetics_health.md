@@ -1,10 +1,10 @@
 # T06: Cells, DNA, endocrine activity and health outcomes
 
-Investigate dose-response and magnitude for cell, genetic, endocrine, organ and human-health outcomes of individual substances and mixtures. Research uncertainty is part of FLORA's remit; retain test system, route, dose and time, and distinguish cellular findings, human evidence and exploratory model estimates. Inputs use manufacturer-label composition and traceable online/video usage baselines. See [current T1 research/source policy](../../specifications/T1_FOOD_ASSESSMENT.md#12-current-research-direction-and-source-policy).
+Core supporting research for chemical-to-human-health endpoints. Preserve dose, route, duration, species/population, test system, effects and uncertainty. Cell, animal, computational and human findings remain distinct.
 
-[Research hub](../README.md) | [Database catalogue](<../../../research notes/catalogues/database_catalog.csv>) | [Independent literature](<../../../research notes/catalogues/literature.csv>)
+[Research hub](../README.md) | [Current T1 contract](../../specifications/T1_FOOD_ASSESSMENT.md)
 
-**Reviewed:** 30 November 2026. **Phase:** research, source review and EDA; current assumptions follow the T1 source policy.
+**Source collection reviewed:** 30 November 2026. **Scope/status reconciled:** 1 December 2026. Discovery access notes describe that review, not a current service check. Acquisition manifests and dated EDA reports establish later local availability and analysis.
 
 Collect chemical-versus-cell and chemical-versus-health research broadly, including mutation, genetic damage, cellular stress, organ effects, endocrine activity and relevant human studies.
 
@@ -17,17 +17,17 @@ Collect chemical-versus-cell and chemical-versus-health research broadly, includ
 
 ## Research notes
 
-The [focused chemical-food-health notes](../notes/chemical_food_health.md) collect the latest pathway findings, human-risk research and data limitations. The [study-note CSV](<../../../research notes/notes/chemical_food_notes.csv>) separates source observations, health relevance and gaps.
+The [focused chemical-food-health notes](../chemical_health/chemical_food_health.md) retain earlier pathway findings, human-risk research and data limitations. The [study-note CSV](<../../../research notes/notes/chemical_food_notes.csv>) separates source observations, health relevance and gaps.
 
 [NIEHS Ames records](https://cebs-ext.niehs.nih.gov/datasets/search/ames) describe plate/trial fields, strain and metabolic activation. Other CEBS collections include mammalian and in-vivo genetox endpoints. ICE provides endpoint workbooks; ToxValDB, ToxRefDB, ToxCast, TG-GATEs and DrugMatrix cover different toxicology layers.
 
-Ames bacterial mutagenicity, mammalian DNA damage, altered expression and cancer are different endpoints. Keep that distinction in the inventory without performing correlation analysis now. GEO GSE292868 is a herbicide/cell-expression data lead; ChEMBL and AOP-Wiki add molecular-activity and qualitative-pathway streams. TDC is useful for locating benchmark data, subject to endpoint and upstream-source checks.
+Ames bacterial mutagenicity, mammalian DNA damage, altered expression and cancer are different endpoints. Keep that distinction when extracting health evidence and analysing compatible endpoints. GEO GSE292868 is a herbicide/cell-expression data lead; ChEMBL and AOP-Wiki add molecular-activity and qualitative-pathway streams. TDC is useful for locating benchmark data, subject to endpoint and upstream-source checks.
 
 The [EFSA nitrosamine opinion](https://doi.org/10.2903/j.efsa.2023.7884) concerns nitrosamines already present in food; its stated scope excludes endogenous formation after ingestion. Retain that boundary rather than treating one document as covering both questions.
 
 ### Additional collection: 30 November 2026
 
-The [JRC Ames-negative collection](https://doi.org/10.2905/JRC.XJC81N0) complements positive chemical collections; keep negative, equivocal and missing assay calls distinct. The source records a correction in October 2020. [FDA DILIrank 2.0](https://www.fda.gov/science-research notes/liver-toxicity-knowledge-base-ltkb/drug-induced-liver-injury-rank-dilirank-20-dataset) adds an organ-toxicity curation example based on medicines. It does not supply food-dose or pesticide-mixture outcomes by itself.
+The [JRC Ames-negative collection](https://doi.org/10.2905/JRC.XJC81N0) complements positive chemical collections; keep negative, equivocal and missing assay calls distinct. The source records a correction in October 2020. [FDA DILIrank 2.0](https://www.fda.gov/science-research/liver-toxicity-knowledge-base-ltkb/drug-induced-liver-injury-rank-dilirank-20-dataset) adds an organ-toxicity curation example based on medicines. It does not supply food-dose or pesticide-mixture outcomes by itself.
 
 ## Database and dataset candidates
 
@@ -56,7 +56,7 @@ Source descriptions and file inventories are discovery evidence. See the catalog
 | DB047 | [AOP-Wiki](https://aopwiki.org/info_pages/5) | Quarterly stable XML and nightly XML export |
 | DB048 | [ChEMBL](https://www.ebi.ac.uk/training/online/courses/chembl-quick-tour/accessing-chembl-data/) | SQLite/PostgreSQL/MySQL; API; targeted downloads |
 | DB053 | [JRC EURL ECVAM Ames-positive and Ames-negative collections](https://data.europa.eu/data/datasets/38701804-bc00-43c1-8af1-fe2d5265e8d7?locale=en) | XLS / XLSX |
-| DB054 | [FDA DILIrank 2.0](https://www.fda.gov/science-research notes/liver-toxicity-knowledge-base-ltkb/drug-induced-liver-injury-rank-dilirank-20-dataset) | XLSX and web table |
+| DB054 | [FDA DILIrank 2.0](https://www.fda.gov/science-research/liver-toxicity-knowledge-base-ltkb/drug-induced-liver-injury-rank-dilirank-20-dataset) | XLSX and web table |
 | DB055 | [AI-CPTM compiled binary-mixture and zebrafish supplement](https://pmc.ncbi.nlm.nih.gov/articles/PMC11281031/) | ZIP supplement; internal formats not inspected |
 | DB059 | [Human Metabolome Database (HMDB)](https://www.hmdb.ca/downloads) | XML, SDF, spectral files and other exports |
 | DB060 | [IARC Exposome-Explorer](https://exposome-explorer.iarc.fr/downloads) | CSV in ZIP files |

@@ -1,10 +1,10 @@
 # T09: Fruit and vegetable properties, interactions and coverage
 
-Use crop, cultivar, edible part and food properties to investigate uptake, transformations and cross-product/food interactions. Manufacturer labels identify product composition; traceable examples/videos may seed provisional crop-use baselines. Study the conditions and extent of human harm rather than transferring a compatibility or toxicity claim to every fruit/vegetable. See [current T1 research/source policy](../../specifications/T1_FOOD_ASSESSMENT.md#12-current-research-direction-and-source-policy).
+Supporting references for later crop/part applicability. Crop, cultivar, edible part and chemical species affect interpretation; do not transfer a reaction or health finding across all produce. Immediate T1 work focuses on chemical-to-health evidence.
 
-[Research hub](../README.md) | [Crop coverage map](<../../../research notes/catalogues/crop_coverage.csv>) | [Database catalogue](<../../../research notes/catalogues/database_catalog.csv>) | [Independent research](<../../../research notes/catalogues/literature.csv>)
+[Research hub](../README.md) | [Current T1 contract](../../specifications/T1_FOOD_ASSESSMENT.md)
 
-**Reviewed:** 30 November 2026. **Phase:** research and findings. Acquired-batch EDA is complete; validated crop profiles and assessment consolidation remain pending.
+**Source collection reviewed:** 30 November 2026. **Scope/status reconciled:** 1 December 2026. Discovery access notes describe that review, not a current service check. Acquisition manifests and dated EDA reports establish later local availability and analysis.
 
 FLORA aims to cover most fruits and vegetables. Banana is one worked example. Research collection now actively includes other produce; it does not wait for a completed banana assessment. This page connects the existing eight topics with crop-specific questions and a coverage inventory.
 
@@ -15,7 +15,7 @@ The [whole-fruit lifecycle review](../notes/FRUIT_LIFECYCLE_RESEARCH.md) adds st
 The CSV contains **86 produce entries**: individual crops, some cultivar/commodity groups and explicitly labelled broader categories. It is a research navigation map, not 86 validated chemical profiles. Mushrooms appear as a culinary produce category and remain biologically distinct from plants. Bushberries and culinary herbs require species-level expansion.
 
 - **76 entries** have a listing in the UC Davis fruit/vegetable reference indexes. Listing confirms a discovery route; most individual fact sheets have not been read.
-- Other entries have targeted agency/study leads or are explicit expansion targets. **Five entries currently have no targeted review**: beetroot, kale, Swiss chard, yam and rhubarb.
+- Other entries have targeted agency/study leads or are explicit expansion targets. **Five entries had no targeted review in that coverage pass**: beetroot, kale, Swiss chard, yam and rhubarb.
 - `data_candidate_ids` and `research_candidate_ids` identify resources to inspect. They do not certify that each source contains quantified observations for that crop.
 - `review_depth`, `plant_part_focus` and `next_gap` prevent a generic database lead being confused with a checked experiment.
 
@@ -34,7 +34,7 @@ Examples already investigated beyond an index include apple management/patulin, 
 
 ## Research notes
 
-The [focused chemical-food-health notes](../notes/chemical_food_health.md) collect the latest pathway findings, human-risk research and data limitations. The [study-note CSV](<../../../research notes/notes/chemical_food_notes.csv>) separates source observations, health relevance and gaps.
+The [focused chemical-food-health notes](../chemical_health/chemical_food_health.md) retain earlier pathway findings, human-risk research and data limitations. The [study-note CSV](<../../../research notes/notes/chemical_food_notes.csv>) separates source observations, health relevance and gaps.
 
 ### Different questions need different interaction records
 
@@ -65,7 +65,7 @@ The [FSANZ apple-product survey](https://www.foodstandards.gov.au/publications/p
 
 ### Growth and farming inputs across crops
 
-The [tomato Dryad record](https://datadryad.org/dataset/doi:10.5061/dryad.wm37pvn33) describes four spreadsheets covering quality, irrigation, photosynthesis and organ weights (DB078). Its README gives treatment/measurement context. The [lettuce dosing experiment](https://zenodo.org/records/17794636) lists a small workbook containing nutrient chemistry and crop measurements (DB079). Both remain file-inspection candidates; neither establishes consumer-health effects.
+The [tomato Dryad record](https://datadryad.org/dataset/doi:10.5061/dryad.wm37pvn33) describes four spreadsheets covering quality, irrigation, photosynthesis and organ weights (DB078). Its README gives treatment/measurement context. The [lettuce dosing experiment](https://zenodo.org/records/17794636) lists a small workbook containing nutrient chemistry and crop measurements (DB079). The lettuce workbook was subsequently acquired and analysed; the tomato files remain a separate acquisition lead. Neither establishes consumer-health effects.
 
 [FAO water-needs tables](https://www.fao.org/4/s2022e/s2022e07.htm) add indicative multi-crop agronomic parameters (DB077; RS066). [WHO's growing-safer-produce manual](https://www.who.int/publications/i/item/9789241504003) and [FDA sprout guidance](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/guidance-industry-standards-growing-harvesting-packing-and-holding-sprouts-human-consumption) add hygiene, water and growing-environment research (RS067; RS070). Chemical and microbial endpoints should stay separate.
 
@@ -170,10 +170,10 @@ Research is retained independently of a current claim or a downloadable dataset.
 
 ## Collection next steps
 
-- Inspect representative composition, tomato and lettuce files with their codebooks before bulk acquisition.
+- Use completed source-specific EDA for acquired composition and lettuce files; inspect still-unacquired tomato leads with their codebooks.
 - Expand regional species and split grouped herb/berry records; resolve botanical names, cultivar and edible part.
 - For each selected crop, search multiple streams: growth/input trials, actual product labels, residue/metabolite studies, processing, human/animal/cell work and practical sources.
 - Look specifically for measured no-effect, conflicting and harmful/beneficial combined effects under stated conditions.
 - Capture exposure and endpoint context before interpreting compatibility or health significance.
 - Resolve restricted/dead sources through official archives or alternative primary routes; keep inaccessible leads visibly provisional.
-- Consolidate overlapping sources and select datasets before our own EDA. No cross-crop safety score or compatibility engine is implemented.
+- Reuse completed EDA and reconcile overlapping source/study identities before further analysis. No cross-crop safety score or compatibility engine is implemented.

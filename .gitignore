@@ -1,28 +1,47 @@
-# Python environments and caches
+# Python environments, caches and packaging
 __pycache__/
 *.py[cod]
 .venv/
 venv/
+env/
+.cache/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
-.coverage
-htmlcov/
+.tox/
+.nox/
+*.egg-info/
 .ipynb_checkpoints/
 
-# Local credentials
+# Coverage and local diagnostic output
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+*.log
+
+# Local credentials (keep the example versionable)
 .env
 .env.*
 !.env.example
 
-# Downloaded databases and generated analysis artifacts
+# Acquired source bytes and reproducible generated data
+# Keep catalogues, manifests, templates, scripts and research notes versionable.
 /data/raw/
+/data/processed/
 /EDA/tables/
 /EDA/figures/
 /EDA/workbooks/
 /EDA/metadata/
 /EDA/*.json
+
+# Interrupted downloads/writes and editor temporary files
 *.part
+.flora-*.tmp
+*.swp
+*.swo
+~$*
+.~lock.*#
 
 # Operating-system files
 .DS_Store

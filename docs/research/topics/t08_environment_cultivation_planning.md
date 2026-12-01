@@ -1,10 +1,10 @@
 # T08: Environment, cultivation systems and later crop planning
 
-Include chemical entry and contact through soil, water and cultivation stages alongside manufacturer-labelled products and online/video usage baselines. Connect repeated/sequential inputs and carry-over to possible food exposure and human effects, preserving conditions and uncertainty when informing T2. See [current T1 research/source policy](../../specifications/T1_FOOD_ASSESSMENT.md#12-current-research-direction-and-source-policy).
+Supporting research for later growing-condition and crop integration. Preserve soil/water entry, cultivation stage and carry-over context. T2 planning remains deferred while immediate T1 work focuses on chemicals and human health.
 
-[Research hub](../README.md) | [Database catalogue](<../../../research notes/catalogues/database_catalog.csv>) | [Independent literature](<../../../research notes/catalogues/literature.csv>)
+[Research hub](../README.md) | [Current T1 contract](../../specifications/T1_FOOD_ASSESSMENT.md)
 
-**Reviewed:** 30 November 2026. **Phase:** research, source review and EDA; current assumptions follow the T1 source policy.
+**Source collection reviewed:** 30 November 2026. **Scope/status reconciled:** 1 December 2026. Discovery access notes describe that review, not a current service check. Acquisition manifests and dated EDA reports establish later local availability and analysis.
 
 Keep the wider project in view: soil and water, cultivation methods, hydroponic sequencing, resource reuse, agronomic feasibility and later T2 planning. No optimiser is selected during this phase.
 
@@ -17,13 +17,13 @@ Keep the wider project in view: soil and water, cultivation methods, hydroponic 
 
 ## Research notes
 
-[NASA POWER](https://power.larc.nasa.gov/docs/services/api/temporal/daily/) documents agricultural CSV/JSON weather access. [SoilGrids](https://isric.org/explore/soilgrids) supplies predicted soil layers; the provider currently notes a REST-service pause and alternative access routes. Preserve gridded/predicted status instead of labelling these farm measurements.
+[NASA POWER](https://power.larc.nasa.gov/docs/services/api/temporal/daily/) documents agricultural CSV/JSON weather access. [SoilGrids](https://isric.org/explore/soilgrids) supplies predicted soil layers; the recorded 30 November source review noted a REST-service pause and alternative access routes; this is not a live service-status check. Preserve gridded/predicted status instead of labelling these farm measurements.
 
 FAOSTAT supplies aggregated crop/input context, ECOTOX supplies species-specific environmental effect data, and existing Musa trial and NRCB references add crop-focused material. None should be silently substituted for a measured site profile. Costs, inventory reuse and method-specific planning remain later questions to investigate, not prerequisites for retaining useful research now.
 
 ### Additional collection: 30 November 2026
 
-[enviPath package documentation](https://wiki.envipath.com/doku.php?id=packages) identifies soil-pesticide transformation pathways and condition-linked half-lives, plus related sludge/PFAS packages. [LUCAS heavy-metal data](https://esdac.jrc.ec.europa.eu/content/lucas-heavy-metals) adds regional soil chemistry with registration, withheld coordinates and classed pH/organic-carbon values. EMPODAT provides further environmental occurrence leads; its downloadable submission templates are not populated monitoring results.
+[enviPath package documentation](https://wiki.envipath.com/doku.php?id=packages) identifies soil-pesticide transformation pathways and condition-linked half-lives, plus related sludge/PFAS packages. The later recorded access attempt encountered sign-in/CAPTCHA; no enviPath dataset was acquired. [LUCAS heavy-metal data](https://esdac.jrc.ec.europa.eu/content/lucas-heavy-metals) adds regional soil chemistry with registration, withheld coordinates and classed pH/organic-carbon values. EMPODAT provides further environmental occurrence leads; its downloadable submission templates are not populated monitoring results.
 
 ## Database and dataset candidates
 

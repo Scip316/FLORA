@@ -1,12 +1,12 @@
 # Chemicals, food changes and human health: focused research notes
 
-Use the [current T1 research/source policy](../../specifications/T1_FOOD_ASSESSMENT.md#12-current-research-direction-and-source-policy): manufacturer-label composition and explicitly inferred online/video usage baselines. Map growth inputs and cross-product mixtures through uptake, residues, preparation, ingestion and metabolism to possible dose-dependent human effects. Record mechanisms, magnitude and uncertainty; an unresolved connection is a research target rather than a finding of toxicity or safety.
+This is an earlier pathway/source review, retained to support current chemical-to-health research and later product/crop integration. Post-harvest food-contact, processing and preparation sections are background. See the [current T1 contract](../../specifications/T1_FOOD_ASSESSMENT.md).
 
 [Research hub](../README.md) | [Source-linked study notes](<../../../research notes/notes/chemical_food_notes.csv>) | [Research catalogue](<../../../research notes/catalogues/research_catalog.xlsx>)
 
-**Reviewed:** 30 November 2026. **Stage:** research/findings. The active question is how chemicals reach or change food and what risks exposure may bring to people. Fruits and vegetables are the main crop scope; banana remains a sample case.
+**Reviewed:** 30 November 2026. **Stage:** research/findings. The question at that review date was how chemicals reach or change food and what risks exposure may bring to people. Fruits and vegetables are the main crop scope; banana remains a sample case.
 
-This pass adds **15 data resources (DB086-DB100)**, **31 independent research records (RS071-RS101)**, **15 file routes** and **22 qualitative study notes**. Earlier material remains available. These notes paraphrase source findings at the recorded review depth; they are not a harmonised observation dataset or our own risk assessment. No new raw scientific file was acquired.
+This pass adds **15 data resources (DB086-DB100)**, **31 independent research records (RS071-RS101)**, **15 file routes** and **22 qualitative study notes**. Earlier material remains available. These notes paraphrase source findings at the recorded review depth; they are not a harmonised observation dataset or our own risk assessment. No raw scientific file was acquired in that discovery pass; later acquisitions and EDA are recorded in separate manifests and dated reports.
 
 ## Follow the exposure pathway
 
@@ -69,20 +69,20 @@ Keep both the [EFSA BPA assessment](https://doi.org/10.2903/j.efsa.2023.6857) an
 | Resource | Useful content | Access/fit limit |
 |---|---|---|
 | DB089: [CANLINE](https://open.canada.ca/data/en/dataset/01c12f93-d14c-4005-b671-e40030a3aa2c) | Canadian chemical food-surveillance discovery. | Export and crop-level coverage still need inspection. |
-| DB090: [UK HSE data](https://www.data.gov.uk/dataset/5d5028ef-9918-4ab7-8755-81f3ad06f308/pesticide-residues-in-food) | ODS sample-level detections, origin and testing-scope summaries. | Annual file link returned 403. Sample and summary tables have different grains. |
+| DB090: [UK HSE data](https://www.data.gov.uk/dataset/5d5028ef-9918-4ab7-8755-81f3ad06f308/pesticide-residues-in-food) | ODS sample-level detections, origin and testing-scope summaries. | Initial discovery route returned 403; the UK workbook was subsequently acquired and analysed. Sample and summary tables have different grains. |
 | DB091: [ANSES total-diet files](https://www.anses.fr/fr/article/les-etudes-de-lalimentation-totale-eat) | Legacy BPA workbook and exposure annex; EAT3 report route. | Keep study generations and occurrence/exposure tables separate. |
-| DB096: [BfR MEAL](https://www.bfr.bund.de/forschung/forschungsfelder/forschung-zu-expositionsschaetzung/meal-studie/) | Prepared-food occurrence workbooks, including arsenic and cadmium. | Binary files were not decoded; pooling and chemical species need checking. |
+| DB096: [BfR MEAL](https://www.bfr.bund.de/forschung/forschungsfelder/forschung-zu-expositionsschaetzung/meal-studie/) | Prepared-food occurrence workbooks, including arsenic and cadmium. | The files were subsequently acquired and profiled in EDA; pooling and chemical species still require applicability checks. |
 | DB097: [FDA FY2024 regulatory monitoring](https://www.fda.gov/food/pesticides/pesticide-residue-monitoring-report-and-data-fy-2024) | Analytical TXT archive, chemical/product codes and method scope. | Read the manual; this is separate from USDA PDP and excludes TDS rows according to FDA. |
 | DB098: [CFIA targeted produce survey](https://open.canada.ca/data/en/dataset/33cebf9e-c10c-437e-bea4-8080ec1a89c5) | CSV route for fresh-fruit/vegetable pesticide results. | 2009-2010 samples despite recent catalogue metadata; live landing page returned 403. |
-| DB099: [California DPR](https://www.cdpr.ca.gov/report/2023-california-pesticide-residue-monitoring-program-report/) | Annual residue-data XLSX and programme report. | Values/sample keys and overlap with other monitoring remain uninspected. |
+| DB099: [California DPR](https://www.cdpr.ca.gov/report/2023-california-pesticide-residue-monitoring-program-report/) | Annual residue-data XLSX and programme report. | Source-specific monitoring EDA was subsequently completed; retain its sample/matrix definitions and programme limitations. |
 
 DB095 is deliberately labelled as related feed-crop/animal-food pathway context, rather than direct fruit/vegetable evidence. Request-only study data and provisional access leads are also labelled in the catalogue; they are not counted as downloaded datasets.
 
-## Next collection priorities
+## Collection considerations from this earlier review
 
 - Prioritise named agricultural ingredients/coformulants, measured edible-part residues, metabolites and exposure-relevant health endpoints.
 - Inspect a small sample of monitoring/codebook and prepared-food files before bulk acquisition; keep analytical coverage and non-detection qualifiers.
 - Look for studies measuring mixtures under realistic crop/application/residue-contact conditions, including no-effect and contradictory results.
 - Seek matched concentration, food-intake and health-endpoint context without silently joining incompatible units, populations or studies.
 - Verify tentative compound identities, chemical species, tissue units, controls and source-file versions before extracting quantitative observations.
-- Keep useful independent research even if it supplies only one stage of the pathway. Correlations, dataset harmonisation, EDA and FLORA risk calculations remain deferred.
+- Keep useful independent research even if it supplies only one stage of the pathway. Acquired-batch EDA and evidence consolidation were subsequently completed. Chemical-to-health endpoint EDA and validated risk calculations remain pending.

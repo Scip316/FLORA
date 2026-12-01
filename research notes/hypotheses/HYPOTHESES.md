@@ -1,8 +1,8 @@
 # The 140 research hypotheses
 
-Selected target: measured food residue concentration, extending to by-products and human-health links. These are exploratory questions. The status below records what the current data could assess; it does not mean a hypothesis was proven.
+Historical 30 November 2026 EDA target: measured food residue concentration, extending to by-products and human-health links. These are exploratory questions. The status below records what the current data could assess; it does not mean a hypothesis was proven.
 
-[Target and method contract](README.md) | [Machine-readable register](hypothesis_register.csv) | [Full findings](../../docs/research/reports/HYPOTHESIS_EDA_2026-11-30.md)
+[Target and method contract](README.md) | [Machine-readable register](hypothesis_register.csv) | [Full findings](../../docs/archive/reports/HYPOTHESIS_EDA_2026-11-30.md)
 
 ## Food residue concentration
 

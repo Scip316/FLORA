@@ -1,0 +1,44 @@
+# Chemical formulas and formation research
+
+Updated: 1 December 2026. This note replaces an empty document left by an interrupted write. It records acquired/recovered evidence without claiming an unverified export or health model is complete.
+
+## Acquired identity sources
+
+- DB005/OpenFoodTox REF_SUB contains 7,890 reference rows. Existing inspection found 5,923 populated molecular-formula fields, 5,870 SMILES fields and 42 InChIKey fields. These are field-coverage counts, not independent chemicals or toxic effects.
+- The separate [PubChem acquisition manifest](<../../../research notes/acquisition/chemistry_formula_manifest.csv>) contains 30 acquired property/synonym assets for [15 target substances](<../../../research notes/acquisition/chemistry_formula_targets.csv>). Source bytes, URL, size and hash are retained under data/raw/chemistry/.
+- The recovered [formula exporter](../../../EDA/scripts/chemistry_formulas.py) reads original OpenFoodTox fields and acquired PubChem JSON, verifies hashes, retains exact-CAS formula options and unresolved matches, and writes identity/coverage tables under EDA/tables/chemistry/. Its generated output has not yet been validated.
+
+Run the exporter only after the original workbook, chemistry snapshots and full pre-harvest ingredient-summary output are available:
+
+```powershell
+python -B EDA/scripts/chemistry_formulas.py
+```
+
+It produces oft_formula_reference.csv, pubchem_formula_candidates.csv, pesticide_formula_coverage.csv, input_manifest.csv, summary.json and validation.json. These are identity references, not reaction predictions or toxicity classes.
+
+## Recovered research records
+
+The complete staged [source review](<../../../research notes/catalogues/chemistry_source_review.csv>) contains 18 unique source IDs. The complete [formation-pathway table](<../../../research notes/notes/chemistry_formation_pathways.csv>) contains ten unique notes whose source IDs resolve to that review. Both were recovered with their original bytes; the truncated exporter duplicate was removed after verifying its prefix against the complete script.
+
+The records distinguish:
+
+- Urea hydrolysis and nitrogen cycling/speciation: conditions and pathways, not a universal crop-residue conversion rate.
+- Nitrate accumulation: growing-condition and crop/part dependence, distinct from downstream health mechanisms.
+- Malathion to malaoxon: conditional transformation with competing degradation routes; no universal yield inferred.
+- Cadmium contamination and arsenic speciation/uptake: entry, transport and species-specific chemistry; a rice water-management trade-off is not a Cd-plus-As mixing reaction.
+- Potato glycoalkaloids and fungal aflatoxins: biological formation, with crop and environmental context.
+- Nitrosamines: downstream health/food-chemistry background, not proof that a nitrate fertiliser creates a harmful harvest outcome.
+
+Read each record's source, equation status, matrix, conditions, health relevance, assessment scope and limitations before reuse.
+
+## Reaction-data limits
+
+The existing pre-harvest EDA exports 252 PHREEQC aqueous/phase equations. These are not a general experimental database of commercial-product reactions or human-health outcomes.
+
+The retained enviPath source review records a sign-in/CAPTCHA barrier; its pesticide-pathway dataset was not acquired. Open Reaction Database documentation was identified, but its dataset was not acquired and agricultural relevance remains unverified. Do not count either as an available local reaction dataset.
+
+## Interpretation
+
+Formula identity, reaction possibility, plant response, chemical hazard and actual human risk need separate evidence. Inorganic arsenic cannot be inferred from elemental As identity alone; drinking-water guidance is not a vegetable threshold; occupational inhalation findings are not automatic dietary findings.
+
+The next task is a source-linked chemical/endpoint evidence table and bounded EDA, with route, dose, duration and test-system context. See the [research contract](../../specifications/T1_FOOD_ASSESSMENT.md) and [work plan](../../TODO.md).

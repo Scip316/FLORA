@@ -1,7 +1,5 @@
-# T2 — Crop Rotation Planning
+# T2: deferred crop planning
 
-Use the [current T1 research/source policy](../docs/specifications/T1_FOOD_ASSESSMENT.md#12-current-research-direction-and-source-policy) when consuming T1 findings: preserve manufacturer-label identity, inferred online/video usage baselines, quantities, timing and uncertainty. Investigate carry-over and multi-product combinations across cycles without treating an unknown interaction as safe or a provisional health estimate as an observed outcome.
+Reserved for planning the next three growing cycles using farm conditions, crop history, available products and applicable T1 evidence. No planning executable or validated optimiser is implemented.
 
-Python pipeline for three-cycle crop rotation planning using farm inputs, available fertilisers and supported findings from T1's Food Assessment and Product Substitution tasks. Designed to run from the terminal with Excel inputs.
-
-See the [detailed specification](../docs/specifications/T2_PLANT_PLANNING.md) and [workflow and TODO](../docs/TODO.md).
+The immediate focus is [T1 chemical-to-health research](../docs/research/chemical_health/README.md). T2's [proposal](../docs/specifications/T2_PLANT_PLANNING.md) remains a later requirement, including cost-efficient product reuse and crop-specific options.

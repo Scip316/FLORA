@@ -1,10 +1,10 @@
 # T1 source review: mixtures, food interactions and banana research
 
-Current direction: these reviewed resources feed research into the extent of human harm from growth chemicals and cross-product/food combinations. The [current T1 research/source policy](../../specifications/T1_FOOD_ASSESSMENT.md#12-current-research-direction-and-source-policy) uses manufacturer labels and traceable online/video usage baselines. The source-review observations below remain historical; registered-label acquisition is an optional reference route, not a current entry requirement.
+Historical source review supporting the current chemical-to-human-health phase and later product/crop integration. The [current T1 research/source policy](../../specifications/T1_FOOD_ASSESSMENT.md#12-current-research-direction-and-source-policy) uses manufacturer labels and traceable online/video usage baselines. The source-review observations below remain historical; registered-label acquisition is an optional reference route, not a current entry requirement.
 
 Reviewed: 30 November 2026. Scope: the five user-supplied GitHub links, selected related repositories, authoritative databases and supporting papers. This is an initial source and applicability review, not an exhaustive systematic review, code audit or validated FLORA assessment. Repositories were reviewed through their published descriptions and documentation; code was not executed and full datasets were not imported.
 
-Follow-up research is tracked in the [research log](../logs/RESEARCH_LOG.md), including the newly found PANORAMIX experimental mixture database and [filterable database catalogue](<../../../research notes/catalogues/database_catalog.csv>). This document preserves the initial review.
+Follow-up research is tracked in the [research log](../../archive/logs/RESEARCH_LOG.md), including the newly found PANORAMIX experimental mixture database and [filterable database catalogue](<../../../research notes/catalogues/database_catalog.csv>). This document preserves the initial review.
 
 ## Findings against the four requested needs
 
@@ -134,7 +134,7 @@ Methodological guidance, rather than a new banana experiment. Supports explicit 
 - [Wageningen chemical food-safety hazard extraction](https://github.com/WFSRDataScience/LLMForChemicalFoodSafetyHazardExtraction): code/data for literature extraction; [authors' paper/preprint](https://arxiv.org/abs/2405.15787). Candidate research-assistance reference with human source checking. Extracted statements are not newly validated toxicological evidence.
 - [CheMixHub](https://github.com/chemcognition-lab/chemixhub): chemical-mixture property datasets and benchmarks, including solubility, transport and other physical/perceptual properties. Useful data representation reference; those endpoints do not establish food-mixture toxicity. Inspect each upstream dataset's terms and task before use.
 
-## 7 Recommended FLORA collection and reuse order
+## 7 Collection and reuse order proposed at the review date
 
 1. Extract a small, sourced banana example from Zhang et al. and a combined-input example from Bukomeko et al. Verify treatment, cultivar, geography, units, observed endpoint and evidence limits before expanding collection.
 2. Identify actual products and formulations from those sources or the selected farm scenario. Retain labels and sources; distinguish commercial products from active substances and farm-prepared recipes.

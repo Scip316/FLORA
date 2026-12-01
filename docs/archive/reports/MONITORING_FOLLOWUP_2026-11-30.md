@@ -1,6 +1,10 @@
 # EDA follow-up: reporting states, origin and by-products
 
-Date: 30 November 2026. Continues the [concentration and clustering pass](RAW_FRUIT_EDA_2026-11-30.md). Fresh fruit before eating remains the assessment priority; broader acquired-food results retain separate scope labels.
+> Historical report. Findings and original source scope are retained; earlier priorities and follow-up proposals describe this pass. Current work: [chemicals to human health](../../research/chemical_health/README.md).
+
+> Scope update, 1 December 2026: The later T1 cultivation boundary covers planting through harvest. This historical monitoring analysis retains its source context and results; unresolved sampling/treatment stage does not establish harvest conditions. Post-harvest factors and washing baselines are excluded from active T1.
+
+Date: 30 November 2026. Continues the [concentration and clustering pass](RAW_FRUIT_EDA_2026-11-30.md). This pass analysed fresh fruit before eating; broader acquired-food results retain separate scope labels.
 
 ## New analyses
 
@@ -103,6 +107,6 @@ python EDA/scripts/monitoring_followup.py
 
 Sample outputs are separate. Validation reconciles the 13,730 source units and 20,943 positive analyte records, retains all previously resolved identities, checks the omnibus statistic against SciPy, verifies earlier input hashes and all 52 raw-file hashes, and checks exported workbook/CSV dimensions. The previous 74 cluster fits and 254-test results remain unchanged.
 
-Next useful data: linked product/application and storage histories, paired as-sold/washed raw-fruit concentrations, additional separately measured parents/by-products, and suitable ingestion/internal-dose outcomes. Existing analyses continue independently of these missing links.
+Follow-up proposed at this report date included linked application histories, paired as-sold/washed concentrations and parent/by-product measurements. Washing/storage remain historical research context, excluded from later cultivation scenario factors. The immediate chemical-to-health work needs applicable endpoint, route, dose and duration evidence.
 
 Method references: [SciPy Kruskal–Wallis](https://docs.scipy.org/doc/scipy-1.15.3/reference/generated/scipy.stats.kruskal.html), [permutation testing](https://docs.scipy.org/doc/scipy-1.15.3/reference/generated/scipy.stats.permutation_test.html), [categorical association](https://docs.scipy.org/doc/scipy-1.15.3/reference/generated/scipy.stats.contingency.association.html).

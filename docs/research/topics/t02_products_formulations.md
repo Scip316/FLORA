@@ -1,10 +1,10 @@
 # T02: Fertilisers, pesticides and product formulations
 
-For now, manufacturer product labels supply composition. Online examples/videos may supply inferred rates, dilution and timing with URLs, relevant passages/timestamps and explicit assumption status. Existing registered-product data assist identity/reference work without making registered-label acquisition a prerequisite. Study how mixtures within and across products may affect people through food. See [current T1 research/source policy](../../specifications/T1_FOOD_ASSESSMENT.md#12-current-research-direction-and-source-policy).
+Supporting research for later product-to-chemical integration. Preserve exact formulation, chemical forms and declared quantity bases; unknown coformulants remain unknown. Immediate T1 work is chemical identity and applicable human-health evidence.
 
-[Research hub](../README.md) | [Database catalogue](<../../../research notes/catalogues/database_catalog.csv>) | [Independent literature](<../../../research notes/catalogues/literature.csv>)
+[Research hub](../README.md) | [Current T1 contract](../../specifications/T1_FOOD_ASSESSMENT.md)
 
-**Reviewed:** 30 November 2026. **Phase:** research, source review and EDA; current assumptions follow the T1 source policy.
+**Source collection reviewed:** 30 November 2026. **Scope/status reconciled:** 1 December 2026. Discovery access notes describe that review, not a current service check. Acquisition manifests and dated EDA reports establish later local availability and analysis.
 
 Capture mixtures inside a product as well as mixtures made by combining products. Fertilisers, pesticides, adjuvants, soil amendments and other farming inputs all belong here.
 
@@ -77,7 +77,7 @@ These papers, reports, references and discovery indexes are retained for their r
 
 ## Acquired composition data: follow-up
 
-DB101, the Taiwan MOA export, now supplies 8,988 fertiliser registration records and 33,818 declared component entries. The [follow-up EDA](../reports/EDA_FOLLOWUP_2026-11-30.md) links the original JSON, product/composition CSVs and Excel view. Preserve nitrate-N versus nitrate mass, overlapping nitrogen forms, oxide equivalents, unknown values and source-specific quantity bases. These declarations do not provide crop application rates or measured food residues. The separate WSDA export remains unresolved.
+DB101, the Taiwan MOA export, now supplies 8,988 fertiliser registration records and 33,818 declared component entries. The [follow-up EDA](../../archive/reports/EDA_FOLLOWUP_2026-11-30.md) links the original JSON, product/composition CSVs and Excel view. Preserve nitrate-N versus nitrate mass, overlapping nitrogen forms, oxide equivalents, unknown values and source-specific quantity bases. These declarations do not provide crop application rates or measured food residues. The separate WSDA export remains unresolved.
 
 ## Collection next steps
 

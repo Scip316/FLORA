@@ -1,55 +1,46 @@
-# Project FLORA (Food, Land, Optimisation, Research and Agriculture)
+# FLORA
 
-FLORA's current focus is fresh fruit before consumption: natural composition, growing conditions and inputs, harvest and ripening, commercial washing and coatings, packaging, transport, storage and ordinary household washing. Assess what remains on or in the raw edible portion and its potential human-health relevance. Cooking, frying, juicing and manufactured fruit products are background research. Broader fruit/vegetable coverage remains available. For now, use manufacturer product labels for composition and traceable online examples/videos to infer provisional usage baselines. See [current T1 research/source policy](docs/specifications/T1_FOOD_ASSESSMENT.md#12-current-research-direction-and-source-policy); estimates, hypotheses and unknowns remain distinct from observed effects.
+FLORA researches how agricultural chemicals may affect human health and, later, how cultivation choices can prevent harmful outcomes.
 
-## Research into farming choices
+**Current T1 focus: chemicals -> human health.** Identify substances precisely, organise health evidence by endpoint, route, dose and duration, and study documented transformations and mixture effects. Start with the [chemical-health research guide](docs/research/chemical_health/README.md), [T1 specification](docs/specifications/T1_FOOD_ASSESSMENT.md) and [current work](docs/TODO.md).
 
-1. Assess the potential effects of food and the chemicals used in its production on human health.
-2. Recommend alternative farming products that may reduce documented health risks while maintaining farming effectiveness.
-3. Develop a crop rotation planning system with suitable product recommendations.
+The later integration is **products -> chemicals -> crop/food -> human health**. Its farming window runs from planting through harvest, inclusive. Post-harvest washing, storage, transport and preparation are excluded as assessment factors. Washing varies by product and method, so it is not a baseline.
 
-## How it works
+## What exists
 
-| Task | Input | Purpose | Pipeline |
-|---|---|---|---|
-| **Food Assessment** | Region, season, fruit type, and known pesticides, fertilisers or other chemicals used | Assess whether the chemicals used may directly or indirectly affect human health, based on available evidence. | T1_Pipeline |
-| **Product Substitution** | Current fertilisers, pesticides and other farming inputs, with crop and usage details where known | Compare replacement products that achieve the same farming outcome with lower documented human-health risks and acceptable trade-offs. | T1_Pipeline |
-| **Crop Rotation Planning** | Region, season, previous three crops, desired crops for the next three cycles, and optionally available fertiliser stock | Use historical data to recommend a three-cycle crop rotation plan and suitable products, informed by documented health risks. | T2_Pipeline |
+- Source inventories, downloaded scientific datasets and source-specific EDA. The original completed batch contains 52 files from 27 source IDs; later batches have separate manifests.
+- [Pre-harvest catalogue, equation and hazard EDA](docs/research/reports/PREHARVEST_CATALOGUE_EDA_2026-12-01.md), including three reviewed formulations, 252 aqueous/phase equations and condition-specific findings.
+- Chemical formula API snapshots for 15 target substances, plus a recovered [formula export script](EDA/scripts/chemistry_formulas.py), source reviews and formation-pathway notes. Formula export outputs have not yet been verified.
+- A historical [terminal/Excel evidence-retrieval prototype](T1_Pipeline/README.md). Its orange scenarios are post-harvest examples. It has no validated health-risk model or cultivation recommendation engine.
 
-Crop Rotation Planning offers two modes: 
-1. **cost-efficient**, which aims to use a compatible set of products across all three cycles
-2.  **crop-specific optimisation**, which selects products for each crop's requirements.
+Discovery entries, formula matches, co-occurrence, plant injury and human harm represent different evidence. Missing evidence remains unknown.
 
-## Repository structure
+## Repository layout
 
-```text
-code_template/   Shared Python functions
-T1_Pipeline/    Food Assessment and Product Substitution
-T2_Pipeline/    Crop Rotation Planning
-app/            Future web interface
-data/           Downloaded databases and Excel input templates
-research notes/ Source inventories, literature and research notes
-downloads/      API and HTTPS database download script
-EDA/            Analysis scripts and generated results
-test_cases/     Example inputs and expected results
-docs/           Project plans and documentation
+| Folder | Contents |
+|---|---|
+| [docs/](docs/README.md) | Current scope, requirements and work plan |
+| [docs/research/chemical_health/](docs/research/chemical_health/README.md) | Active chemical-to-health research |
+| [docs/research/reports/](docs/research/reports/README.md) | Current readiness and pre-harvest supporting findings |
+| [docs/archive/](docs/archive/README.md) | Dated EDA reports, earlier plans and prototype findings |
+| [research notes/](<research notes/README.md>) | Source catalogues, acquisition plans/manifests and structured research records |
+| [data/](data/README.md) | Original downloads, curated product tables, templates and generated data |
+| [downloads/](downloads/README.md) | Acquisition scripts |
+| [EDA/](EDA/README.md) | Analysis scripts and generated results |
+| [T1_Pipeline/](T1_Pipeline/README.md) | Existing research-retrieval executable |
+| [test_cases/](test_cases/README.md) | Offline regression checks |
+| [T2_Pipeline/](T2_Pipeline/README.md), [app/](app/README.md), [code_template/](code_template/README.md) | Deferred planning/UI and reserved shared-code locations |
+
+Runtime and data paths are preserved. Raw downloads and generated analyses are ignored by Git; scripts, manifests, curated tables and templates remain versionable.
+
+See the [data versioning guide](data/README.md#what-belongs-in-git) and [.gitignore](.gitignore) for the source/output boundary. Local caches, credentials and editor temporary files are excluded; credential-free environment examples remain versionable. Dated findings and earlier plans are indexed in the archive; the [cleanup record](docs/maintenance/README.md) records the documentation review.
+
+## Running existing work
+
+Use the existing Python environment and [pinned analysis dependencies](EDA/scripts/requirements.txt). [req.txt](req.txt) is a full historical environment freeze, not a minimal installation manifest. Reproduction commands and prerequisites are in the [download](downloads/README.md), [EDA](EDA/README.md) and [prototype](T1_Pipeline/README.md) guides.
+
+Run offline checks from the repository root:
+
+```powershell
+python -B -m unittest discover -s test_cases -p "test_*.py"
 ```
-
-## Documentation
-
-- [EDA report index and reading order](docs/research/reports/README.md)
-- [Latest EDA: reporting states, origin and by-products](docs/research/reports/MONITORING_FOLLOWUP_2026-11-30.md)
-- [Continued EDA and K-means/EM findings](docs/research/reports/RAW_FRUIT_EDA_2026-11-30.md)
-- [Whole-fruit journey: supplied-source reviews and related research](docs/research/notes/FRUIT_LIFECYCLE_RESEARCH.md)
-- [Research files and folder guide](<research notes/README.md>)
-- [Database download commands](downloads/README.md)
-- [EDA commands and outputs](EDA/README.md)
-- [Complete acquired-data EDA and follow-up](docs/research/reports/EDA_COMPLETE_2026-11-30.md)
-- [140-hypothesis EDA: residues and by-products](docs/research/reports/HYPOTHESIS_EDA_2026-11-30.md)
-- [EDA readiness and remaining data gaps](docs/research/reports/DATA_READINESS.md)
-- [Project plan](docs/PROJECT_FLORA.md)
-- [T1 — Food Assessment and Product Substitution](docs/specifications/T1_FOOD_ASSESSMENT.md)
-- [T2 — Crop Rotation Planning](docs/specifications/T2_PLANT_PLANNING.md)
-- [Workflow and TODO](docs/TODO.md)
-
-The root [req.txt](req.txt) records `python -m pip freeze` from the current Python 3.10 environment. The [EDA requirements](EDA/scripts/requirements.txt) provide the smaller pinned analysis dependency list, including the separately installed Access reader. Downloaded databases in `data/raw/` and generated EDA outputs are excluded by `.gitignore`; source inventories and acquisition manifests remain available in `research notes/`.

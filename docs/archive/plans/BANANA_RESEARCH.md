@@ -1,12 +1,16 @@
 # Banana research and product composition records
 
+> Earlier crop-collection proposal. The immediate phase is chemical-to-health evidence; crop/application integration, Product Substitution and T2 are later work. See [current work](../../TODO.md).
+
+Current assessment boundary, 1 December 2026: planting through harvest, inclusive. Prioritise banana growing conditions, product/application histories, interactions and measured crop outcomes at harvest for prevention during cultivation. Post-harvest factors are excluded and washing is not a baseline. Broader historical references remain background; this plan does not establish that a complete growth-period risk dataset exists.
+
 Apply the [current T1 research/source policy](../../specifications/T1_FOOD_ASSESSMENT.md#12-current-research-direction-and-source-policy) to this sample crop: manufacturer-label composition plus provisional rates/dilution/timing inferred from traceable examples/videos. Investigate banana uptake, edible-part residues, cross-product mixtures and human dose-response; retain unanswered questions. Extend findings to other fruit/vegetable types only with their crop/part/context distinctions.
 
-This is a worked T1 research example using banana. The active research goal covers fruits and vegetables broadly; collection of other crops is organised in [crop properties and coverage](../topics/t09_crop_specific_properties.md). Product Substitution and T2 remain in scope. This plan and the blank workbook define collection structure, not completed research or validated findings.
+This is a worked T1 research example using banana. The active research goal covers fruits and vegetables broadly; collection of other crops is organised in [crop properties and coverage](../../research/topics/t09_crop_specific_properties.md). Product Substitution and T2 remain deferred project capabilities. This plan and the blank workbook define collection structure, not completed research or validated findings.
 
-The [initial source review](../notes/T1_SOURCE_REVIEW.md) records candidate repositories, databases and supporting papers, including their evidence limits and access conditions. The [ongoing research log](../logs/RESEARCH_LOG.md) records subsequent findings and open questions, and the [database catalogue](<../../../research notes/catalogues/database_catalog.csv>) tracks candidate data stores. Detailed extraction and dataset validation remain pending.
+The [initial source review](../../research/notes/T1_SOURCE_REVIEW.md) records candidate repositories, databases and supporting papers, including their evidence limits and access conditions. The [ongoing research log](../logs/RESEARCH_LOG.md) records subsequent findings and open questions, and the [database catalogue](<../../../research notes/catalogues/database_catalog.csv>) tracks candidate data stores. Detailed extraction and dataset validation remain pending.
 
-The [project-wide research hub](../README.md) now organises nine topics, including human digestion/metabolism and cell/health research. Keep useful studies independently of any current claim or database linkage. The banana observation template is one collection format; preserve other datasets in their own source structures until consolidation. Correlations are KIV for later EDA.
+The [project-wide research hub](../../research/README.md) now organises nine topics, including human digestion/metabolism and cell/health research. Keep useful studies independently of any current claim or database linkage. The banana observation template is one collection format; preserve other datasets in their own source structures until consolidation. This collection plan predates the completed acquired-batch EDA; its quantitative findings are in the dated report archive.
 
 ## 1 Research banana growth and the end product
 
@@ -22,7 +26,7 @@ Identify fertilisers, pesticides and other inputs used during banana cultivation
 
 Record mixture recipes, component quantities, dilution or final mixture quantity, mixing order, application method, crop stage, timing and application site where reported. Link applications to the same crop context so sequential use and possible residue contact can be investigated.
 
-Assess products individually and in combination, including the PA/PB scenario in the [T1 specification](../../specifications/T1_FOOD_ASSESSMENT.md#311-product-to-product-contact-and-combined-effects). Record supported reaction products or combined toxicity, conditions, affected endpoints and uncertainty. Missing compatibility evidence remains unknown. Retain these checks when comparing substitutes or passing findings to T2.
+Assess products individually and in combination, including the PA/PB scenario in the [T1 specification](../../specifications/T1_FOOD_ASSESSMENT.md#12-current-research-direction-and-source-policy). Record supported reaction products or combined toxicity, conditions, affected endpoints and uncertainty. Missing compatibility evidence remains unknown. Retain these checks when comparing substitutes or passing findings to T2.
 
 ## 3 Store the research in Excel first
 

@@ -131,7 +131,16 @@ def validate(path, name):
             raise ValueError("Not a nonempty structured JSON response")
 
 
-def acquire(row, previous):
+def resolve_target(row, target_path=None):
+    """Resolve an optional nested destination without escaping the raw directory."""
+    target = Path(target_path) if target_path is not None else RAW / row["source_id"] / safe_name(row["file_name"])
+    target = target.resolve()
+    if target == RAW.resolve() or not target.is_relative_to(RAW.resolve()):
+        raise ValueError("Raw acquisition destination must stay inside data/raw")
+    return target
+
+
+def acquire(row, previous, target_path=None):
     result = dict.fromkeys(FIELDS, "")
     result.update(row)
     result["retrieved_at_utc"] = datetime.now(timezone.utc).isoformat()
@@ -142,9 +151,9 @@ def acquire(row, previous):
     if not url.startswith("https://"):
         result.update(status="unsupported_route", error="HTTPS batch does not acquire legacy FTP")
         return result
-    target = RAW / row["source_id"] / safe_name(row["file_name"])
     old = previous.get(url)
     try:
+        target = resolve_target(row, target_path)
         if target.exists():
             digest = hashlib.sha256(target.read_bytes()).hexdigest()
             if not old or old["sha256"] != digest:
@@ -152,6 +161,7 @@ def acquire(row, previous):
             return old
         target.parent.mkdir(parents=True, exist_ok=True)
         partial = target.with_name(target.name + ".part")
+        resolve_target(row, partial)
         with request(url) as response:
             result["content_type"] = response.headers.get("Content-Type", "")
             result["last_modified"] = response.headers.get("Last-Modified", "")

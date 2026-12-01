@@ -1,5 +1,7 @@
 # Hypothesis EDA: residues, by-products and human-health links
 
+> Historical report. Findings and original source scope are retained; earlier priorities and follow-up proposals describe this pass. Current work: [chemicals to human health](../../research/chemical_health/README.md).
+
 Date: 30 November 2026. This extends the [acquired-batch EDA](EDA_COMPLETE_2026-11-30.md). The user selected **measured residue concentration in food**, including by-products and their relationship to human health, as the first target. Manufacturer labels and traceable usage examples remain the intended product inputs under the [T1 policy](../../specifications/T1_FOOD_ASSESSMENT.md#12-current-research-direction-and-source-policy).
 
 ## What was done
@@ -121,7 +123,7 @@ Repeated farms, batches or other shared sampling influences cannot be fully cont
 
 The remaining human-health questions need the applicable exposure, population and endpoint, rather than only a concentration correlation or cluster. [EFSA's combined-exposure guidance](https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2019.5634) describes that assessment context. The 28 follow-up hypotheses explicitly list the paired data needed for application effects, transformation, digestion, uptake, metabolic interactions, genotoxicity and human outcomes.
 
-## What to investigate next
+## Follow-up proposed at this report date
 
 1. Replicate the three concentration-pair signals in an independent monitoring release or a comparable crop/chemical study. Review origin, season, application and sample-preparation explanations.
 2. Choose a named parent/by-product case from the exported identity links and verify its food risk-assessment residue definition and original toxicology assessments.
