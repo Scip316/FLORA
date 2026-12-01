@@ -64,7 +64,7 @@ EDA should report coverage, missingness, duplicate/export grain, exact identity 
 
 [Pre-harvest EDA](../research/reports/PREHARVEST_CATALOGUE_EDA_2026-12-01.md) adds catalogue/identity analysis, aqueous equations, formulation declarations and condition/hazard records. It does not supply a general reaction database or validated chemical-to-human health model.
 
-[Formula snapshots and research notes](../research/chemical_health/README.md) support identity and pathway review. Recovered export code still needs output validation. No trained T1 risk model is claimed.
+[Formula snapshots and research notes](../research/chemical_health/README.md) support identity and pathway review. Formula exports are validated. The [first chemical-health coverage EDA](../research/reports/CHEMICAL_HEALTH_EDA_2026-12-01.md) preserves original study/reference fields, resolves source entities and critical-endpoint links, and retains two targeted source reviews. Quantitative endpoint interpretation and a trained T1 risk model remain pending.
 
 The [existing data contract](../research/notes/T1_DATA_CONTRACT.md) remains the contract for the historical consolidation; this specification does not silently change its fields or source stages.
 

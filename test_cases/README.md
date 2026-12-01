@@ -15,3 +15,11 @@ python -B -m unittest discover -s test_cases -p test_preharvest_products.py -v
 ~~~
 
 The new synthetic cases check exact crop/stage exclusions, ambiguous CAS handling, source equation/analytical-expression preservation, missing-composition retention, co-formulation grain and immutable validated source publication. They do not constitute chemical experiments or health-risk validation. See the [batch report](../docs/research/reports/PREHARVEST_CATALOGUE_EDA_2026-12-01.md).
+
+## Chemical-health evidence checks
+
+~~~powershell
+python -B -m unittest discover -s test_cases -p test_chemical_health.py
+~~~
+
+Ten synthetic cases check exact/conflicting CAS links, nonunique entities, flattened document grain, family-specific deduplication, nonallocated values, units/qualifiers and operator context, critical-endpoint identity, missing-target retention and source-preserving Excel previews. Actual sample/full export checks are recorded in the [chemical-health report](../docs/research/reports/CHEMICAL_HEALTH_EDA_2026-12-01.md). All 40 offline tests pass; no synthetic fixture is a scientific observation.

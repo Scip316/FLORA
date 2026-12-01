@@ -17,7 +17,8 @@ Chemical identity and health evidence -> bounded EDA -> supported algorithm/mode
 | Original scientific batch | 52 acquired files / 27 source IDs; completed structural/source-specific EDA, including 340 profiled tables. [Dated report](archive/reports/EDA_COMPLETE_2026-11-30.md). |
 | Broader hypothesis/monitoring EDA | Existing association, clustering and reporting-state analyses retained in the [archive](archive/README.md). They do not classify human risk. |
 | Pre-harvest supporting research | [Completed catalogue/reaction/hazard pass](research/reports/PREHARVEST_CATALOGUE_EDA_2026-12-01.md): 14 separate acquired snapshots, three reviewed formulations, 252 aqueous/phase equations, six condition records. |
-| Formula references | 30 acquired property/synonym assets for 15 target substances. DB005 already contains formula/structure fields. Exporter and two complete research CSVs recovered from staging; generated formula exports have not yet been validated. |
+| Formula references | 30 acquired property/synonym assets for 15 target substances. DB005 already contains formula/structure fields. Validated export: 7,890 reference rows, 15 CAS-corroborated PubChem candidates (12 formula matches), and 464 pesticide-code coverage records. |
+| Chemical-health coverage EDA | [First bounded pass](research/reports/CHEMICAL_HEALTH_EDA_2026-12-01.md): 116 study rows -> 97 document entities across seven targets; 51 reference-family records across nine targets; context gaps and two targeted endpoint reviews. |
 | Source and pathway reviews | [18 source reviews and 10 pathway records](research/chemical_health/CHEMISTRY_FORMULA_RESEARCH.md) retained; pathways include transformation, biosynthesis and contamination/uptake as distinct mechanisms. |
 | Historical T1 executable | [CLI/Excel retrieval](../T1_Pipeline/README.md) exists with post-harvest orange scenarios and limited mass arithmetic. It does not implement the immediate health-evidence engine or later growth-period risk assessment. |
 | General reactions/health prediction | No acquired general experimental farming-mixture reaction dataset, validated health-risk score or trained T1 risk model. |
@@ -27,10 +28,10 @@ Batch totals describe their separate manifests, not a deduplicated grand total o
 
 ### 2.2 Next work in order
 
-1. Verify the recovered formula export on existing acquired inputs; reconcile exact identities, missing structures and conflicting formula strings.
-2. Select a bounded chemical/health-endpoint set. Extract dose, route, duration, population/test system and effect context from applicable sources; distinguish individual study entities from flattened export rows.
-3. Link reviewed transformation/mixture evidence to those identities and endpoints, retaining measured versus schematic/predicted status and conditions.
-4. Perform chemical-to-health EDA with explicit row meanings, missingness, duplicate checks, source separation and limitations. Existing residue clustering is not a substitute.
+1. Review malathion/malaoxon for a specific health endpoint using original studies and current applicable assessments. The first targeted review corroborates one historical animal-study reference point; it is not a human safety threshold.
+2. Expand the bounded evidence table with paired route, dose, duration, species/population, impurity and effect context. The first 15-target coverage EDA is complete; compatible quantitative outcome data remain to establish.
+3. Resolve exact-form gaps for nitrite, ammonium and copper octanoate, and the local malaoxon study gap. Preserve missing evidence rather than borrowing unreviewed salt/species data.
+4. Link condition-specific transformations and mixture evidence to reviewed endpoints. Reference points, guidance values, dimensionless margins and measured outcomes must remain distinct.
 5. Choose an evidence-based rule or model only for a target the data can support; validate before reporting risk levels or exporting a model.
 6. Later, connect products and planting-to-harvest crop observations to the chemical evidence. Resolve application, uptake, transformation and harvest-outcome gaps first.
 

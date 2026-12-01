@@ -4,6 +4,7 @@ The immediate focus is [chemicals -> human health](../chemical_health/README.md)
 
 | Report | Role |
 |---|---|
+| [Chemical-health evidence EDA](CHEMICAL_HEALTH_EDA_2026-12-01.md) | Validated formulas, 15-target health-evidence coverage, context gaps and targeted endpoint reviews |
 | [Data readiness](DATA_READINESS.md) | Available evidence, immediate EDA gaps and later integration requirements |
 | [Pre-harvest catalogue/reaction/hazard EDA](PREHARVEST_CATALOGUE_EDA_2026-12-01.md) | Completed supporting pass: products, declarations, equations, conditions and hazard-reference coverage |
 

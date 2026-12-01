@@ -10,7 +10,8 @@ The later integration is **products -> chemicals -> crop/food -> human health**.
 
 - Source inventories, downloaded scientific datasets and source-specific EDA. The original completed batch contains 52 files from 27 source IDs; later batches have separate manifests.
 - [Pre-harvest catalogue, equation and hazard EDA](docs/research/reports/PREHARVEST_CATALOGUE_EDA_2026-12-01.md), including three reviewed formulations, 252 aqueous/phase equations and condition-specific findings.
-- Chemical formula API snapshots for 15 target substances, plus a recovered [formula export script](EDA/scripts/chemistry_formulas.py), source reviews and formation-pathway notes. Formula export outputs have not yet been verified.
+- Validated [formula export](EDA/scripts/chemistry_formulas.py): 15 CAS-corroborated PubChem candidates, with 12 matching exact-CAS OpenFoodTox formula strings.
+- [First chemical-to-health evidence EDA](docs/research/reports/CHEMICAL_HEALTH_EDA_2026-12-01.md): 97 source document entities across seven chemicals, 51 reference-family records across nine chemicals, explicit context gaps and two targeted endpoint reviews. This is evidence coverage, not causal correlation or a risk score.
 - A historical [terminal/Excel evidence-retrieval prototype](T1_Pipeline/README.md). Its orange scenarios are post-harvest examples. It has no validated health-risk model or cultivation recommendation engine.
 
 Discovery entries, formula matches, co-occurrence, plant injury and human harm represent different evidence. Missing evidence remains unknown.

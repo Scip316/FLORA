@@ -18,13 +18,28 @@ Run commands from the repository root in the existing compatible Python environm
 
 ## Formula identity export
 
-[chemistry_formulas.py](scripts/chemistry_formulas.py) was recovered from a complete staging file. Its outputs have not yet been validated. It requires the original DB005 workbook, acquired chemistry JSON snapshots/manifests and the full pre-harvest EPA ingredient-summary table.
+[chemistry_formulas.py](scripts/chemistry_formulas.py) now has validated outputs: 7,890 reference rows, 15 CAS-corroborated PubChem candidates (12 matching formula strings) and 464 pesticide-code coverage records. It requires the original DB005 workbook, acquired chemistry JSON snapshots/manifests and the full pre-harvest EPA ingredient-summary table.
 
 ```powershell
 python -B EDA/scripts/chemistry_formulas.py
 ```
 
-Outputs under tables/chemistry/: original formula/structure fields, exact-CAS candidates, pesticide formula coverage, summary, validation and input fingerprints. Multiple formulas, lexical differences and unknown matches remain explicit. This is identity analysis, not chemical-to-health endpoint EDA.
+Outputs under tables/chemistry/: original formula/structure fields, exact-CAS candidates, pesticide formula coverage, summary, validation and input fingerprints. Multiple formulas, lexical differences and unknown matches remain explicit. This is identity analysis. The separate chemical-health coverage pass below audits endpoint/context availability.
+
+## Chemical-health evidence coverage
+
+The [first bounded report](../docs/research/reports/CHEMICAL_HEALTH_EDA_2026-12-01.md) audits the existing 15 chemical targets. It retains 116 flattened study rows as 97 source document entities, 51 reference-family records, source citations, explicit unknowns and two targeted endpoint reviews. These are coverage results, not causal health correlations or risk labels.
+
+~~~powershell
+python -B EDA/scripts/chemical_health.py --sample
+python -B EDA/scripts/chemical_health.py
+~~~
+
+Inputs are the original DB005 workbook, acquired-source manifest, chemistry target list and curated health_endpoint_reviews.csv. The builder checks source hash, unique identity entities, reviewed-study foreign keys and original-field preservation. The sample selects the first three existing targets and uses separate outputs.
+
+Outputs: tables/chemical_health/, [review workbook](workbooks/chemical_health.xlsx) and [coverage figure](figures/chemical_health/full/evidence_coverage.png). Every original selected study/reference column and source row is retained in full CSVs. Workbook previews have a 2,000-row limit and explicitly count any preview-only cell shortening or escaping. Units, qualifiers, populations, missing values and reference families remain separate.
+
+Field presence across one document does not establish a complete paired dose-response record. The next work is original-study review and compatible quantitative endpoint extraction.
 
 ## Pre-harvest product, reaction and hazard EDA
 

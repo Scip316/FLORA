@@ -18,7 +18,7 @@ Immediate focus: [chemicals -> human health](../docs/research/chemical_health/RE
 - [Earlier chemical-food study notes](notes/chemical_food_notes.csv), retaining source-specific scope.
 - [Pre-harvest hazard/condition guide](notes/PREHARVEST_RESEARCH.md).
 
-The exporter and two complete research tables were recovered from staged files. Generated formula exports still need validation. Source access/review depth and failed dataset routes remain explicit.
+The exporter and two complete research tables were recovered from staged files. Formula exports and the first [chemical-health coverage EDA](../docs/research/reports/CHEMICAL_HEALTH_EDA_2026-12-01.md) are validated. [Targeted health-endpoint reviews](notes/health_endpoint_reviews.csv) retain original-source context and interpretation limits. Source access/review depth and failed dataset routes remain explicit.
 
 ## Acquisition and reproducibility
 

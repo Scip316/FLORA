@@ -14,7 +14,7 @@ python -B downloads/acquire_chemistry.py --sample
 python -B downloads/acquire_chemistry.py
 ~~~
 
-These are PubChem identity/formula/structure snapshots, not reaction equations or toxicity labels. Source URLs, outcomes, size and hashes remain explicit. The separate [formula exporter](../EDA/scripts/chemistry_formulas.py) was recovered; its outputs still need verification. See the [formula research note](../docs/research/chemical_health/CHEMISTRY_FORMULA_RESEARCH.md).
+These are PubChem identity/formula/structure snapshots, not reaction equations or toxicity labels. Source URLs, outcomes, size and hashes remain explicit. The separate [formula exporter](../EDA/scripts/chemistry_formulas.py) has validated outputs; the [chemical-health report](../docs/research/reports/CHEMICAL_HEALTH_EDA_2026-12-01.md) records identity coverage and the first health-evidence EDA. See the [formula research note](../docs/research/chemical_health/CHEMISTRY_FORMULA_RESEARCH.md).
 
 ## Pre-harvest research sources
 
