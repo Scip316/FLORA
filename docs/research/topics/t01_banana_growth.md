@@ -4,7 +4,7 @@ Supporting research for later crop/application-to-harvest integration. Immediate
 
 [Research hub](../README.md) | [Current T1 contract](../../specifications/T1_FOOD_ASSESSMENT.md)
 
-**Source collection reviewed:** 30 November 2026. **Scope/status reconciled:** 1 December 2026. Discovery access notes describe that review, not a current service check. Acquisition manifests and dated EDA reports establish later local availability and analysis.
+**Source collection reviewed:** 30 November 2026. **Repository scope/status reconciled:** 2 December 2026. Discovery access notes describe that review, not a current service check. Acquisition manifests and the [maintained findings](../reports/README.md) establish subsequent local availability and completed analysis.
 
 Collect fruit and vegetable research on cultivation conditions, growth and the harvested product. Banana remains a worked example; broader collection is active. Keep trial designs and datasets even when they do not address human toxicity.
 
@@ -37,7 +37,7 @@ Source descriptions and file inventories are discovery evidence. See the catalog
 |---|---|---|
 | DB010 | [MusaBase](https://www.musabase.org/) | Web; documented spreadsheet upload/download workflows |
 | DB011 | [MGIS](https://www.crop-diversity.org/mgis/) | Web; documented curator TSV and BrAPI workflows |
-| DB012 | [ICAR-NRCB banana NPK ready reckoner](https://nrcb.org.in/Pages/databases) | XLSX advertised; seven-page PDF readable |
+| DB012 | [ICAR-NRCB banana NPK ready reckoner](https://nrcb.org.in/Pages/databases) | Acquired XLSX; six cultivar calculator sheets and 90 formula cells, not observed applications |
 | DB018 | [Musa climate/disease trial synthesis](https://github.com/AgrDataSci/Data_Synthesis_Musa_Trials_BLSD) | GitHub data, scripts and outputs |
 | DB021 | [CIRAD three-cycle banana nitrogen/growth trial](https://dataverse.cirad.fr/dataset.xhtml?persistentId=doi:10.18167/DVN1/XWSCXO) | Seven public tabular files; original XLSX and archival TAB |
 | DB022 | [Colombia banana irrigation dataset](https://data.mendeley.com/datasets/wyhw7zyxmm/1) | banana_irrigation_dataset_v1.csv; README_dataset.txt |
@@ -92,4 +92,4 @@ These papers, reports, references and discovery indexes are retained for their r
 - Retain original identifiers, quantities, conditions, versions and unknowns before harmonising anything.
 - Keep related versions and shared upstream datasets linked to avoid counting them as independent observations.
 - Store useful research even when data is unavailable or it answers a different project question.
-- Continue source-specific EDA and investigate chemical-food-health hypotheses; retain conditions, dose and evidence status before interpreting causal or quantitative effects.
+- Reuse completed source-specific EDA. Current work is bounded chemical-to-health endpoint review; see the [work plan](../../TODO.md). Retain conditions, dose and evidence status before interpreting effects.

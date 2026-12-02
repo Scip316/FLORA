@@ -4,7 +4,7 @@ Historical source review supporting the current chemical-to-human-health phase a
 
 Reviewed: 30 November 2026. Scope: the five user-supplied GitHub links, selected related repositories, authoritative databases and supporting papers. This is an initial source and applicability review, not an exhaustive systematic review, code audit or validated FLORA assessment. Repositories were reviewed through their published descriptions and documentation; code was not executed and full datasets were not imported.
 
-Follow-up research is tracked in the [research log](../../archive/logs/RESEARCH_LOG.md), including the newly found PANORAMIX experimental mixture database and [filterable database catalogue](<../../../research notes/catalogues/database_catalog.csv>). This document preserves the initial review.
+Repository status reconciled: 2 December 2026. This document preserves the initial reviews and additional source findings below. The [maintained findings](../reports/README.md) and [filterable database catalogue](<../../../research notes/catalogues/database_catalog.csv>) record subsequent acquisition and analysis; the initial access descriptions do not override those results.
 
 ## Findings against the four requested needs
 
@@ -134,17 +134,44 @@ Methodological guidance, rather than a new banana experiment. Supports explicit 
 - [Wageningen chemical food-safety hazard extraction](https://github.com/WFSRDataScience/LLMForChemicalFoodSafetyHazardExtraction): code/data for literature extraction; [authors' paper/preprint](https://arxiv.org/abs/2405.15787). Candidate research-assistance reference with human source checking. Extracted statements are not newly validated toxicological evidence.
 - [CheMixHub](https://github.com/chemcognition-lab/chemixhub): chemical-mixture property datasets and benchmarks, including solubility, transport and other physical/perceptual properties. Useful data representation reference; those endpoints do not establish food-mixture toxicity. Inspect each upstream dataset's terms and task before use.
 
-## 7 Collection and reuse order proposed at the review date
+## Current evidence integration
 
-1. Extract a small, sourced banana example from Zhang et al. and a combined-input example from Bukomeko et al. Verify treatment, cultivar, geography, units, observed endpoint and evidence limits before expanding collection.
-2. Identify actual products and formulations from those sources or the selected farm scenario. Retain labels and sources; distinguish commercial products from active substances and farm-prepared recipes.
-3. Add substance identifiers and source-specific hazard references using OpenFoodTox and EPA data where available. Keep regulatory reference values distinct from measured residues and mixture effects.
-4. Record direct-contact/reaction evidence separately from biological combined effects. Evaluate CAMEO as screening and EPA/MixtureTox as experimental/method references for their actual supported endpoints.
-5. Evaluate residue data for same-sample co-occurrence only after confirming banana coverage, laboratory qualifiers and sample identity. Do not pool unrelated sample results into a fictitious mixture.
-6. Consider MCRA or mixtox when the supported question and required data are established; do not introduce a custom mixture-risk model merely because a catalogue contains related chemicals.
+The original scientific batch and current notebook analyses are acquired and executable. PANORAMIX DB001 has 80,738 response rows across eight assay sheets, 823 endpoint/chemical/unit groups, 29 defined mixtures and 696 component rows. The EPA DB004 acquisition contains mixture inputs, not experimental outcome labels. NRCB DB012 is an acquired calculator with six cultivar sheets and 90 formula cells, not an observed application or health-outcome dataset. See the [maintained acquired-data findings](../reports/ACQUIRED_DATA_FINDINGS.md).
 
-For every eventual interaction record, retain participants (including A+B+C when actually studied), formulation or chemical identity, quantity basis, conditions, food/crop matrix, timing/contact context, dose, organism/endpoint, observed result, comparator, evidence type, source locator and uncertainty. Use existing workbook fields and notes during the collection pilot; final schema changes remain pending evidence extraction.
+Retain chemical identity, route, dose, duration, matrix, measured endpoint, source locator and uncertainty. The immediate next case is malathion/malaoxon; the [work plan](../../TODO.md) owns priorities. Biological mixture responses, direct reactions, crop responses, co-occurrence and model predictions remain separate evidence types.
 
-Keep at least these evidence types distinct: measured reaction/product formation; biological mixture experiment; crop response experiment; observational association/co-occurrence; model prediction; curated/inferred mechanism; unknown. A significant interaction in a statistical crop model is not automatically a chemical reaction. A pairwise compatibility matrix cannot establish the safety of all higher-order mixtures.
+## Additional source findings and research patterns
 
-No PA/PB/PC toxicity verdict, quantitative risk score, code integration or scientific database population has been produced by this source review.
+These source reviews retain their recorded access depth and study dates; they are not new live access checks.
+
+### a study actually tests a three-pesticide combination
+
+**Source:** Ma et al. (2026), [Embryotoxicity of pyrethroid insecticides and their mixtures in a human induced pluripotent stem cell-based model in vitro](https://link.springer.com/article/10.1007/s00204-026-04448-2), DOI 10.1007/s00204-026-04448-2.
+
+The study tests alpha-cypermethrin, deltamethrin and etofenprox individually and as three-component mixtures at two compositions. The reported mixture response follows concentration addition in the studied assay. This supplies a concrete A+B+C example, not a universal compatibility rule or proof that the chemicals form a new toxin on bananas.
+
+**Limits/access:** In-vitro developmental endpoint, not measured banana exposure. Transcriptomic analysis is exploratory with one biological replicate per treatment. A supplementary XLSX is linked; the data statement says datasets are available on reasonable request. No author was contacted.
+
+### real-life mixture effects and risk conclusions must be retained together
+
+**Source:** Escher et al. (2026), [In Vitro Bioassay Evidence for Chemical Mixture Propagation from the Environment to Humans](https://doi.org/10.1021/acs.est.6c00908), with [project-hosted article PDF](https://panoramix-h2020.eu/wp-content/uploads/2026/06/2026-Escher-et-al.-ChemMix-in-press.pdf).
+
+The paper compares extracts from representative but unpaired environmental, food and human matrices. Designed mixtures of quantified chemicals explain only part of measured bioactivity. Its preliminary assessment indicates no immediate health risk at the average contamination levels studied, while identifying remaining mixture questions. Preserve this qualification alongside bioactivity findings.
+
+**Limits/access:** Not a paired tracking study of one farm-to-consumer chain; not banana-specific. The paper links concentration-response data at [Zenodo](https://doi.org/10.5281/zenodo.20402074) and raw assay/mixture XLSX supplements (DB020). Archive access remains unverified; avoid duplicate-counting experiments shared with DB001.
+
+### EuroMix - probabilistic mixture exposure and assessment
+
+[Completed-project reporting](https://cordis.europa.eu/project/id/633172/reporting), grant 633172, project 2015-2019.
+
+[Deliverable 6.4](https://research.wur.nl/en/publications/the-euromix-toolbox-of-models-and-data-to-support-chemical-mixtur/) describes a toolbox plus project data repository (DB016). [Handbook 8.3](https://zenodo.org/records/3560720), DOI 10.5281/zenodo.3560720, explains component-based assessment, dose addition, relative potency, probabilistic dietary exposure and uncertainty, with illustrative material.
+
+Research use: learn how to select relevant chemicals, specify data needs and compare exposure scenarios before choosing a calculation method. Present-day repository exports still require checking. The [CORDIS results page](https://cordis.europa.eu/project/id/633172/results) is an index of additional deliverables; descriptions of planned work are not independently verified outcomes.
+
+### EDC-MixRisk - connect observed associations to experimental mixtures
+
+[Completed-project reporting](https://cordis.europa.eu/project/id/634880/reporting), grant 634880, project 2015-2019.
+
+The report describes using cohort exposure/outcome associations to select mixture components and ratios, then testing reconstructed mixtures in experimental systems. Useful as a research-design example for keeping statistical association and experimental support linked but distinct.
+
+Supporting publication: Caporale et al. (2022), [From cohorts to molecules: Adverse impacts of endocrine disrupting mixtures](https://pubmed.ncbi.nlm.nih.gov/35175820/), DOI 10.1126/science.abe8244. Indexed abstract reviewed; publisher full text was blocked. These human/environmental mixtures do not establish a banana-specific exposure or chemical reaction.

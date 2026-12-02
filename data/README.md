@@ -1,5 +1,7 @@
 # Data
 
+Repository status reviewed: 2 December 2026.
+
 | Folder | Contents |
 |---|---|
 | raw/DBxxx/ | Original scientific batch, grouped by source ID |
@@ -19,7 +21,7 @@ Raw and processed directories are ignored by Git. Preserve original downloads an
 |---|---|
 | Curated product/ingredient CSVs and source reviews | Original downloads under raw/ |
 | Acquisition plans/manifests with URLs and hashes | Consolidated tables and retrieval runs under processed/ |
-| Blank input templates and schema documentation | EDA tables, figures, workbooks and metadata |
+| Blank input templates and schema documentation | EDA tables, required workbooks and metadata; charts stay inline |
 
 The [ignore rules](../.gitignore) exclude local caches, temporary downloads, editor locks and credentials. Keep manifests and original units so ignored data can be recovered using the [acquisition commands](../downloads/README.md). Preserve example environment files without credentials.
 

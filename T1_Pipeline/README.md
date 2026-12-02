@@ -1,18 +1,18 @@
-# Historical T1 evidence retrieval
+# T1 evidence retrieval
 
 The first terminal/Excel research prototype is implemented in [assess.py](assess.py). Select a fruit and optional manufacturer products to retrieve declared composition, source-labelled usage scenarios, observed concentration summaries, exploratory associations, reference/by-product coverage, paired-study measurements and explicit gaps. Immediate T1 research now focuses on chemicals to human health. Later product/crop integration covers planting through harvest, inclusive, with post-harvest factors excluded and no washing baseline.
 
-**Historical executable; scope reconciled 1 December 2026:** The existing orange example and all four curated usage scenarios are post-harvest. Commands below demonstrate the existing research-retrieval workflow; they do not implement or validate a pre-harvest assessment. Reviewed growth-period scenarios and outcome links remain to build. Existing source records and outputs are retained as historical/background evidence, not relabelled as pre-harvest. The current executable still retrieves that broader evidence; this documentation update does not add stage filtering. Do not use its output as a cultivation recommendation or assume stage-unknown monitoring samples represent harvest conditions.
+**Implemented scope, checked 2 December 2026:** The existing orange example and all four curated usage scenarios are post-harvest. Commands below demonstrate the existing research-retrieval workflow; they do not implement or validate a pre-harvest assessment. Reviewed growth-period scenarios and outcome links remain to build. Existing source records and outputs are retained as historical/background evidence, not relabelled as pre-harvest. The current executable still retrieves that broader evidence; this documentation update does not add stage filtering. Do not use its output as a cultivation recommendation or assume stage-unknown monitoring samples represent harvest conditions.
 
 This implements evidence retrieval and a limited applied-mass calculation. Product Substitution, a general product-to-fruit-residue model, dietary/internal-dose assessment, clinical prediction, T2 exchange and the web app remain future work. Monitoring samples are not attributed to the selected products.
 
 ## Inputs and worked case
 
-The prototype consumes the validated full [consolidated tables](../docs/research/notes/T1_DATA_CONTRACT.md) in `data/processed/t1/`, curated manufacturer records in `data/catalogues/`, and orange treatment inventories in `research notes/notes/`. The [manufacturer/treatment review](../docs/archive/notes/ORANGE_PRODUCTS_AND_TREATMENTS.md) records provenance and access limits. If derived inputs are absent, run:
+The prototype consumes the validated full [consolidated tables](../docs/research/notes/T1_DATA_CONTRACT.md) in `data/processed/t1/`, curated manufacturer records in `data/catalogues/`, and orange treatment inventories in `research notes/notes/`. The [manufacturer/treatment review](../docs/research/notes/ORANGE_BACKGROUND.md) records provenance and access limits. If derived inputs are absent, run:
 
 ```powershell
-python -B EDA/scripts/consolidate_assessment.py --sample
-python -B EDA/scripts/consolidate_assessment.py
+python -B EDA/scripts/notebook_support.py consolidate_assessment --rebuild --sample
+python -B EDA/scripts/notebook_support.py consolidate_assessment --rebuild
 ```
 
 Orange is the worked case, with `US_DECCOZIL_EC289` (imazalil) and `US_CITRUSSTOR` (thiabendazole). These are reviewed source-label records, not a use recommendation or assertion of local availability. CitrusStor declares 22.8% w/w. Deccozil's reviewed percentage basis and label/reference CAS equivalence remain unresolved. Other-ingredient remainders remain undisclosed aggregates, not identified coformulants.
@@ -71,4 +71,8 @@ The synthetic fixtures exercise source separation, exact crop matching, invalid/
 
 ## Pre-harvest research batch
 
-The [1 December 2026 catalogue/reaction EDA](../docs/research/reports/PREHARVEST_CATALOGUE_EDA_2026-12-01.md) adds three reviewed pre-harvest formulation records, a reaction-equation export, condition-specific restrictions and route-specific hazard references. It uses separate [research inventories](<../research notes/notes/PREHARVEST_RESEARCH.md>) and a standalone EDA command. Existing orange commands below/above retain their historical behaviour; the new research records do not add pre-harvest stage enforcement, a general reaction predictor or a health-risk score to `assess.py`. Matched application-to-harvest outcomes and endpoint validation remain pending.
+The [1 December 2026 catalogue/reaction EDA](../docs/research/reports/PREHARVEST_FINDINGS.md) adds three reviewed pre-harvest formulation records, a reaction-equation export, condition-specific restrictions and route-specific hazard references. It uses separate [research inventories](<../research notes/notes/PREHARVEST_RESEARCH.md>) and a standalone EDA command. The documented orange commands retain their background retrieval behaviour; the new research records do not add pre-harvest stage enforcement, a general reaction predictor or a health-risk score to `assess.py`. Matched application-to-harvest outcomes and endpoint validation remain pending.
+
+## Retained worked-case findings
+
+The full consolidated export contains 20,943 exact-positive observations, 309 analyte labels (181 uniquely reference-matched), 13,730 reporting units, 254 associations, 48 linked parent/metabolite rows, 37 origin tests and 74 existing cluster-fit summaries. The orange product selection retrieves 216 observations in four programme/food/matrix/analyte groups and eight associations. These are commodity-monitoring findings; they are not predictions for a user's crop or washed edible pulp. The 26 extracted treatment results preserve 23 positive cells and three printed zero strings with unresolved qualifiers. Sources and matrix limits are in the [background review](../docs/research/notes/ORANGE_BACKGROUND.md).

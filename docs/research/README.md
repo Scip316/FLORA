@@ -1,10 +1,14 @@
 # FLORA research
 
-Start with the [chemical-to-health guide](chemical_health/README.md). The immediate task is to establish exact identity, health endpoints, route/dose/duration, transformation/mixture evidence and uncertainty, then conduct bounded EDA.
+Repository status reviewed: 2 December 2026. Bibliographic review and source-study dates retain their original meaning.
+
+Start with the [chemical-to-health guide](chemical_health/README.md). The first 15-target coverage EDA is complete. The next task is to establish compatible quantitative endpoint, route/dose/duration and test-system evidence for a bounded chemical-to-health question.
+
+Analysis and findings are now together in [topic notebooks](../../EDA/README.md): chemical health, pre-harvest products/reactions, residue monitoring, source coverage and evidence consolidation. Complete CSVs and required workbooks keep their established data paths; charts render inline in the notebooks.
 
 ## Evidence and status
 
-[Data readiness](reports/DATA_READINESS.md) and [current work](../TODO.md) distinguish available records and gaps. The [pre-harvest report](reports/PREHARVEST_CATALOGUE_EDA_2026-12-01.md) is supporting catalogue/chemistry/hazard EDA. Earlier numerical work and the orange retrieval case are in the [archive](../archive/README.md).
+[Data readiness](reports/DATA_READINESS.md) and [current work](../TODO.md) distinguish available records and gaps. The [pre-harvest report](reports/PREHARVEST_FINDINGS.md) is supporting catalogue/chemistry/hazard EDA. Current correlation and monitoring records are in the [findings index](reports/README.md). The orange source review is retained only as clearly labelled post-harvest background.
 
 The [source inventories](<../../research notes/README.md>) retain discovery catalogues, literature, acquisition plans/manifests and structured research notes. A discovered source or accessible landing page is not an acquired dataset. Preserve original source IDs and hashes.
 
@@ -30,8 +34,6 @@ Topic collections retain their recorded review dates and access limits. They are
 - [Existing consolidated-data contract](notes/T1_DATA_CONTRACT.md).
 - [Initial source review](notes/T1_SOURCE_REVIEW.md).
 - [Lifecycle review and stage map](notes/FRUIT_LIFECYCLE_RESEARCH.md).
-- [Earlier banana collection plan](../archive/plans/BANANA_RESEARCH.md).
-- [Dated research log](../archive/logs/RESEARCH_LOG.md).
 
 The later cultivation window ends at harvest; post-harvest factors are excluded and washing is not a baseline. Health-evidence route and dose remain necessary to interpret potential consequences.
 

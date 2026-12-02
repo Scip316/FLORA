@@ -4,7 +4,7 @@ Supporting references for later crop/part applicability. Crop, cultivar, edible 
 
 [Research hub](../README.md) | [Current T1 contract](../../specifications/T1_FOOD_ASSESSMENT.md)
 
-**Source collection reviewed:** 30 November 2026. **Scope/status reconciled:** 1 December 2026. Discovery access notes describe that review, not a current service check. Acquisition manifests and dated EDA reports establish later local availability and analysis.
+**Source collection reviewed:** 30 November 2026. **Repository scope/status reconciled:** 2 December 2026. Discovery access notes describe that review, not a current service check. Acquisition manifests and the [maintained findings](../reports/README.md) establish subsequent local availability and completed analysis.
 
 FLORA aims to cover most fruits and vegetables. Banana is one worked example. Research collection now actively includes other produce; it does not wait for a completed banana assessment. This page connects the existing eight topics with crop-specific questions and a coverage inventory.
 

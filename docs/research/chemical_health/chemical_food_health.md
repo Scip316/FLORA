@@ -1,5 +1,7 @@
 # Chemicals, food changes and human health: focused research notes
 
+Repository status reconciled: 2 December 2026. Source review date remains unchanged.
+
 This is an earlier pathway/source review, retained to support current chemical-to-health research and later product/crop integration. Post-harvest food-contact, processing and preparation sections are background. See the [current T1 contract](../../specifications/T1_FOOD_ASSESSMENT.md).
 
 [Research hub](../README.md) | [Source-linked study notes](<../../../research notes/notes/chemical_food_notes.csv>) | [Research catalogue](<../../../research notes/catalogues/research_catalog.xlsx>)
@@ -85,4 +87,4 @@ DB095 is deliberately labelled as related feed-crop/animal-food pathway context,
 - Look for studies measuring mixtures under realistic crop/application/residue-contact conditions, including no-effect and contradictory results.
 - Seek matched concentration, food-intake and health-endpoint context without silently joining incompatible units, populations or studies.
 - Verify tentative compound identities, chemical species, tissue units, controls and source-file versions before extracting quantitative observations.
-- Keep useful independent research even if it supplies only one stage of the pathway. Acquired-batch EDA and evidence consolidation were subsequently completed. Chemical-to-health endpoint EDA and validated risk calculations remain pending.
+- Keep useful independent research even if it supplies only one stage of the pathway. Acquired-batch EDA and evidence consolidation were subsequently completed. The first [chemical-health coverage EDA](../reports/CHEMICAL_HEALTH_FINDINGS.md) is complete. Compatible quantitative endpoint analysis and validated risk calculations remain pending.

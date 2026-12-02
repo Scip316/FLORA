@@ -1,10 +1,11 @@
-# EDA follow-up: reporting states, origin and by-products
+# Monitoring states, origin comparisons and identity findings
 
-> Historical report. Findings and original source scope are retained; earlier priorities and follow-up proposals describe this pass. Current work: [chemicals to human health](../../research/chemical_health/README.md).
+Repository review: 2 December 2026. Source analysis/review: 30 November 2026. Retained as evidence and correlation tracking; current implementation is in the topic notebooks. Original study dates and scope remain explicit.
+
 
 > Scope update, 1 December 2026: The later T1 cultivation boundary covers planting through harvest. This historical monitoring analysis retains its source context and results; unresolved sampling/treatment stage does not establish harvest conditions. Post-harvest factors and washing baselines are excluded from active T1.
 
-Date: 30 November 2026. Continues the [concentration and clustering pass](RAW_FRUIT_EDA_2026-11-30.md). This pass analysed fresh fruit before eating; broader acquired-food results retain separate scope labels.
+Date: 30 November 2026. Continues the [concentration and clustering pass](RESIDUE_CORRELATIONS.md). This pass analysed fresh fruit before eating; broader acquired-food results retain separate scope labels.
 
 ## New analyses
 
@@ -39,7 +40,7 @@ For the **fresh-fruit candidate labels only**:
 
 Sampling designs, analytical coverage, periods and portions differ. These counts and percentages are not estimates of general market prevalence, comparisons of national food safety, or confirmation that the samples were washed edible flesh.
 
-![Fresh-fruit reporting states](../../../EDA/figures/monitoring_followup/fresh_fruit_reporting_states.png)
+[Fresh-fruit reporting states (inline notebook chart)](../../../EDA/notebooks/monitoring/03_reporting_origins.ipynb)
 
 Nondetection markers coexist with named results in 1,292 California and 2,156 FDA sample units. This can reflect different analyses or chemical scopes within a sample, rather than contradictory concentrations. Those records are retained and flagged. Canadian counts are compared with the maximum reported single-screen count; that maximum is conceptually different from a union of analytes across methods. No concentration zero is imputed in either case.
 
@@ -101,8 +102,8 @@ For example, the California cherry GMM profile has V about 0.602 across 33 sampl
 - [Cluster-origin descriptions](../../../EDA/tables/monitoring_followup/cluster_origin_descriptions.csv), [cell counts](../../../EDA/tables/monitoring_followup/cluster_origin_counts.csv), [metrics](../../../EDA/tables/monitoring_followup/run_summary.json) and [validation](../../../EDA/tables/monitoring_followup/validation.json).
 
 ```powershell
-python EDA/scripts/monitoring_followup.py --sample
-python EDA/scripts/monitoring_followup.py
+python EDA/scripts/notebook_support.py monitoring_followup --rebuild --sample
+python EDA/scripts/notebook_support.py monitoring_followup --rebuild
 ```
 
 Sample outputs are separate. Validation reconciles the 13,730 source units and 20,943 positive analyte records, retains all previously resolved identities, checks the omnibus statistic against SciPy, verifies earlier input hashes and all 52 raw-file hashes, and checks exported workbook/CSV dimensions. The previous 74 cluster fits and 254-test results remain unchanged.

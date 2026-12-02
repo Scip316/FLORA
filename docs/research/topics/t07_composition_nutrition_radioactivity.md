@@ -4,7 +4,7 @@ Supporting references for natural constituents and later crop/food integration. 
 
 [Research hub](../README.md) | [Current T1 contract](../../specifications/T1_FOOD_ASSESSMENT.md)
 
-**Source collection reviewed:** 30 November 2026. **Scope/status reconciled:** 1 December 2026. Discovery access notes describe that review, not a current service check. Acquisition manifests and dated EDA reports establish later local availability and analysis.
+**Source collection reviewed:** 30 November 2026. **Repository scope/status reconciled:** 2 December 2026. Discovery access notes describe that review, not a current service check. Acquisition manifests and the [maintained findings](../reports/README.md) establish subsequent local availability and completed analysis.
 
 Preserve the original banana-composition and potassium-40 research alongside nutrition, bioactive constituents, cultivar/ripeness variation and broader fruit/vegetable composition research.
 
@@ -92,4 +92,4 @@ These papers, reports, references and discovery indexes are retained for their r
 - Retain original identifiers, quantities, conditions, versions and unknowns before harmonising anything.
 - Keep related versions and shared upstream datasets linked to avoid counting them as independent observations.
 - Store useful research even when data is unavailable or it answers a different project question.
-- Continue source-specific EDA and investigate chemical-food-health hypotheses; retain conditions, dose and evidence status before interpreting causal or quantitative effects.
+- Reuse completed source-specific EDA. Current work is bounded chemical-to-health endpoint review; see the [work plan](../../TODO.md). Retain conditions, dose and evidence status before interpreting effects.

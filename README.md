@@ -1,5 +1,7 @@
 # FLORA
 
+Repository status reviewed: 2 December 2026.
+
 FLORA researches how agricultural chemicals may affect human health and, later, how cultivation choices can prevent harmful outcomes.
 
 **Current T1 focus: chemicals -> human health.** Identify substances precisely, organise health evidence by endpoint, route, dose and duration, and study documented transformations and mixture effects. Start with the [chemical-health research guide](docs/research/chemical_health/README.md), [T1 specification](docs/specifications/T1_FOOD_ASSESSMENT.md) and [current work](docs/TODO.md).
@@ -9,9 +11,9 @@ The later integration is **products -> chemicals -> crop/food -> human health**.
 ## What exists
 
 - Source inventories, downloaded scientific datasets and source-specific EDA. The original completed batch contains 52 files from 27 source IDs; later batches have separate manifests.
-- [Pre-harvest catalogue, equation and hazard EDA](docs/research/reports/PREHARVEST_CATALOGUE_EDA_2026-12-01.md), including three reviewed formulations, 252 aqueous/phase equations and condition-specific findings.
-- Validated [formula export](EDA/scripts/chemistry_formulas.py): 15 CAS-corroborated PubChem candidates, with 12 matching exact-CAS OpenFoodTox formula strings.
-- [First chemical-to-health evidence EDA](docs/research/reports/CHEMICAL_HEALTH_EDA_2026-12-01.md): 97 source document entities across seven chemicals, 51 reference-family records across nine chemicals, explicit context gaps and two targeted endpoint reviews. This is evidence coverage, not causal correlation or a risk score.
+- [Pre-harvest catalogue, equation and hazard EDA](docs/research/reports/PREHARVEST_FINDINGS.md), including three reviewed formulations, 252 aqueous/phase equations and condition-specific findings.
+- Validated [formula export](EDA/notebooks/chemical_health/01_chemical_identity.ipynb): 15 CAS-corroborated PubChem candidates, with 12 matching exact-CAS OpenFoodTox formula strings.
+- [First chemical-to-health evidence EDA](docs/research/reports/CHEMICAL_HEALTH_FINDINGS.md): 97 source document entities across seven chemicals, 51 reference-family records across nine chemicals, explicit context gaps and two targeted endpoint reviews. This is evidence coverage, not causal correlation or a risk score.
 - A historical [terminal/Excel evidence-retrieval prototype](T1_Pipeline/README.md). Its orange scenarios are post-harvest examples. It has no validated health-risk model or cultivation recommendation engine.
 
 Discovery entries, formula matches, co-occurrence, plant injury and human harm represent different evidence. Missing evidence remains unknown.
@@ -22,23 +24,24 @@ Discovery entries, formula matches, co-occurrence, plant injury and human harm r
 |---|---|
 | [docs/](docs/README.md) | Current scope, requirements and work plan |
 | [docs/research/chemical_health/](docs/research/chemical_health/README.md) | Active chemical-to-health research |
-| [docs/research/reports/](docs/research/reports/README.md) | Current readiness and pre-harvest supporting findings |
-| [docs/archive/](docs/archive/README.md) | Dated EDA reports, earlier plans and prototype findings |
+| [docs/research/reports/](docs/research/reports/README.md) | Maintained findings, readiness and correlation tracking |
 | [research notes/](<research notes/README.md>) | Source catalogues, acquisition plans/manifests and structured research records |
 | [data/](data/README.md) | Original downloads, curated product tables, templates and generated data |
 | [downloads/](downloads/README.md) | Acquisition scripts |
-| [EDA/](EDA/README.md) | Analysis scripts and generated results |
+| [EDA/](EDA/README.md) | Topic notebooks containing analysis, findings, tables and charts |
 | [T1_Pipeline/](T1_Pipeline/README.md) | Existing research-retrieval executable |
 | [test_cases/](test_cases/README.md) | Offline regression checks |
 | [T2_Pipeline/](T2_Pipeline/README.md), [app/](app/README.md), [code_template/](code_template/README.md) | Deferred planning/UI and reserved shared-code locations |
 
 Runtime and data paths are preserved. Raw downloads and generated analyses are ignored by Git; scripts, manifests, curated tables and templates remain versionable.
 
-See the [data versioning guide](data/README.md#what-belongs-in-git) and [.gitignore](.gitignore) for the source/output boundary. Local caches, credentials and editor temporary files are excluded; credential-free environment examples remain versionable. Dated findings and earlier plans are indexed in the archive; the [cleanup record](docs/maintenance/README.md) records the documentation review.
+See the [data versioning guide](data/README.md#what-belongs-in-git) and [.gitignore](.gitignore) for the source/output boundary. Local caches, credentials and editor temporary files are excluded; credential-free environment examples remain versionable. Scientific findings and correlation tracking are maintained in the [report index](docs/research/reports/README.md); superseded plans and setup logs have been removed.
 
 ## Running existing work
 
-Use the existing Python environment and [pinned analysis dependencies](EDA/scripts/requirements.txt). [req.txt](req.txt) is a full historical environment freeze, not a minimal installation manifest. Reproduction commands and prerequisites are in the [download](downloads/README.md), [EDA](EDA/README.md) and [prototype](T1_Pipeline/README.md) guides.
+Open the [chemical identity notebook](EDA/notebooks/chemical_health/01_chemical_identity.ipynb), then the [health-evidence notebook](EDA/notebooks/chemical_health/02_health_evidence.ipynb). The [notebook guide](EDA/README.md) groups all analyses into five topics and explains viewing results versus rebuilding them. Analysis implementations live in the notebooks; small import adapters preserve the existing tested interfaces.
+
+Use a Python 3.10 environment with the [pinned notebook dependencies](EDA/requirements.txt) installed. Select that environment as the notebook kernel. [req.txt](req.txt) is a full historical environment freeze, not a minimal installation manifest. Reproduction commands and prerequisites are in the [download](downloads/README.md), [EDA](EDA/README.md) and [prototype](T1_Pipeline/README.md) guides.
 
 Run offline checks from the repository root:
 

@@ -4,7 +4,7 @@ Supporting research for later product-to-chemical integration. Preserve exact fo
 
 [Research hub](../README.md) | [Current T1 contract](../../specifications/T1_FOOD_ASSESSMENT.md)
 
-**Source collection reviewed:** 30 November 2026. **Scope/status reconciled:** 1 December 2026. Discovery access notes describe that review, not a current service check. Acquisition manifests and dated EDA reports establish later local availability and analysis.
+**Source collection reviewed:** 30 November 2026. **Repository scope/status reconciled:** 2 December 2026. Discovery access notes describe that review, not a current service check. Acquisition manifests and the [maintained findings](../reports/README.md) establish subsequent local availability and completed analysis.
 
 Capture mixtures inside a product as well as mixtures made by combining products. Fertilisers, pesticides, adjuvants, soil amendments and other farming inputs all belong here.
 
@@ -31,7 +31,7 @@ Source descriptions and file inventories are discovery evidence. See the catalog
 
 | ID | Source | Format / access route |
 |---|---|---|
-| DB002 | [EPA CPDat / ChemExpo](https://www.epa.gov/chemical-research notes/chemical-and-products-database-cpdat) | Web; CSV downloads; bulk data; CTX access |
+| DB002 | [EPA CPDat / ChemExpo](https://www.epa.gov/chemical-research/chemical-and-products-database-cpdat) | Web; CSV downloads; bulk data; CTX access |
 | DB007 | [Hertfordshire PPDB / PFC](https://sitem.herts.ac.uk/aeru/asdb/) | Web; licensed Excel/Access exports |
 | DB041 | [California CDFA fertiliser product database](https://apps1.cdfa.ca.gov/fertilizerproducts/) | Searchable product records/labels; bulk export not established |
 | DB042 | [Washington fertiliser product and metals databases](https://agr.wa.gov/departments/pesticides-and-fertilizers/fertilizers/fertilizer-database) | Search/print/download records and labels; report tables |
@@ -77,7 +77,7 @@ These papers, reports, references and discovery indexes are retained for their r
 
 ## Acquired composition data: follow-up
 
-DB101, the Taiwan MOA export, now supplies 8,988 fertiliser registration records and 33,818 declared component entries. The [follow-up EDA](../../archive/reports/EDA_FOLLOWUP_2026-11-30.md) links the original JSON, product/composition CSVs and Excel view. Preserve nitrate-N versus nitrate mass, overlapping nitrogen forms, oxide equivalents, unknown values and source-specific quantity bases. These declarations do not provide crop application rates or measured food residues. The separate WSDA export remains unresolved.
+DB101, the Taiwan MOA export, now supplies 8,988 fertiliser registration records and 33,818 declared component entries. The [follow-up EDA](../reports/ACQUIRED_DATA_FINDINGS.md) links the original JSON, product/composition CSVs and Excel view. Preserve nitrate-N versus nitrate mass, overlapping nitrogen forms, oxide equivalents, unknown values and source-specific quantity bases. These declarations do not provide crop application rates or measured food residues. The separate WSDA export remains unresolved.
 
 ## Collection next steps
 
@@ -85,4 +85,4 @@ DB101, the Taiwan MOA export, now supplies 8,988 fertiliser registration records
 - Retain original identifiers, quantities, conditions, versions and unknowns before harmonising anything.
 - Keep related versions and shared upstream datasets linked to avoid counting them as independent observations.
 - Store useful research even when data is unavailable or it answers a different project question.
-- Use acquired-file EDA and explicit identity/quantity checks during consolidation; causal interpretation still requires applicable study designs and endpoints.
+- Reuse completed acquired-file EDA and preserve explicit identity/quantity checks. Current priorities are in the [work plan](../../TODO.md); causal interpretation requires applicable study designs and endpoints.

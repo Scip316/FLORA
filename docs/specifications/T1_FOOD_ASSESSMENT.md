@@ -1,6 +1,6 @@
 # T1: chemical and human-health research
 
-Updated: 1 December 2026. This specification separates the immediate research phase from later product/crop integration and the existing historical executable.
+Updated: 2 December 2026. This specification separates the immediate research phase from later product/crop integration and the existing historical executable.
 
 ## 1 Purpose
 
@@ -62,9 +62,9 @@ EDA should report coverage, missingness, duplicate/export grain, exact identity 
 
 [assess.py](../../T1_Pipeline/assess.py) is an existing terminal/Excel **evidence-retrieval prototype** with limited declared-product-mass arithmetic. Its orange scenarios are post-harvest examples. It retrieves broad monitoring/reference evidence without enforcing the later cultivation boundary.
 
-[Pre-harvest EDA](../research/reports/PREHARVEST_CATALOGUE_EDA_2026-12-01.md) adds catalogue/identity analysis, aqueous equations, formulation declarations and condition/hazard records. It does not supply a general reaction database or validated chemical-to-human health model.
+[Pre-harvest EDA](../research/reports/PREHARVEST_FINDINGS.md) adds catalogue/identity analysis, aqueous equations, formulation declarations and condition/hazard records. It does not supply a general reaction database or validated chemical-to-human health model.
 
-[Formula snapshots and research notes](../research/chemical_health/README.md) support identity and pathway review. Formula exports are validated. The [first chemical-health coverage EDA](../research/reports/CHEMICAL_HEALTH_EDA_2026-12-01.md) preserves original study/reference fields, resolves source entities and critical-endpoint links, and retains two targeted source reviews. Quantitative endpoint interpretation and a trained T1 risk model remain pending.
+[Formula snapshots and research notes](../research/chemical_health/README.md) support identity and pathway review. Formula exports are validated. The [first chemical-health coverage EDA](../research/reports/CHEMICAL_HEALTH_FINDINGS.md) preserves original study/reference fields, resolves source entities and critical-endpoint links, and retains two targeted source reviews. Quantitative endpoint interpretation and a trained T1 risk model remain pending.
 
 The [existing data contract](../research/notes/T1_DATA_CONTRACT.md) remains the contract for the historical consolidation; this specification does not silently change its fields or source stages.
 

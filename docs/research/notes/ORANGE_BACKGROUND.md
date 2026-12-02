@@ -1,4 +1,6 @@
-# Orange worked case: products and paired treatment measurements
+# Orange post-harvest evidence: background source review
+
+Repository review: 2 December 2026. Source analysis/review: 30 November 2026. Retained as evidence and correlation tracking; current implementation is in the topic notebooks. Original study dates and scope remain explicit.
 
 > Historical post-harvest label/study review. Retained for source provenance and retrieval reproduction; it supplies no pre-harvest defaults. See [current work](../../TODO.md).
 
@@ -43,4 +45,4 @@ Four supplemental PDFs are stored under `data/raw/manufacturer_labels/labels/` a
 
 These supplemental sources are distinct from the original 52-file acquired batch. Its acquisition manifest and original checksums are unchanged. Reproduce them with `python -B downloads/acquire_manufacturer_sources.py --sample`, then `python -B downloads/acquire_manufacturer_sources.py`; use `--dry-run` for a read-only preview. The [supplemental downloader](../../../downloads/acquire_manufacturer_sources.py) reuses shared HTTPS/validation logic and checks pinned versions before publishing, without merging into the original batch manifest.
 
-Next missing measurements include named commercial product/application histories tied to fruit batches, independently replicated washing trials, fully specified wash conditions, additional parent/metabolite pairs and compatible exposure/health endpoints. The present records provide sourced findings and explicit unknowns for the first T1 prototype.
+These records support reproduction of the historical retrieval prototype. Current priorities are chemical-to-health endpoint review and, later, named growth-period product/application histories linked to crop outcomes at harvest. The washing trials remain source-specific background. See the [work plan](../../TODO.md).

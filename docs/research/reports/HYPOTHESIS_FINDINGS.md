@@ -1,8 +1,9 @@
-# Hypothesis EDA: residues, by-products and human-health links
+# Hypothesis findings and evidence gaps
 
-> Historical report. Findings and original source scope are retained; earlier priorities and follow-up proposals describe this pass. Current work: [chemicals to human health](../../research/chemical_health/README.md).
+Repository review: 2 December 2026. Source analysis/review: 30 November 2026. Retained as evidence and correlation tracking; current implementation is in the topic notebooks. Original study dates and scope remain explicit.
 
-Date: 30 November 2026. This extends the [acquired-batch EDA](EDA_COMPLETE_2026-11-30.md). The user selected **measured residue concentration in food**, including by-products and their relationship to human health, as the first target. Manufacturer labels and traceable usage examples remain the intended product inputs under the [T1 policy](../../specifications/T1_FOOD_ASSESSMENT.md#12-current-research-direction-and-source-policy).
+
+Date: 30 November 2026. This extends the [acquired-batch EDA](ACQUIRED_DATA_FINDINGS.md). The historical pass selected **measured residue concentration in food**, including by-products and health-reference links. Immediate T1 work now focuses on chemical-to-health endpoints; post-harvest analyses remain background. Manufacturer labels and traceable usage examples remain the intended product inputs under the [T1 policy](../../specifications/T1_FOOD_ASSESSMENT.md#12-current-research-direction-and-source-policy).
 
 ## What was done
 
@@ -53,7 +54,7 @@ The country/region residual-rank coefficients remain positive for all three scre
 
 ## K-means and EM/Gaussian mixtures
 
-Both requested methods were run on the same 62 mango joint concentration profiles, using log10 concentrations followed by standardisation. K-means considered k=2–5 and used silhouette; full-covariance Gaussian mixtures considered one to four components and used BIC. The one-component Gaussian is retained as a baseline. Model settings, seeds, regularisation and convergence are stored in the script and outputs. These methods group observations; the separate rank analysis measures field association. See [scikit-learn clustering](https://scikit-learn.org/1.6/modules/clustering.html) and [Gaussian mixture documentation](https://scikit-learn.org/1.6/modules/mixture.html).
+Both requested methods were run on the same 62 mango joint concentration profiles, using log10 concentrations followed by standardisation. K-means considered k=2–5 and used silhouette; full-covariance Gaussian mixtures considered one to four components and used BIC. The one-component Gaussian is retained as a baseline. Model settings, seeds, regularisation and convergence are stored in the notebook and outputs. These methods group observations; the separate rank analysis measures field association. See [scikit-learn clustering](https://scikit-learn.org/1.6/modules/clustering.html) and [Gaussian mixture documentation](https://scikit-learn.org/1.6/modules/mixture.html).
 
 | Diagnostic | Finding |
 |---|---|
@@ -63,7 +64,7 @@ Both requested methods were run on the same 62 mango joint concentration profile
 | Median assignment agreement under thirty 80% subsamples | ARI approximately 0.581 for K-means and 0.526 for GMM. |
 | Distinct joint reported values | 39 among 62 samples; measurement rounding/quantisation may affect the fit. |
 
-![Mango concentration profile candidates](../../../EDA/figures/hypotheses/mango_concentration_clusters.png)
+[Mango concentration profile candidates (inline notebook chart)](../../../EDA/notebooks/monitoring/01_hypotheses.ipynb)
 
 The fitted distributions are more complex than a single Gaussian, but **the proposed partitions are fragile**. Resampling agreement is moderate, and the GMM contains a very small group. High fitted membership probabilities do not overcome that instability. The minimum-five-members / ARI-0.7 fragility review is a pilot-informed check, not a validated discovery threshold.
 
@@ -134,8 +135,8 @@ The remaining human-health questions need the applicable exposure, population an
 ## Reproduction and validation
 
 ```powershell
-python EDA/scripts/hypothesis_eda.py --sample
-python EDA/scripts/hypothesis_eda.py
+python EDA/scripts/notebook_support.py hypothesis_eda --rebuild --sample
+python EDA/scripts/notebook_support.py hypothesis_eda --rebuild
 ```
 
-Use the [pinned EDA dependencies](../../../EDA/scripts/requirements.txt). The new analysis uses installed SciPy 1.15.3, scikit-learn 1.6.1 and threadpoolctl 3.5.0; no new package installation was needed. A representative pilot exercised concentration, processing, crop, metabolite-link and clustering paths before the full run. Each of the 140 IDs is reconciled to exactly one outcome, and every source checksum is verified. The script generates the full result CSVs, sensitivity/link outputs, model diagnostics, figure and review workbook without altering earlier scientific observations.
+Use the [pinned EDA dependencies](../../../EDA/requirements.txt). The pinned dependencies include SciPy 1.15.3, scikit-learn 1.6.1 and threadpoolctl 3.5.0. A representative pilot exercised concentration, processing, crop, metabolite-link and clustering paths before the full run. Each of the 140 IDs is reconciled to exactly one outcome, and every source checksum is verified. The notebook generates the full result CSVs, sensitivity/link outputs, model diagnostics, inline chart and review workbook without altering earlier scientific observations.

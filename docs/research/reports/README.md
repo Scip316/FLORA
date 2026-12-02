@@ -1,15 +1,19 @@
-# Current supporting reports
+# Research findings and correlation tracking
 
-The immediate focus is [chemicals -> human health](../chemical_health/README.md).
+Repository status reviewed: 2 December 2026. Original study and analysis dates remain explicit in each report.
+
+The immediate focus is [chemicals -> human health](../chemical_health/README.md). These maintained reports retain scientific findings, methods, correlations and limitations; the [work plan](../../TODO.md) sets current priorities.
 
 | Report | Role |
 |---|---|
-| [Chemical-health evidence EDA](CHEMICAL_HEALTH_EDA_2026-12-01.md) | Validated formulas, 15-target health-evidence coverage, context gaps and targeted endpoint reviews |
-| [Data readiness](DATA_READINESS.md) | Available evidence, immediate EDA gaps and later integration requirements |
-| [Pre-harvest catalogue/reaction/hazard EDA](PREHARVEST_CATALOGUE_EDA_2026-12-01.md) | Completed supporting pass: products, declarations, equations, conditions and hazard-reference coverage |
+| [Chemical-health findings](CHEMICAL_HEALTH_FINDINGS.md) | Identity/formula coverage, 15-target health-evidence coverage and targeted endpoint reviews |
+| [Data readiness](DATA_READINESS.md) | Available evidence, immediate gaps and later integration requirements |
+| [Pre-harvest findings](PREHARVEST_FINDINGS.md) | Product declarations, source equations, applicable conditions and hazard-reference limits |
+| [Acquired-data findings](ACQUIRED_DATA_FINDINGS.md) | Reconciled original batch: 52 files, 27 sources and 340 profiled tables |
+| [Hypothesis findings](HYPOTHESIS_FINDINGS.md) | The 140-question exploratory register, results and data gaps |
+| [Residue correlations and clusters](RESIDUE_CORRELATIONS.md) | Concentration associations, K-means/EM fits, stability and interpretation limits |
+| [Monitoring findings](MONITORING_FINDINGS.md) | Reporting states, origin comparisons, chemical identities and parent/by-product links |
 
-The pre-harvest [review workbook](../../../EDA/workbooks/preharvest_products.xlsx) previews long tables; complete CSVs and validation remain under EDA/tables/preharvest/.
+Charts render inline in the [topic notebooks](../../../EDA/README.md). Complete generated CSVs, validation and required review workbooks retain their existing paths. The [consolidated-data contract](../notes/T1_DATA_CONTRACT.md) and [T1 retrieval guide](../../../T1_Pipeline/README.md) document the existing export/CLI behaviour.
 
-Earlier batch EDA, hypothesis, monitoring/clustering and orange-prototype reports have moved to the [dated archive](../../archive/README.md). They retain their findings, methods and source limitations. Their scope and old next steps do not define the immediate chemical-to-health phase.
-
-See [EDA commands](../../../EDA/README.md) and the [research hub](../README.md).
+The later cultivation window ends at harvest; post-harvest evidence retains its original scope. Correlation, shared ingredients and formula matches do not establish chemical conversion, human exposure or causal harm.

@@ -1,106 +1,79 @@
-# Exploratory data analysis
+# FLORA research notebooks
 
-Immediate focus: [chemical identity and human-health evidence](../docs/research/chemical_health/README.md). Existing scripts implement distinct historical/supporting passes; none is a validated general health-risk predictor.
+Repository status reviewed: 2 December 2026.
 
-## Layout and dependencies
+Start with the **chemical health** topic. Each notebook keeps the analysis code, source context, findings, result tables and relevant charts together.
+
+## Topics and findings
+
+| Topic | Notebooks | Findings |
+|---|---|---|
+| Chemical health | [1. Identity and formulas](notebooks/chemical_health/01_chemical_identity.ipynb), [2. Health evidence](notebooks/chemical_health/02_health_evidence.ipynb) | Formula/identity coverage, health endpoints, reference records and missing dose/route context |
+| Pre-harvest | [Products and reactions](notebooks/preharvest/01_products_reactions.ipynb) | Product declarations, source equations, condition restrictions and hazard-reference limits |
+| Residue monitoring | [1. Hypotheses](notebooks/monitoring/01_hypotheses.ipynb), [2. Concentrations and clusters](notebooks/monitoring/02_concentrations_clusters.ipynb), [3. Reporting states and origins](notebooks/monitoring/03_reporting_origins.ipynb) | Historical exploratory associations, K-means/EM, reporting states and identity links |
+| Source coverage | [1. Acquired data](notebooks/source_coverage/01_acquired_data.ipynb), [2. Source profiles](notebooks/source_coverage/02_source_profiles.ipynb), [3. Coverage findings](notebooks/source_coverage/03_coverage_findings.ipynb) | Original-batch EDA and reconciliation of 52 files / 27 sources / 340 profiled tables |
+| Evidence retrieval | [Consolidated evidence](notebooks/retrieval/01_consolidated_evidence.ipynb) | Linked research tables for the existing terminal/Excel retrieval prototype |
+
+Immediate T1 work is chemicals to human health. Later product/crop integration covers planting through harvest. Post-harvest records retain their source context; washing is not a baseline. Coverage, correlation and clusters do not establish causal human-health effects or risk classes.
+
+## Open and run
+
+Use Python 3.10 or later and install the pinned [notebook dependencies](requirements.txt) in a project environment:
+
+~~~powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r EDA/requirements.txt
+~~~
+
+Open a notebook in Jupyter or an editor with Python notebook support, selecting that environment as the kernel. The terminal helper below uses the Python interpreter that launches it; activate the environment or substitute .\.venv\Scripts\python.exe for python.
+
+Run all cells in order. Each notebook provides:
+
+1. Topic findings and a link to the detailed scientific report.
+2. Repository setup and REBUILD/SAMPLE controls.
+3. Actual analysis definitions, collapsed for readability and available to edit.
+4. An optional export rebuild.
+5. Saved-run summaries, bounded CSV previews, charts rendered directly in the notebook, and interpretation limits.
+
+The default REBUILD=False displays existing exports. Set REBUILD=True to recompute; SAMPLE=True uses separate representative outputs in the notebooks that support it. Start with the original [downloaded sources](../downloads/README.md); ignored result files must exist or be rebuilt before their previews can load. Historical full passes may be expensive. The source-profile Access group requires the pinned access-parser package.
+
+Some historical sample exports have no independent validation JSON. Those notebooks explicitly identify that limitation; they do not claim full-run validation for a sample.
+
+For a fresh rebuild, acquire the sources and run the three source-coverage notebooks in order. Then run pre-harvest products/reactions before chemical identity, followed by health evidence. The historical monitoring branch runs hypotheses, concentrations/clusters, then reporting/origins; consolidation consumes those full monitoring exports. Existing validated outputs can be viewed without rerunning the earlier branches.
+
+## Terminal execution
+
+The helper executes the actual notebook cells in a Python kernel and saves their outputs:
+
+~~~powershell
+python -B EDA/scripts/notebook_support.py chemistry_formulas
+python -B EDA/scripts/notebook_support.py chemical_health --rebuild --sample
+python -B EDA/scripts/notebook_support.py chemical_health --rebuild
+python -B EDA/scripts/notebook_support.py all
+python -B EDA/scripts/notebook_support.py all --rebuild
+~~~
+
+Use the module names in the helper's --help output to select other notebooks. Extra analysis options follow --, for example:
+
+~~~powershell
+python -B EDA/scripts/notebook_support.py complete_eda --rebuild -- --only toxicity_references
+~~~
+
+## Source code and generated files
+
+The ten analysis implementations live in .ipynb files. Three tiny compatibility imports remain under scripts/ for the existing chemical-health/formula/pre-harvest tests; notebook_support.py loads only tagged definition cells for imports. Findings and rebuilds do not run on import. There is one implementation of each calculation.
+
+The original scripts' exported data paths are preserved:
 
 | Folder | Contents |
 |---|---|
-| scripts/ | Analysis/export code and requirements.txt |
-| metadata/ | Global acquired-batch profiles, metrics and environment snapshots |
-| tables/ | Complete CSV results, per-pass summaries/validation and input fingerprints |
-| figures/ | Exportable figures |
-| workbooks/ | Review workbooks, with preview limits where stated |
+| tables/ | Complete CSVs, per-pass summaries, validation and source fingerprints |
+| workbooks/ | Excel review results |
+| metadata/ | Original-batch metrics, environment and coverage |
+| ../data/processed/ | Consolidated T1 evidence and retrieval reports |
 
-Generated folders are ignored by Git. Source scripts and [pinned dependencies](scripts/requirements.txt) remain versionable. [req.txt](../req.txt) is a full historical environment freeze, not a minimal installation manifest.
+Notebooks, their compact saved result previews, curated records and manifests remain versionable. Charts are generated in memory and displayed inline; the notebooks do not create or read standalone PNG files. Markdown reports remain the written record for correlation tracking, evidence, limitations and decisions. Complete CSVs, validation metadata and required workbooks retain their data/reuse roles. Raw/generated folders and notebook checkpoints remain ignored. Notebook code fingerprints use source cells and tags, excluding saved outputs and execution counts; raw-source hashes still use exact file bytes.
 
-Run commands from the repository root in the existing compatible Python environment. Acquire source files via the [download guide](../downloads/README.md). Source bytes are checked against manifests; preserve original units, qualified/nondetected values and source-specific record grain.
+For notebook inputs, hash_basis=notebook_source_cells identifies the canonical source representation; its bytes field measures that representation. Original downloaded-source byte counts retain their physical-file meaning.
 
-## Formula identity export
-
-[chemistry_formulas.py](scripts/chemistry_formulas.py) now has validated outputs: 7,890 reference rows, 15 CAS-corroborated PubChem candidates (12 matching formula strings) and 464 pesticide-code coverage records. It requires the original DB005 workbook, acquired chemistry JSON snapshots/manifests and the full pre-harvest EPA ingredient-summary table.
-
-```powershell
-python -B EDA/scripts/chemistry_formulas.py
-```
-
-Outputs under tables/chemistry/: original formula/structure fields, exact-CAS candidates, pesticide formula coverage, summary, validation and input fingerprints. Multiple formulas, lexical differences and unknown matches remain explicit. This is identity analysis. The separate chemical-health coverage pass below audits endpoint/context availability.
-
-## Chemical-health evidence coverage
-
-The [first bounded report](../docs/research/reports/CHEMICAL_HEALTH_EDA_2026-12-01.md) audits the existing 15 chemical targets. It retains 116 flattened study rows as 97 source document entities, 51 reference-family records, source citations, explicit unknowns and two targeted endpoint reviews. These are coverage results, not causal health correlations or risk labels.
-
-~~~powershell
-python -B EDA/scripts/chemical_health.py --sample
-python -B EDA/scripts/chemical_health.py
-~~~
-
-Inputs are the original DB005 workbook, acquired-source manifest, chemistry target list and curated health_endpoint_reviews.csv. The builder checks source hash, unique identity entities, reviewed-study foreign keys and original-field preservation. The sample selects the first three existing targets and uses separate outputs.
-
-Outputs: tables/chemical_health/, [review workbook](workbooks/chemical_health.xlsx) and [coverage figure](figures/chemical_health/full/evidence_coverage.png). Every original selected study/reference column and source row is retained in full CSVs. Workbook previews have a 2,000-row limit and explicitly count any preview-only cell shortening or escaping. Units, qualifiers, populations, missing values and reference families remain separate.
-
-Field presence across one document does not establish a complete paired dose-response record. The next work is original-study review and compatible quantitative endpoint extraction.
-
-## Pre-harvest product, reaction and hazard EDA
-
-The [completed supporting report](../docs/research/reports/PREHARVEST_CATALOGUE_EDA_2026-12-01.md) covers 3,303 screened EPA growth candidates, 8,988 fertiliser registrations, three reviewed formulations, 252 aqueous/phase equations, six condition records and selected health-reference coverage.
-
-```powershell
-python -B EDA/scripts/preharvest_products.py --sample
-python -B EDA/scripts/preharvest_products.py
-```
-
-Requires the acquired original and pre-harvest sources plus validated upstream product/reference exports used by the script. Full CSVs and validation live under tables/preharvest/; sample outputs are separate. The [workbook](workbooks/preharvest_products.xlsx) previews long tables to 2,000 rows and links complete CSVs. The figure is under figures/preharvest/full/.
-
-Co-declaration, precipitation, plant injury and human toxicity remain distinct. Source hazards and illustrative speciation are not measured crop exposure.
-
-## Historical acquired-data baseline
-
-The [archived original-batch report](../docs/archive/reports/EDA_COMPLETE_2026-11-30.md) covers 52 files / 27 source IDs / 340 profiled tables. Reproduce in dependency order:
-
-```powershell
-python -B EDA/scripts/eda.py
-python -B EDA/scripts/complete_eda.py
-python -B EDA/scripts/finish_eda.py
-```
-
-The completion pass uses access-parser for DB068, with the existing narrow column-ID metadata correction; the upstream row decoder is unchanged. The earlier isolated installation can be selected using complete_eda.py --access-package-path. No system ODBC driver is required for that path.
-
-Generic profiles identify candidate headers and structural coverage; explicit source adapters establish observation meaning. Preserve malformed-identity exceptions and unresolved quantity bases rather than replacing them with guessed values.
-
-## Hypothesis-driven pass
-
-The [140-question register](<../research notes/hypotheses/HYPOTHESES.md>) and [dated report](../docs/archive/reports/HYPOTHESIS_EDA_2026-11-30.md) describe the earlier concentration, processing, persistence, crop, assay and by-product analyses. Run after baseline exports exist:
-
-```powershell
-python -B EDA/scripts/hypothesis_eda.py --sample
-python -B EDA/scripts/hypothesis_eda.py
-```
-
-Outputs: tables/hypotheses/, figures/hypotheses/, workbooks/hypothesis_eda.xlsx. These are exploratory analyses, not a preregistered health model.
-
-## Continued EDA and concentration clustering
-
-The [dated extension](../docs/archive/reports/RAW_FRUIT_EDA_2026-11-30.md) adds UK, FDA, California and Canada concentration analyses. After upstream exports:
-
-```powershell
-python -B EDA/scripts/raw_fruit_eda.py --sample
-python -B EDA/scripts/raw_fruit_eda.py
-python -B EDA/scripts/monitoring_followup.py --sample
-python -B EDA/scripts/monitoring_followup.py
-```
-
-Outputs stay under tables/raw_fruit/ and tables/monitoring_followup/, with corresponding figures and workbooks. Sample runs use separate subfolders. The [monitoring report](../docs/archive/reports/MONITORING_FOLLOWUP_2026-11-30.md) documents reporting states, origin tests and expanded identities.
-
-Source programmes, matrices, portions and detection states remain separate. Clusters, positive-only associations and origin contrasts do not establish causal effects or safety classes. These commands reproduce historical broad EDA; they do not filter all records to pre-harvest observations.
-
-## Historical T1 consolidation
-
-[consolidate_assessment.py](scripts/consolidate_assessment.py) builds linked views from validated full monitoring exports for the [retrieval executable](../T1_Pipeline/README.md):
-
-```powershell
-python -B EDA/scripts/consolidate_assessment.py --sample
-python -B EDA/scripts/consolidate_assessment.py
-```
-
-Outputs: data/processed/t1/ and its separate sample/ folder. The [contract](../docs/research/notes/T1_DATA_CONTRACT.md) defines original-field preservation, IDs, validation flags and unresolved stage/preparation metadata. Consolidation does not refit the earlier analyses or infer product-to-crop transfer.
+See the [current chemical-health findings](../docs/research/reports/CHEMICAL_HEALTH_FINDINGS.md), [source inventory](<../research notes/README.md>) and [work plan](../docs/TODO.md).

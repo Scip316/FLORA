@@ -11,6 +11,7 @@ env/
 .tox/
 .nox/
 *.egg-info/
+# Topic .ipynb sources stay versioned; editor checkpoints stay local.
 .ipynb_checkpoints/
 
 # Coverage and local diagnostic output
@@ -30,7 +31,10 @@ htmlcov/
 /data/raw/
 /data/processed/
 /EDA/tables/
+# Charts belong inline in notebooks; ignore accidental standalone exports.
 /EDA/figures/
+/EDA/**/*.png
+/EDA/**/*.svg
 /EDA/workbooks/
 /EDA/metadata/
 /EDA/*.json

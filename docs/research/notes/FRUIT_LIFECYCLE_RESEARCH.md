@@ -1,6 +1,6 @@
 # The whole fruit journey: research review and coverage map
 
-Sources reviewed: 30 November 2026. Scope updated: 1 December 2026. Immediate T1 work is chemicals to human health; later product/crop integration covers planting through harvest, inclusive, with banana as one example. This broader lifecycle source review is retained as background where it extends beyond harvest; it is not a new numerical EDA or a completed health-risk model.
+Sources reviewed: 30 November 2026. Repository scope/status reviewed: 2 December 2026. Immediate T1 work is chemicals to human health; later product/crop integration covers planting through harvest, inclusive, with banana as one example. This broader lifecycle source review is retained as background where it extends beyond harvest; it is not a new numerical EDA or a completed health-risk model.
 
 The later crop-integration pathway is planting and growing environment → products and application history → crop growth, uptake and interactions → composition and residues at harvest. The goal is prevention through cultivation choices. Record species/cultivar, farming method, location, soil/substrate, water, climate, application conditions and compatible crop outcomes. Research includes benefits, adverse findings and little or no change. Pesticides are one part of the scope.
 
@@ -79,7 +79,7 @@ Two useful existing connections deserve emphasis:
 
 ## 4. Data route worth following
 
-DB104 / RS126 is a broad dietary-data candidate. For the current scope, first determine whether fresh, uncooked fruit categories and their preparation are identifiable; exclude cooked or manufactured products from a raw-fruit baseline. Its article reports aggregate concentrations; the [published supplement landing page](https://www.mdpi.com/article/10.3390/foods13040511/s1) lists consumption, preparation and chemical-group tables. The route was inaccessible, so no new source file or individual participant dataset is claimed acquired.
+DB104 / RS126 is a broad dietary-data candidate retained as exposure background. It does not supply a planting-to-harvest baseline or current scenario inputs. Any later source-specific reuse must establish food categories, preparation and measurement basis. Its article reports aggregate concentrations; the [published supplement landing page](https://www.mdpi.com/article/10.3390/foods13040511/s1) lists consumption, preparation and chemical-group tables. The route was inaccessible, so no new source file or individual participant dataset is claimed acquired.
 
 The article's survey has **2,014 respondents** and two dietary recalls. It is distinct from the **1,040-person** 2024 behavior survey in RS114. Do not merge those people, sampling years or study objectives. Aggregate food-category concentrations must not be expanded into synthetic individual measurements. Verify units, detection limits, food definitions, preparation, aggregation and reuse terms before analysis.
 
@@ -101,7 +101,7 @@ Possible directions include increased effects, reduced effects or no meaningful 
 
 The wider historical review connects wash systems to by-products, storage to fungal toxins, packaging to migration and soil properties to edible-part uptake. Cooking studies are background. These findings do not establish that every treatment harms consumers. Benefit, hazard, exposure and observed disease are different outcomes.
 
-The completed [140-hypothesis EDA](../../archive/reports/HYPOTHESIS_EDA_2026-11-30.md) remains a concentration-focused pass on the acquired data. This review does not rerun it or relabel its clusters as safety classes. Coverage of natural composition, packaging, sanitation, preservation and exposure needs further quantitative acquisition; broad literature coverage is not equivalent to a linked numerical dataset.
+The completed [140-hypothesis EDA](../reports/HYPOTHESIS_FINDINGS.md) remains a concentration-focused pass on the acquired data. This review does not rerun it or relabel its clusters as safety classes. Coverage of natural composition, packaging, sanitation, preservation and exposure needs further quantitative acquisition; broad literature coverage is not equivalent to a linked numerical dataset.
 
 Later integration needs include sourced growth-period product/application histories, growing conditions and measured crop/part outcomes at harvest; exact formulation and source-unit extraction; and a bounded endpoint with validation. Stage-unknown monitoring remains unknown. The immediate work is the [chemical-to-health evidence base](../chemical_health/README.md); see [current work](../../TODO.md).
 

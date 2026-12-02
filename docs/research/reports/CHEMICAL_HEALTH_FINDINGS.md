@@ -1,6 +1,6 @@
 # Chemical identity and health-evidence EDA
 
-Date: 1 December 2026. This completes the recovered formula-export validation and a first bounded **chemical-to-health evidence coverage EDA**. It does not establish causal human-health correlations or a risk score.
+Repository review: 2 December 2026. Analysis date: 1 December 2026. This records formula-export validation and a first bounded **chemical-to-health evidence coverage EDA**. It does not establish causal human-health correlations or a risk score.
 
 ## Main findings
 
@@ -28,7 +28,7 @@ Counts describe this exact-CAS selection in the acquired snapshot. Other salts, 
 
 ## Formula validation
 
-[Formula export](../../../EDA/scripts/chemistry_formulas.py) produced 7,890 original reference rows, including 5,923 populated formula fields, 5,870 SMILES fields and 42 InChIKey fields. Reference identifiers are unique; the 30 acquired API snapshots and all export inputs passed hash checks.
+[Formula export](../../../EDA/notebooks/chemical_health/01_chemical_identity.ipynb) produced 7,890 original reference rows, including 5,923 populated formula fields, 5,870 SMILES fields and 42 InChIKey fields. Reference identifiers are unique; the 30 acquired API snapshots and all export inputs passed hash checks.
 
 All 15 PubChem candidates have corroborating CAS synonyms. Twelve match the exact-CAS OpenFoodTox formula string. Nitrite ion, ammonium ion and copper octanoate have no exact-CAS reference record in that export; they are not formula conflicts.
 
@@ -72,17 +72,17 @@ The database's broad endpoint tags require this context before becoming health l
 Run from the repository root after the original workbook and existing chemistry/pre-harvest inputs are available:
 
 ```powershell
-python -B EDA/scripts/chemistry_formulas.py
-python -B EDA/scripts/chemical_health.py --sample
-python -B EDA/scripts/chemical_health.py
+python -B EDA/scripts/notebook_support.py chemistry_formulas --rebuild
+python -B EDA/scripts/notebook_support.py chemical_health --rebuild --sample
+python -B EDA/scripts/notebook_support.py chemical_health --rebuild
 ```
 
 - [Review workbook](../../../EDA/workbooks/chemical_health.xlsx): eleven complete table previews with an index, including the two reviewed endpoints. All tables in this run fit within the 2,000-row limit; no cells needed alteration in the actual previews. CSVs remain the authoritative full exports.
-- [Coverage figure](../../../EDA/figures/chemical_health/full/evidence_coverage.png).
+- [Coverage figure (inline notebook chart)](../../../EDA/notebooks/chemical_health/02_health_evidence.ipynb).
 - Complete CSVs, summary, validation and input fingerprints: EDA/tables/chemical_health/; separate sample/ outputs.
 - Formula references, candidate comparison and code coverage: EDA/tables/chemistry/.
 
-Validation checked source acquisition hash, unchanged inputs, original selected fields, row/entity grain, projected family values against every contributing original row, target identities, sample/full consistency, workbook counts and source links. Ten new synthetic regressions plus the existing 30 tests pass. Source bytes and earlier scientific results are preserved.
+Validation checked source acquisition hash, unchanged inputs, original selected fields, row/entity grain, projected family values against every contributing original row, target identities, sample/full consistency, workbook counts and source links. The scientific regression checks remain in the [test suite](../../../test_cases/README.md); notebook import/rendering checks bring the current suite to 47 tests. Source bytes and earlier scientific results are preserved.
 
 ## Next work
 

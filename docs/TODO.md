@@ -1,6 +1,6 @@
 # FLORA: current work
 
-Updated: 1 December 2026.
+Updated: 2 December 2026.
 
 ## 1 Immediate priority
 
@@ -14,11 +14,11 @@ Chemical identity and health evidence -> bounded EDA -> supported algorithm/mode
 
 | Outcome | Evidence/status |
 |---|---|
-| Original scientific batch | 52 acquired files / 27 source IDs; completed structural/source-specific EDA, including 340 profiled tables. [Dated report](archive/reports/EDA_COMPLETE_2026-11-30.md). |
-| Broader hypothesis/monitoring EDA | Existing association, clustering and reporting-state analyses retained in the [archive](archive/README.md). They do not classify human risk. |
-| Pre-harvest supporting research | [Completed catalogue/reaction/hazard pass](research/reports/PREHARVEST_CATALOGUE_EDA_2026-12-01.md): 14 separate acquired snapshots, three reviewed formulations, 252 aqueous/phase equations, six condition records. |
+| Original scientific batch | 52 acquired files / 27 source IDs; completed structural/source-specific EDA, including 340 profiled tables. [Acquired-data findings](research/reports/ACQUIRED_DATA_FINDINGS.md). |
+| Broader hypothesis/monitoring EDA | Existing association, clustering and reporting-state analyses are maintained in the [findings index](research/reports/README.md). They do not classify human risk. |
+| Pre-harvest supporting research | [Completed catalogue/reaction/hazard pass](research/reports/PREHARVEST_FINDINGS.md): 14 separate acquired snapshots, three reviewed formulations, 252 aqueous/phase equations, six condition records. |
 | Formula references | 30 acquired property/synonym assets for 15 target substances. DB005 already contains formula/structure fields. Validated export: 7,890 reference rows, 15 CAS-corroborated PubChem candidates (12 formula matches), and 464 pesticide-code coverage records. |
-| Chemical-health coverage EDA | [First bounded pass](research/reports/CHEMICAL_HEALTH_EDA_2026-12-01.md): 116 study rows -> 97 document entities across seven targets; 51 reference-family records across nine targets; context gaps and two targeted endpoint reviews. |
+| Chemical-health coverage EDA | [First bounded pass](research/reports/CHEMICAL_HEALTH_FINDINGS.md): 116 study rows -> 97 document entities across seven targets; 51 reference-family records across nine targets; context gaps and two targeted endpoint reviews. |
 | Source and pathway reviews | [18 source reviews and 10 pathway records](research/chemical_health/CHEMISTRY_FORMULA_RESEARCH.md) retained; pathways include transformation, biosynthesis and contamination/uptake as distinct mechanisms. |
 | Historical T1 executable | [CLI/Excel retrieval](../T1_Pipeline/README.md) exists with post-harvest orange scenarios and limited mass arithmetic. It does not implement the immediate health-evidence engine or later growth-period risk assessment. |
 | General reactions/health prediction | No acquired general experimental farming-mixture reaction dataset, validated health-risk score or trained T1 risk model. |
@@ -43,4 +43,4 @@ Planting through harvest, inclusive. Retain crop, farming method, location, soil
 
 Product substitution needs comparable effectiveness and health evidence. T2's three-cycle planning and the web interface follow supported T1 outputs. Existing templates are historical collection/retrieval formats, not completed risk-model inputs.
 
-See [readiness and gaps](research/reports/DATA_READINESS.md), [research guide](research/chemical_health/README.md) and [dated evidence](archive/README.md).
+See [readiness and gaps](research/reports/DATA_READINESS.md), [research guide](research/chemical_health/README.md) and [maintained findings](research/reports/README.md).

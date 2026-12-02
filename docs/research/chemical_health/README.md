@@ -1,5 +1,7 @@
 # Chemicals -> human health
 
+Repository status reviewed: 2 December 2026.
+
 This is the immediate T1 research focus. Establish chemical identity and applicable health evidence before connecting products to crop/food outcomes.
 
 ## Start here
@@ -8,7 +10,7 @@ This is the immediate T1 research focus. Establish chemical identity and applica
 |---|---|
 | [T1 research contract](../../specifications/T1_FOOD_ASSESSMENT.md) | Inputs, evidence context and expected outputs |
 | [Formula and formation research](CHEMISTRY_FORMULA_RESEARCH.md) | Validated formula exports, formation records and identity gaps |
-| [Chemical-health EDA](../reports/CHEMICAL_HEALTH_EDA_2026-12-01.md) | 15-target evidence coverage, context gaps and targeted source reviews |
+| [Chemical-health EDA](../reports/CHEMICAL_HEALTH_FINDINGS.md) | 15-target evidence coverage, context gaps and targeted source reviews |
 | [Earlier chemical-food-health review](chemical_food_health.md) | Dated pathway/source review; downstream food-contact and processing sections are background |
 | [Health endpoints topic](../topics/t06_cells_genetics_health.md) | Cellular, genetic, organ and human evidence |
 | [Exposure/metabolism topic](../topics/t05_human_exposure_metabolism.md) | Route, dose, duration, internal exposure and evidence limits |
@@ -19,7 +21,7 @@ This is the immediate T1 research focus. Establish chemical identity and applica
 
 [Chemistry source reviews](<../../../research notes/catalogues/chemistry_source_review.csv>) retain 18 sources and their review/access limits. [Formation-pathway notes](<../../../research notes/notes/chemistry_formation_pathways.csv>) retain ten records covering chemical transformation, microbial/plant/fungal biosynthesis, contamination entry and uptake. They are qualitative research records, not a kinetic model or harmonised toxicity dataset.
 
-The [PubChem targets](<../../../research notes/acquisition/chemistry_formula_targets.csv>) and [30-asset manifest](<../../../research notes/acquisition/chemistry_formula_manifest.csv>) describe the bounded 15-substance acquisition. The [formula exporter](../../../EDA/scripts/chemistry_formulas.py) now has validated outputs: 7,890 reference rows, 15 CAS-corroborated PubChem candidates and 464 pesticide-code coverage records. The [health-evidence builder](../../../EDA/scripts/chemical_health.py) adds raw-source-preserving document/reference views and [two targeted endpoint reviews](<../../../research notes/notes/health_endpoint_reviews.csv>).
+The [PubChem targets](<../../../research notes/acquisition/chemistry_formula_targets.csv>) and [30-asset manifest](<../../../research notes/acquisition/chemistry_formula_manifest.csv>) describe the bounded 15-substance acquisition. The [formula exporter](../../../EDA/notebooks/chemical_health/01_chemical_identity.ipynb) now has validated outputs: 7,890 reference rows, 15 CAS-corroborated PubChem candidates and 464 pesticide-code coverage records. The [health-evidence builder](../../../EDA/notebooks/chemical_health/02_health_evidence.ipynb) adds raw-source-preserving document/reference views and [two targeted endpoint reviews](<../../../research notes/notes/health_endpoint_reviews.csv>).
 
 Existing [pre-harvest hazards and conditions](<../../../research notes/notes/PREHARVEST_RESEARCH.md>) are supporting records. Their handling-route hazards, plant-injury cautions and aqueous equations do not automatically describe consumer health risk.
 

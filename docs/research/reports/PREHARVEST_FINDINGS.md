@@ -1,6 +1,6 @@
 # Pre-harvest product, reaction and hazard EDA
 
-Date: 1 December 2026. Supporting research window: planting through harvest, inclusive. Immediate T1 priority is now chemicals to human health; product/crop integration follows later. This is the first source-linked catalogue/chemistry/hazard batch under that boundary. It is not a trained risk model or an application recommendation.
+Repository review: 2 December 2026. Analysis date: 1 December 2026. Supporting research window: planting through harvest, inclusive. Immediate T1 priority is now chemicals to human health; product/crop integration follows later. This is the first source-linked catalogue/chemistry/hazard batch under that boundary. It is not a trained risk model or an application recommendation.
 
 ## Requested outcomes and delivered evidence
 
@@ -11,7 +11,7 @@ Date: 1 December 2026. Supporting research window: planting through harvest, inc
 | Acquire chemical-reaction data | Acquired USGS PHREEQC data and NOAA CAMEO references. Extracted 252 aqueous/phase equations with source lines and thermodynamic metadata. | This is not a complete organic-pesticide reaction or pairwise toxicity database. CAMEO group predictions are not measured reactions. |
 | Identify harmful chemicals/effects | Retained nine product/route-specific hazard records and linked 551 endpoint-reference rows through exact validated CAS and substance UUIDs. | A reference value alone does not classify a chemical or crop as harmful. Broad chemical-specific risk coverage remains incomplete. |
 | Record conditions/equations for combinations | Added six source-specific interaction/condition records, three source-equation links and a clearly labelled ammonium/pH sensitivity calculation. | Several label restrictions supply no reaction equation. Most potential combinations have not been assessed; missing evidence is unknown. |
-| Perform EDA | Sample then full runs, complete CSVs, review workbook, figure, provenance manifests and validation outputs. Ten focused regression tests passed. | No causal inference, new synergy fit, food-dose calculation or universal risk score. |
+| Perform EDA | Sample then full runs, complete CSVs, review workbook, inline chart, provenance manifests and validation outputs. Ten focused regression tests passed. | No causal inference, new synergy fit, food-dose calculation or universal risk score. |
 
 ## Acquisition and reproducibility
 
@@ -25,12 +25,12 @@ From the repository root:
 python -B downloads/acquire_preharvest.py --dry-run
 python -B downloads/acquire_preharvest.py --sample
 python -B downloads/acquire_preharvest.py
-python -B EDA/scripts/preharvest_products.py --sample
-python -B EDA/scripts/preharvest_products.py
+python -B EDA/scripts/notebook_support.py preharvest_products --rebuild --sample
+python -B EDA/scripts/notebook_support.py preharvest_products --rebuild
 python -B -m unittest discover -s test_cases -p test_preharvest_products.py -v
 ~~~
 
-Use the existing Python/EDA dependencies; no environment configuration or package versions were changed.
+Use the [pinned notebook dependencies and run guide](../../../EDA/README.md). Acquisition snapshots retain their original versions.
 
 ## Catalogue and identity findings
 
@@ -96,8 +96,8 @@ PANORAMIX's 823 existing assay/chemical/unit summary groups remain background me
 
 - [Review workbook](../../../EDA/workbooks/preharvest_products.xlsx): CSV index and limits; long tables are explicitly previewed to 2,000 rows per sheet, with complete row counts and CSV paths.
 - [Complete CSV tables and validation](../../../EDA/tables/preharvest): 19 analysis tables plus input manifest, summary and validation JSON.
-- [Figure](../../../EDA/figures/preharvest/full/catalogue_and_speciation.png): ingredient-declaration frequency and an explicitly illustrative speciation sensitivity; neither panel ranks health risk.
-- [Implementation](../../../EDA/scripts/preharvest_products.py) and [focused regression checks](../../../test_cases/test_preharvest_products.py).
+- [Figure (inline notebook chart)](../../../EDA/notebooks/preharvest/01_products_reactions.ipynb): ingredient-declaration frequency and an explicitly illustrative speciation sensitivity; neither panel ranks health risk.
+- [Implementation](../../../EDA/notebooks/preharvest/01_products_reactions.ipynb) and [focused regression checks](../../../test_cases/test_preharvest_products.py).
 
 Sample and full validations passed: source bytes/hashes and before/after fingerprints, expected asset IDs, product/ingredient grain, curated foreign keys and exact source-equation matches. Every one of the 3,303 screened products appears in composition-quality output, including the eight missing composition exports. The input manifest fingerprints scripts as well as source/curated files.
 

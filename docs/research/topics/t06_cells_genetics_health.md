@@ -4,7 +4,7 @@ Core supporting research for chemical-to-human-health endpoints. Preserve dose, 
 
 [Research hub](../README.md) | [Current T1 contract](../../specifications/T1_FOOD_ASSESSMENT.md)
 
-**Source collection reviewed:** 30 November 2026. **Scope/status reconciled:** 1 December 2026. Discovery access notes describe that review, not a current service check. Acquisition manifests and dated EDA reports establish later local availability and analysis.
+**Source collection reviewed:** 30 November 2026. **Repository scope/status reconciled:** 2 December 2026. Discovery access notes describe that review, not a current service check. Acquisition manifests and the [maintained findings](../reports/README.md) establish subsequent local availability and completed analysis.
 
 Collect chemical-versus-cell and chemical-versus-health research broadly, including mutation, genetic damage, cellular stress, organ effects, endocrine activity and relevant human studies.
 
@@ -35,8 +35,8 @@ Source descriptions and file inventories are discovery evidence. See the catalog
 
 | ID | Source | Format / access route |
 |---|---|---|
-| DB001 | [PANORAMIX hazard values database](https://zenodo.org/records/20178342) | ZIP archive advertised; internal file formats not validated |
-| DB004 | [EPA ToxCast mixtures](https://github.com/USEPA/CompTox-ToxCast-mixtures) | GitHub data and R analysis |
+| DB001 | [PANORAMIX hazard values database](https://zenodo.org/records/20178342) | Acquired ZIP/workbook; response and mixture tables profiled in the original-batch EDA |
+| DB004 | [EPA ToxCast mixtures](https://github.com/USEPA/CompTox-ToxCast-mixtures) | Acquired mixture-input XLSX/CSV and upstream README; outcome labels are not in this local subset |
 | DB005 | [EFSA OpenFoodTox](https://www.efsa.europa.eu/en/data-report/chemical-hazards-database-openfoodtox) | Excel and IUCLID archives |
 | DB006 | [Comparative Toxicogenomics Database](https://ctdbase.org/) | Web and downloadable tables |
 | DB020 | [PANORAMIX concentration-response archive](https://doi.org/10.5281/zenodo.20402074) | Zenodo archive and publisher XLSX supplements reported by paper |
@@ -119,4 +119,4 @@ These papers, reports, references and discovery indexes are retained for their r
 - Retain original identifiers, quantities, conditions, versions and unknowns before harmonising anything.
 - Keep related versions and shared upstream datasets linked to avoid counting them as independent observations.
 - Store useful research even when data is unavailable or it answers a different project question.
-- Continue source-specific EDA and investigate chemical-food-health hypotheses; retain conditions, dose and evidence status before interpreting causal or quantitative effects.
+- Reuse completed source-specific EDA. Current work is bounded chemical-to-health endpoint review; see the [work plan](../../TODO.md). Retain conditions, dose and evidence status before interpreting effects.

@@ -4,7 +4,7 @@ Core supporting research for chemical-to-human-health analysis. Retain route, do
 
 [Research hub](../README.md) | [Current T1 contract](../../specifications/T1_FOOD_ASSESSMENT.md)
 
-**Source collection reviewed:** 30 November 2026. **Scope/status reconciled:** 1 December 2026. Discovery access notes describe that review, not a current service check. Acquisition manifests and dated EDA reports establish later local availability and analysis.
+**Source collection reviewed:** 30 November 2026. **Repository scope/status reconciled:** 2 December 2026. Discovery access notes describe that review, not a current service check. Acquisition manifests and the [maintained findings](../reports/README.md) establish subsequent local availability and completed analysis.
 
 Collect research on how agricultural chemicals, their mixtures, food constituents and transformation products behave after ingestion. Include digestion, absorption, distribution, metabolism, excretion and internal exposure.
 
@@ -35,7 +35,7 @@ Source descriptions and file inventories are discovery evidence. See the catalog
 
 | ID | Source | Format / access route |
 |---|---|---|
-| DB001 | [PANORAMIX hazard values database](https://zenodo.org/records/20178342) | ZIP archive advertised; internal file formats not validated |
+| DB001 | [PANORAMIX hazard values database](https://zenodo.org/records/20178342) | Acquired ZIP/workbook; response and mixture tables profiled in the original-batch EDA |
 | DB005 | [EFSA OpenFoodTox](https://www.efsa.europa.eu/en/data-report/chemical-hazards-database-openfoodtox) | Excel and IUCLID archives |
 | DB016 | [EuroMix toolbox data repository](https://research.wur.nl/en/publications/the-euromix-toolbox-of-models-and-data-to-support-chemical-mixtur/) | Toolbox/repository described in report; PDF handbook |
 | DB028 | [NIEHS ICE endpoint workbooks](https://ice.ntp.niehs.nih.gov/downloads/DataonICE/) | XLSX; ADME_Parameters.xlsx, Cancer.xlsx, Endocrine.xlsx, DART.xlsx; other snapshots |
@@ -151,4 +151,4 @@ These papers, reports, references and discovery indexes are retained for their r
 - Retain original identifiers, quantities, conditions, versions and unknowns before harmonising anything.
 - Keep related versions and shared upstream datasets linked to avoid counting them as independent observations.
 - Store useful research even when data is unavailable or it answers a different project question.
-- Continue source-specific EDA and investigate chemical-food-health hypotheses; retain conditions, dose and evidence status before interpreting causal or quantitative effects.
+- Reuse completed source-specific EDA. Current work is bounded chemical-to-health endpoint review; see the [work plan](../../TODO.md). Retain conditions, dose and evidence status before interpreting effects.

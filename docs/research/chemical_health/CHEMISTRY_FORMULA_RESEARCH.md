@@ -1,24 +1,24 @@
 # Chemical formulas and formation research
 
-Updated: 1 December 2026. Formula exports are now validated, and a first [chemical-health evidence coverage EDA](../reports/CHEMICAL_HEALTH_EDA_2026-12-01.md) is complete. No causal health correlation or risk model is claimed.
+Updated: 2 December 2026. Formula exports are now validated, and a first [chemical-health evidence coverage EDA](../reports/CHEMICAL_HEALTH_FINDINGS.md) is complete. No causal health correlation or risk model is claimed.
 
 ## Acquired identity sources
 
 - DB005/OpenFoodTox REF_SUB contains 7,890 reference rows. Existing inspection found 5,923 populated molecular-formula fields, 5,870 SMILES fields and 42 InChIKey fields. These are field-coverage counts, not independent chemicals or toxic effects.
 - The separate [PubChem acquisition manifest](<../../../research notes/acquisition/chemistry_formula_manifest.csv>) contains 30 acquired property/synonym assets for [15 target substances](<../../../research notes/acquisition/chemistry_formula_targets.csv>). Source bytes, URL, size and hash are retained under data/raw/chemistry/.
-- The recovered [formula exporter](../../../EDA/scripts/chemistry_formulas.py) reads original OpenFoodTox fields and acquired PubChem JSON, verifies hashes, retains exact-CAS formula options and unresolved matches, and writes identity/coverage tables under EDA/tables/chemistry/. Its output passed inventory, identity and input-hash checks.
+- The [formula exporter](../../../EDA/notebooks/chemical_health/01_chemical_identity.ipynb) reads original OpenFoodTox fields and acquired PubChem JSON, verifies hashes, retains exact-CAS formula options and unresolved matches, and writes identity/coverage tables under EDA/tables/chemistry/. Its output passed inventory, identity and input-hash checks.
 
 Run the exporter only after the original workbook, chemistry snapshots and full pre-harvest ingredient-summary output are available:
 
 ```powershell
-python -B EDA/scripts/chemistry_formulas.py
+python -B EDA/scripts/notebook_support.py chemistry_formulas --rebuild
 ```
 
 It produces oft_formula_reference.csv, pubchem_formula_candidates.csv, pesticide_formula_coverage.csv, input_manifest.csv, summary.json and validation.json. These are identity references, not reaction predictions or toxicity classes.
 
-## Recovered research records
+## Source and pathway research records
 
-The complete staged [source review](<../../../research notes/catalogues/chemistry_source_review.csv>) contains 18 unique source IDs. The complete [formation-pathway table](<../../../research notes/notes/chemistry_formation_pathways.csv>) contains ten unique notes whose source IDs resolve to that review. Both were recovered with their original bytes; the truncated exporter duplicate was removed after verifying its prefix against the complete script.
+The [source review](<../../../research notes/catalogues/chemistry_source_review.csv>) contains 18 unique source IDs. The complete [formation-pathway table](<../../../research notes/notes/chemistry_formation_pathways.csv>) contains ten unique notes whose source IDs resolve to that review. Both retain their source identities, review depth and limitations. The [topic notebook](../../../EDA/notebooks/chemical_health/01_chemical_identity.ipynb) is the maintained formula implementation.
 
 The records distinguish:
 

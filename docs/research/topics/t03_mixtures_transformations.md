@@ -4,7 +4,7 @@ Core supporting research for chemical-to-health analysis. Separate chemical reac
 
 [Research hub](../README.md) | [Current T1 contract](../../specifications/T1_FOOD_ASSESSMENT.md)
 
-**Source collection reviewed:** 30 November 2026. **Scope/status reconciled:** 1 December 2026. Discovery access notes describe that review, not a current service check. Acquisition manifests and dated EDA reports establish later local availability and analysis.
+**Source collection reviewed:** 30 November 2026. **Repository scope/status reconciled:** 2 December 2026. Discovery access notes describe that review, not a current service check. Acquisition manifests and the [maintained findings](../reports/README.md) establish subsequent local availability and completed analysis.
 
 Collect research on ingredients within fertilisers/pesticides, product-to-product combinations, food-chemical contact and mixtures inside biological systems. Include combinations of more than two participants.
 
@@ -35,9 +35,9 @@ Source descriptions and file inventories are discovery evidence. See the catalog
 
 | ID | Source | Format / access route |
 |---|---|---|
-| DB001 | [PANORAMIX hazard values database](https://zenodo.org/records/20178342) | ZIP archive advertised; internal file formats not validated |
+| DB001 | [PANORAMIX hazard values database](https://zenodo.org/records/20178342) | Acquired ZIP/workbook; response and mixture tables profiled in the original-batch EDA |
 | DB003 | [NOAA CAMEO Chemicals](https://cameochemicals.noaa.gov/) | Web datasheets and reactivity interface |
-| DB004 | [EPA ToxCast mixtures](https://github.com/USEPA/CompTox-ToxCast-mixtures) | GitHub data and R analysis |
+| DB004 | [EPA ToxCast mixtures](https://github.com/USEPA/CompTox-ToxCast-mixtures) | Acquired mixture-input XLSX/CSV and upstream README; outcome labels are not in this local subset |
 | DB016 | [EuroMix toolbox data repository](https://research.wur.nl/en/publications/the-euromix-toolbox-of-models-and-data-to-support-chemical-mixtur/) | Toolbox/repository described in report; PDF handbook |
 | DB017 | [EPA CheT](https://cim.epa.gov/chet/) | Search interface; export format not established |
 | DB020 | [PANORAMIX concentration-response archive](https://doi.org/10.5281/zenodo.20402074) | Zenodo archive and publisher XLSX supplements reported by paper |
@@ -103,4 +103,4 @@ These papers, reports, references and discovery indexes are retained for their r
 - Retain original identifiers, quantities, conditions, versions and unknowns before harmonising anything.
 - Keep related versions and shared upstream datasets linked to avoid counting them as independent observations.
 - Store useful research even when data is unavailable or it answers a different project question.
-- Continue source-specific EDA and investigate chemical-food-health hypotheses; retain conditions, dose and evidence status before interpreting causal or quantitative effects.
+- Reuse completed source-specific EDA. Current work is bounded chemical-to-health endpoint review; see the [work plan](../../TODO.md). Retain conditions, dose and evidence status before interpreting effects.

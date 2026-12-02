@@ -1,14 +1,14 @@
 # T1 consolidated research-data contract
 
-Contract version 1. Updated: 30 November 2026. Generated files live under `data/processed/t1/`; the builder is [consolidate_assessment.py](../../../EDA/scripts/consolidate_assessment.py). It consumes validated existing EDA exports. It does not recompute associations, refit clusters, replace original measurements or imply that a commercial product caused an observed residue.
+Contract version 1, established 30 November 2026. Repository implementation and scope reviewed: 2 December 2026. Generated files live under `data/processed/t1/`; the builder is [01_consolidated_evidence.ipynb](../../../EDA/notebooks/retrieval/01_consolidated_evidence.ipynb). It consumes validated existing EDA exports. It does not recompute associations, refit clusters, replace original measurements or imply that a commercial product caused an observed residue.
 
 **Scope, 1 December 2026:** Immediate research focuses on chemicals to human health. Later T1 cultivation scenarios run from planting through harvest. This existing broad research export is not a validated pre-harvest dataset. Records whose treatment stage is unresolved cannot be assumed to describe harvest conditions; explicit post-harvest scenarios and measurements remain background. Washing fields retain source/unknown metadata only and do not define a baseline or correction factor. No schema, source stage or scientific value is changed by this scope clarification.
 
 ## Build and validation
 
 ```powershell
-python -B EDA/scripts/consolidate_assessment.py --sample
-python -B EDA/scripts/consolidate_assessment.py
+python -B EDA/scripts/notebook_support.py consolidate_assessment --rebuild --sample
+python -B EDA/scripts/notebook_support.py consolidate_assessment --rebuild
 ```
 
 The pilot uses `data/processed/t1/sample/`. It selects complete sample/portion units from all four programmes, orange candidates where present, trace/nondetection cases and linked parent/metabolite observations. Aggregate evidence in a pilot remains the original full-cohort result, rather than a test recomputed on the small pilot draw. Consumers should use the full default folder and require `validation.json` with `status="passed"`, `generated_sample=false`, and `contract_version=1`.

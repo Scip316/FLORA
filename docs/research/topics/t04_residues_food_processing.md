@@ -4,7 +4,7 @@ Supporting research for later crop/food integration. Growth-period uptake, persi
 
 [Research hub](../README.md) | [Current T1 contract](../../specifications/T1_FOOD_ASSESSMENT.md)
 
-**Source collection reviewed:** 30 November 2026. **Scope/status reconciled:** 1 December 2026. Discovery access notes describe that review, not a current service check. Acquisition manifests and dated EDA reports establish later local availability and analysis.
+**Source collection reviewed:** 30 November 2026. **Repository scope/status reconciled:** 2 December 2026. Discovery access notes describe that review, not a current service check. Acquisition manifests and the [maintained findings](../reports/README.md) establish subsequent local availability and completed analysis.
 
 Investigate what happens between applying a substance and consuming the food, including uptake, surface residues, edible portions, storage, food processing and relevant contamination.
 
@@ -137,7 +137,7 @@ These papers, reports, references and discovery indexes are retained for their r
 
 ## Acquired persistence and monitoring data: follow-up
 
-DB102 supplies 4,513 historical plant/matrix dissipation half-lives, with source references and incomplete condition flags. DB090's UK annual workbook was recovered: 3,550 samples across 57 food/region strata, with sample-detail totals reconciled against every analytical-summary table. See the [follow-up EDA](../../archive/reports/EDA_FOLLOWUP_2026-11-30.md). Preserve residue definitions, reporting limits, crop/part and storage conditions; no global half-life or co-occurrence-to-toxicity rule follows. DB103/RS104, the PPDB 2017 data descriptor, remains useful independent research while its supplement is inaccessible.
+DB102 supplies 4,513 historical plant/matrix dissipation half-lives, with source references and incomplete condition flags. DB090's UK annual workbook was recovered: 3,550 samples across 57 food/region strata, with sample-detail totals reconciled against every analytical-summary table. See the [follow-up EDA](../reports/ACQUIRED_DATA_FINDINGS.md). Preserve residue definitions, reporting limits, crop/part and storage conditions; no global half-life or co-occurrence-to-toxicity rule follows. DB103/RS104, the PPDB 2017 data descriptor, remains useful independent research while its supplement is inaccessible.
 
 ## Collection next steps
 
@@ -145,4 +145,4 @@ DB102 supplies 4,513 historical plant/matrix dissipation half-lives, with source
 - Retain original identifiers, quantities, conditions, versions and unknowns before harmonising anything.
 - Keep related versions and shared upstream datasets linked to avoid counting them as independent observations.
 - Store useful research even when data is unavailable or it answers a different project question.
-- Use the acquired residue/persistence data for source-specific EDA; causal interpretation and quantitative exposure assessment need applicable conditions and study methods.
+- Reuse completed residue/persistence EDA. Current endpoint work follows the [work plan](../../TODO.md); causal interpretation and quantitative exposure assessment need applicable conditions and study methods.

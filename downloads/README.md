@@ -1,5 +1,7 @@
 # Source acquisition
 
+Repository status reviewed: 2 December 2026. Source snapshots retain their recorded acquisition dates.
+
 Immediate focus: [chemical identity and human-health evidence](../docs/research/chemical_health/README.md). Acquisition batches have separate plans/manifests; source discovery, successful acquisition and applicable health evidence are different statuses. Original source bytes remain under ignored data/raw/.
 
 Run commands from the repository root. Existing hash-matching snapshots are reused; do not edit source files in place.
@@ -14,7 +16,7 @@ python -B downloads/acquire_chemistry.py --sample
 python -B downloads/acquire_chemistry.py
 ~~~
 
-These are PubChem identity/formula/structure snapshots, not reaction equations or toxicity labels. Source URLs, outcomes, size and hashes remain explicit. The separate [formula exporter](../EDA/scripts/chemistry_formulas.py) has validated outputs; the [chemical-health report](../docs/research/reports/CHEMICAL_HEALTH_EDA_2026-12-01.md) records identity coverage and the first health-evidence EDA. See the [formula research note](../docs/research/chemical_health/CHEMISTRY_FORMULA_RESEARCH.md).
+These are PubChem identity/formula/structure snapshots, not reaction equations or toxicity labels. Source URLs, outcomes, size and hashes remain explicit. The separate [formula exporter](../EDA/notebooks/chemical_health/01_chemical_identity.ipynb) has validated outputs; the [chemical-health report](../docs/research/reports/CHEMICAL_HEALTH_FINDINGS.md) records identity coverage and the first health-evidence EDA. See the [formula research note](../docs/research/chemical_health/CHEMISTRY_FORMULA_RESEARCH.md).
 
 ## Pre-harvest research sources
 
@@ -26,7 +28,7 @@ python -B downloads/acquire_preharvest.py --sample
 python -B downloads/acquire_preharvest.py
 ~~~
 
-Dry-run previews without network or writes. Sample covers PHREEQC, a CAMEO sheet and a sulfur label. Existing matching snapshots are reused; source markers, PDF signatures/readability, hash/size and path confinement are checked. New files are staged and validated before publication. HTTP failures remain explicit; use `--assets ASSET_ID ...` to retry affected assets only. Public manufacturer routes that require a browser user agent record it in the plan and manifest. HTTPS/system certificate verification, four workers and the shared 100 MiB limit are preserved. See the [findings report](../docs/research/reports/PREHARVEST_CATALOGUE_EDA_2026-12-01.md).
+Dry-run previews without network or writes. Sample covers PHREEQC, a CAMEO sheet and a sulfur label. Existing matching snapshots are reused; source markers, PDF signatures/readability, hash/size and path confinement are checked. New files are staged and validated before publication. HTTP failures remain explicit; use `--assets ASSET_ID ...` to retry affected assets only. Public manufacturer routes that require a browser user agent record it in the plan and manifest. HTTPS/system certificate verification, four workers and the shared 100 MiB limit are preserved. See the [findings report](../docs/research/reports/PREHARVEST_FINDINGS.md).
 
 ## Original scientific acquisition batch
 
@@ -56,9 +58,9 @@ python downloads/acquire.py --plan "research notes/acquisition/followup_plan.csv
 
 Existing API routes include CIRAD Dataverse file access, Taiwan's Ministry of Agriculture fertiliser JSON export and Figshare metadata. Other sources expose downloadable CSV/XLSX/ZIP/PDF files rather than a query API; the same downloader handles those published HTTPS URLs. Discovery entries are not automatically populated with guessed endpoints. Current limitations and failed routes remain in the manifest.
 
-The script retains the 100 MiB per-file limit, four download workers, certificate verification, response validation and protection against overwriting unmatched raw files. Running a new plan updates the local manifest. It never executes downloaded source code. The separate legacy `--fertilizers` form-export option requires Beautiful Soup and is documented as a previously failed route; it is not part of the default API workflow.
+The script retains the 100 MiB per-file limit, four download workers, certificate verification, response validation and protection against overwriting unmatched raw files. Running a new plan updates the local manifest. It never executes downloaded source code. Historical failed form-export attempts remain in the acquisition manifest; the documented commands use the supported API/file workflow.
 
-The root [req.txt](../req.txt) is a historical full-environment pip freeze snapshot. The [EDA dependency list](../EDA/scripts/requirements.txt) separately includes the Access reader used for complete EDA, which was initially used from an isolated temporary installation.
+The root [req.txt](../req.txt) is a historical full-environment pip freeze snapshot. The [EDA dependency list](../EDA/requirements.txt) separately includes the Access reader used for complete EDA, which was initially used from an isolated temporary installation.
 
 ## Supplemental manufacturer and study PDFs
 

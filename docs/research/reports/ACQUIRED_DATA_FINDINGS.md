@@ -1,6 +1,7 @@
-# Complete acquired-data EDA — 30 November 2026
+# Acquired-data findings
 
-> Historical report. Findings and original source scope are retained; earlier priorities and follow-up proposals describe this pass. Current work: [chemicals to human health](../../research/chemical_health/README.md).
+Repository review: 2 December 2026. Original acquired-data assessment: 30 November 2026. Source dates, values and limitations are retained; notebooks provide the maintained implementation.
+
 
 ## Completion and outputs
 
@@ -14,7 +15,7 @@ The first comprehensive descriptive and structural EDA of **all 52 acquired file
 - [Derived-table index](../../../EDA/tables/profiles/eda_artifact_index.csv): navigation to the other 106 CSV exports; long-form records remain outside Excel where appropriate.
 - [Baseline metrics](../../../EDA/metadata/metrics.json), [expanded metrics](../../../EDA/metadata/complete_metrics.json), [completion counts](../../../EDA/metadata/completion.json) and [environment](../../../EDA/metadata/complete_environment.json).
 
-All 52 raw-file SHA-256 hashes were verified. No source observations were overwritten, and no missing residues, unreported constituents or health outcomes were invented. The earlier [batch](EDA_BATCH_2026-11-30.md) and [follow-up](EDA_FOLLOWUP_2026-11-30.md) reports remain dated snapshots; this report supersedes their incomplete-coverage statements.
+All 52 raw-file SHA-256 hashes were verified. No source observations were overwritten, and no missing residues, unreported constituents or health outcomes were invented. Earlier acquisition drafts have been consolidated here; the final acquired-file inventory is authoritative.
 
 ## Findings by topic
 
@@ -55,7 +56,7 @@ Observed pairs worth investigating include imazalil–thiabendazole and boscalid
 
 **Processing, DB040:** 22,880 individual evaluation rows with 2,838 study-reference labels, alongside 4,564 aggregated median-factor records. Among 2,132 reliable, unqualified median factors, 1,439 are below one, 30 equal one and **663 exceed one (31.1%)**. Processing can therefore reduce or increase concentration depending on the chemical, commodity and process. A concentration factor alone does not measure consumed dose or harm. Qualified factors and unacceptable/indicative studies remain separate from exact reliable values.
 
-![Processing-factor directions](../../../EDA/figures/processing_factor_directions.png)
+[Processing-factor directions (inline notebook chart)](../../../EDA/notebooks/source_coverage/03_coverage_findings.ipynb)
 
 **FSANZ apple patulin, DB085:** the 2023 report summarises 299 Australian samples collected in 2021–2022; 193 were above its 5 µg/kg reporting limit. Its maximum was 532 µg/kg. Table 3 was transcribed with explicit subset/subtotal labels so cloudy juice and all-juice totals are not added again. Page 10 reverses the cloudy-juice LB/UB means; the table's LB 35 / UB 37 µg/kg values are retained and the disagreement recorded.
 
@@ -71,7 +72,7 @@ The expanded pass also covers 690 climate rows, 4,400 growth observations, 600 f
 
 **Lettuce, DB079:** 379 parsed harvest plant rows across three systems per treatment. Treatment 1 system means are 57.01–58.58 g fresh yield, versus 46.78–47.01 g for Treatment 2. Nutrient-solution EDA adds 756 recorded cells and 252 matched pre/post-dose comparisons. Solution nitrate-N profiles differ across series; dates, systems and treatments remain separate. Concentrations in solution are not concentrations in the edible lettuce.
 
-![Lettuce solution series](../../../EDA/figures/lettuce_solution_nitrate_series.png)
+[Lettuce solution series (inline notebook chart)](../../../EDA/notebooks/source_coverage/03_coverage_findings.ipynb)
 
 Some dilution entries were stored as Excel times, and EC units are unresolved in the extracted layout. The economic worksheet's calculations are preserved as source claims; its plant-level significance tests have not been adopted as validated treatment effects. No control harvest block was recovered; control solution readings remain separate.
 
@@ -109,29 +110,28 @@ The central missing bridge is still **application history → edible-food concen
 
 The EDA therefore supports selecting bounded hypotheses and building traceable scenario calculations. It does not support a universal “these products make this food poisonous” rule, an estimate of individual disease probability, or training a general human-harm predictor from the current heterogeneous rows. The extent of harm remains a research target, rather than an assumed conclusion.
 
-## Follow-up proposed at this report date
+## Current interpretation and next research
 
-No further download or user input was needed to finish this batch. The next decisions and acquisitions are now specific:
+These source-specific findings support the chemical-to-health evidence work. Compatible application, crop/part, exposure and endpoint observations remain necessary for later product/crop integration. Post-harvest preparation is background and washing is not a baseline. See the [current work plan](../../TODO.md).
 
-| Follow-up | Why it is needed | How to obtain it / who can help |
-|---|---|---|
-| Choose the first market, a small crop set and exact commercial products | Product names, formulations and available labels vary by market. | User selects the intended launch/research market and candidate products; we can collect public manufacturer labels and retain broader produce research. |
-| Obtain manufacturer-label composition and traceable usage examples/videos | Populate the intended product catalogue and provisional amounts/dilution/timing without farmer calculations. | We can collect public sources. User-supplied labels or preferred examples help where products are local or ambiguous; no manual mass calculation is required. |
-| Obtain application-to-edible-residue trial records | Establish how formulation, amount, repeat application, environment and harvest interval influence food residues. | Target FAO/WHO JMPR evaluations, primary-study supplements and supervised trials; ask the user only if private/licensed access is actually needed. |
-| Select consumption/population scenarios and one health endpoint | Convert compatible food concentrations into dose and evaluate an applicable effect/reference value. | Choose region/age/body-weight and preparation assumptions, then acquire matching consumption data and review endpoint-specific assessments. |
-| Choose a defined mixture question | Distinguish tank reaction, plant damage, food-residue co-occurrence and biological mixture response. | Start from crop-specific observed pairs and compatible assay data; investigate missing combinations experimentally or through further published datasets. |
-| Review quality exceptions and reuse terms | Avoid incorrect joins, double counting, unusable units or unsupported redistribution/training. | Resolve the logged percentage/CAS/unit/source-report exceptions; check dataset-specific licences before downstream use. Public acquisition does not settle all reuse permissions. |
+## Source-specific checks retained from acquisition follow-up
 
-These are follow-up decisions and research work, not requests for the user to download every dataset. Further EDA should be driven by those defined questions and new data.
+Taiwan's acquired snapshot has 97 missing component values, no unparsed nonempty component values or repeated product/component keys, and no unparseable validity dates. Forty-three records had validity dates before 30 November 2026; this is a dated snapshot flag, not current market authorisation. Nutrient percentages retain their original mass/volume uncertainty, nitrogen forms, oxide equivalents and microbial-declaration units.
+
+The historical dissipation collation has 2.5th/97.5th percentiles of 0.608/28.14 days. Forty-eight records carry a cold-storage flag and 21 a greenhouse flag; blanks mean unrecorded conditions. The workbook identifies version 1.1, built 3 January 2013, with publisher checksum corroboration. These summaries are not farm-specific prediction intervals.
+
+The acquired UK workbook contains 115 sheets: an introduction, 57 sample-detail tables and 57 analytical summaries. Of 3,550 sample IDs, 2,628 are Great Britain and 922 Northern Ireland; 6,685 result entries include 5,059 named residue-definition entries. All 57 sample counts reconcile. Original qualifiers remain intact: 452 samples carry Organic in the ID field, 52 named results say No MRL, and strawberry ID 5730/2026 has a source sampling date of 2 September 2025. That identifier is retained with an anomaly flag. An absent result does not imply the analyte was tested or absent.
+
+The [original acquisition manifest](<../../../research notes/acquisition/acquisition_manifest.csv>) retains successful routes, earlier failures, source dates, byte counts and hashes. The complete derived CSVs retain the detailed observations underlying these findings.
 
 ## Reproduction
 
-Use the [pinned research dependencies](../../../EDA/scripts/requirements.txt) in the chosen project Python environment, then run from the repository root:
+Use the [pinned research dependencies](../../../EDA/requirements.txt) in the chosen project Python environment, then run from the repository root:
 
 ```powershell
-python EDA/scripts/eda.py
-python EDA/scripts/complete_eda.py
-python EDA/scripts/finish_eda.py
+python EDA/scripts/notebook_support.py eda --rebuild
+python EDA/scripts/notebook_support.py complete_eda --rebuild
+python EDA/scripts/notebook_support.py finish_eda --rebuild
 ```
 
-The expanded script supports `--only` for repaired/repeated groups and `--access-package-path` for an isolated Access-reader installation. All 15 expanded analysis groups completed without unresolved analysis errors. Long raw/derived CSVs are retained separately from the summary workbook. No application pipeline or trained risk model is implemented by this EDA.
+The source-profile notebook supports extra analysis options after the helper's `--`: `--only GROUP ...` for selected groups and `--access-package-path PATH` for an isolated Access-reader installation. All 15 expanded analysis groups completed without unresolved analysis errors. Long raw/derived CSVs are retained separately from the summary workbook. No application pipeline or trained risk model is implemented by this EDA.

@@ -1,6 +1,6 @@
 # Project FLORA
 
-Updated: 1 December 2026.
+Updated: 2 December 2026.
 
 FLORA is an agricultural research and decision-support project. T1 investigates chemicals and potential human-health effects; later it will connect those findings to products, crops and preventive cultivation choices. T2 is a deferred crop-planning workstream.
 
@@ -22,10 +22,10 @@ Manufacturer labels identify declared composition and formulation versions. Trac
 
 The [T1 executable](../T1_Pipeline/README.md) retrieves source-linked evidence and performs limited declared-ingredient mass arithmetic. Its orange scenarios are post-harvest and remain historical demonstrations. It does not enforce the future pre-harvest scenario boundary or predict health risk.
 
-The [current research guide](research/chemical_health/README.md), [readiness assessment](research/reports/DATA_READINESS.md) and [work plan](TODO.md) distinguish acquired sources, completed analyses and gaps. Dated numerical findings and earlier research plans are retained in the [archive](archive/README.md).
+The [current research guide](research/chemical_health/README.md), [readiness assessment](research/reports/DATA_READINESS.md) and [work plan](TODO.md) distinguish acquired sources, completed analyses and gaps. Scientific findings and correlation records are maintained in the [findings index](research/reports/README.md); obsolete plans and chronological setup logs have been removed.
 
 ## Deferred capabilities
 
-Product comparisons need evidence for both effectiveness and applicable health outcomes; less evidence is not evidence of a safer substitute. T2 may later plan three growing cycles using agronomic constraints, available products and supported T1 findings. A web interface follows validated terminal workflows. No database engine, UI framework, optimiser or model format is selected by this cleanup.
+Product comparisons need evidence for both effectiveness and applicable health outcomes; less evidence is not evidence of a safer substitute. T2 may later plan three growing cycles using agronomic constraints, available products and supported T1 findings. A web interface follows validated terminal workflows. Database, UI, optimisation and model-format choices remain deferred until their inputs and tasks are established.
 
 See the [T1 contract](specifications/T1_FOOD_ASSESSMENT.md) and [deferred T2 proposal](specifications/T2_PLANT_PLANNING.md).
