@@ -104,3 +104,7 @@ These papers, reports, references and discovery indexes are retained for their r
 - Keep related versions and shared upstream datasets linked to avoid counting them as independent observations.
 - Store useful research even when data is unavailable or it answers a different project question.
 - Reuse completed source-specific EDA. Current work is bounded chemical-to-health endpoint review; see the [work plan](../../TODO.md). Retain conditions, dose and evidence status before interpreting effects.
+
+## Bounded AChE case
+
+The [malathion/malaoxon case](../reports/MALATHION_MALAOXON_FINDINGS.md) now retains six source-qualified mechanism, hydrolysis, impurity, mixture and assessment records. Direct reactions, biological mixture effects and human exposure remain distinct. The abstract-level bovine malaoxon/isomalathion mixture finding is not a measured human synergy matrix; no universal multiplier or mixture classifier is fitted.

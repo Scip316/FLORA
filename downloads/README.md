@@ -73,3 +73,29 @@ python -B downloads/acquire_manufacturer_sources.py
 ```
 
 The sample selects the first supplemental source. Matching existing files are reused; changed pinned versions or paths outside the allowed raw directory fail explicitly. The original scientific acquisition manifest is not merged with these supplemental documents. The original scientific-batch commands above remain separate.
+
+## Malathion/malaoxon chemical-health case
+
+The [case plan](<../research notes/acquisition/chemical_health_case_plan.csv>) and [manifest](<../research notes/acquisition/chemical_health_case_manifest.csv>) define a separate bounded batch: twelve required article/data/identity assets and two optional assessment PDFs. The core assets include the original 2021 AChE supplement, deposited PubChem records, exact CID/SID crosswalks, a 2025 mechanistic paper and the 2026 EFSA assessment.
+
+~~~powershell
+python -B downloads/acquire_health_case.py --core --dry-run
+python -B downloads/acquire_health_case.py --core
+~~~
+
+Use --sources SOURCE_ID ... to select assets. Without --core the command also attempts the optional APVMA/EPA PDFs; their last attempts timed out/returned HTTP 403. These failures remain visible and are not required to run the case. Existing matching raw snapshots are reused after hash/size and content-identity checks. New downloads are validated in staging before publication; originals are never overwritten, and per-source failures do not discard other results. TLS verification and the existing size limit remain enabled. No downloaded code is executed.
+
+Then run the [case notebook](../EDA/notebooks/chemical_health/03_malathion_malaoxon.ipynb) or the commands in its [findings report](../docs/research/reports/MALATHION_MALAOXON_FINDINGS.md). Source views and mirrors are not independent studies.
+
+## Retail gardening inputs and fresh fruit
+
+The [retail downloader](acquire_retail_catalogue.py) processes only the explicit [twelve-asset plan](<../research notes/acquisition/retail_source_plan.csv>), with a separate [manifest](<../research notes/acquisition/retail_source_manifest.csv>) and `data/raw/retail_catalogue/` root. It reuses immutable staging, HTTPS validation and size limits. Requests are serial, failures remain visible, and the same notebook adapter checks product identity/schema before publication. Two numeric-route probes remain explicitly distinct from usable product records. It downloads no product images and does not run vendor code or configure a paid service.
+
+~~~powershell
+python -B downloads/acquire_retail_catalogue.py --dry-run
+python -B downloads/acquire_retail_catalogue.py --sample
+python -B downloads/acquire_retail_catalogue.py
+python -B EDA/scripts/notebook_support.py retail_catalogue --rebuild
+~~~
+
+The sample is one input, its manufacturer and one fruit. Rebuilds also need the existing malathion PubChem synonym snapshot from the chemistry manifest and the curated malathion evidence CSV; the [retail findings](../docs/research/reports/RETAIL_CATALOGUE_FINDINGS.md) document those prerequisites. Matching source files are reused; schema drift or unmatched bytes fail without overwriting originals. The vendor page is a reviewed source lead, not a verified ingredient API integration.

@@ -76,3 +76,32 @@ The [1 December 2026 catalogue/reaction EDA](../docs/research/reports/PREHARVEST
 ## Retained worked-case findings
 
 The full consolidated export contains 20,943 exact-positive observations, 309 analyte labels (181 uniquely reference-matched), 13,730 reporting units, 254 associations, 48 linked parent/metabolite rows, 37 origin tests and 74 existing cluster-fit summaries. The orange product selection retrieves 216 observations in four programme/food/matrix/analyte groups and eight associations. These are commodity-monitoring findings; they are not predictions for a user's crop or washed edible pulp. The 26 extracted treatment results preserve 23 positive cells and three printed zero strings with unresolved qualifiers. Sources and matrix limits are in the [background review](../docs/research/notes/ORANGE_BACKGROUND.md).
+
+## Bounded chemical-health assay prototype
+
+[health_case.py](health_case.py) is a separate entry point for the [malathion/malaoxon AChE case](../docs/research/reports/MALATHION_MALAOXON_FINDINGS.md). It imports the case notebook definitions without recomputing EDA. The existing orange/Excel retrieval interface and consolidated-data contract remain unchanged.
+
+Acquire the required case sources with python -B downloads/acquire_health_case.py --core and rebuild with python -B EDA/scripts/notebook_support.py malathion_case --rebuild. The generated model is EDA/tables/malathion_case/assay_response_model.json; no pickle or clinical-risk labels are needed for this transparent response algorithm.
+
+~~~powershell
+python -B T1_Pipeline/health_case.py --cas 1634-78-2 --evidence
+python -B T1_Pipeline/health_case.py --cas 1634-78-2 --assay 1347397 --concentration 5 --unit uM
+python -B T1_Pipeline/health_case.py --cas 1634-78-2 --assay 1347397 --concentration 5 --unit uM --purpose human_risk
+~~~
+
+Inputs specify one exact chemical CAS, deposited assay protocol and nominal molar concentration. Supported units are uM, nM and M; food concentrations and body doses are incompatible. Within supported assay/range contexts the result is assay_response_only, with normalised AChE inhibition and source conditions. Human-risk/mixture requests, unsupported contexts and extrapolation return unknown with human_risk_level=null. Changed inputs or analysis source require a rebuild.
+
+Two malaoxon contexts pass internal held-out-SID comparisons against constant and log-linear baselines. This is one screening release with two source substance records per chemical, not independent clinical validation or a farming recommendation engine.
+
+## Retail input selection and fruit comparison
+
+[products.py](products.py) is a separate bounded catalogue interface: four gardening-input listings and three fresh-fruit listings, sourced from public FairPrice/manufacturer snapshots. Acquire and rebuild with the [retail downloader instructions](../downloads/README.md#retail-gardening-inputs-and-fresh-fruit). Its analysis implementation and EDA live in the [retail notebook](../EDA/notebooks/preharvest/02_retail_inputs_fruits.ipynb).
+
+~~~powershell
+python -B T1_Pipeline/products.py search Horti --role growing_input
+python -B T1_Pipeline/products.py show FP_175093
+python -B T1_Pipeline/products.py compare-fruits FP_13135270 FP_13098888
+python -B T1_Pipeline/products.py trace --product FP_175093 --fruit FP_13135270
+~~~
+
+Search is literal discovery; subsequent selection uses exact IDs. The CLI refuses stale source/code fingerprints. Fruit comparisons retain declared crop, variety, origin, pack and dietary claims; missing values stay unknown. A matching manufacturer barcode and corroborated maldison synonym link the reviewed 100 ml Horti-On listing to malathion evidence. Its declared 500 g/L is product composition, not a food concentration or an assay input. Selecting a fruit does not establish that a product was applied to it. The trace reports application history, crop-health effects and harvest residues as unknown, with `human_risk_level=null`. No current local use authorisation is certified. Pack discrepancies and retailer preparation/storage statements retain source context; no post-harvest factor enters a growing scenario. See the [findings and remaining links](../docs/research/reports/RETAIL_CATALOGUE_FINDINGS.md).

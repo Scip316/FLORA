@@ -22,6 +22,10 @@ Manufacturer labels identify declared composition and formulation versions. Trac
 
 The [T1 executable](../T1_Pipeline/README.md) retrieves source-linked evidence and performs limited declared-ingredient mass arithmetic. Its orange scenarios are post-harvest and remain historical demonstrations. It does not enforce the future pre-harvest scenario boundary or predict health risk.
 
+A separate [malathion/malaoxon case](research/reports/MALATHION_MALAOXON_FINDINGS.md) now provides quantitative human AChE assay EDA and two bounded assay-response models with a terminal interface. These are laboratory-response prototypes, not human-health risk or cultivation recommendation engines.
+
+The [retail input/fruit pilot](research/reports/RETAIL_CATALOGUE_FINDINGS.md) adds seven selectable listings (four growing inputs and three fruits), reviewed partial declarations and fruit attribute comparisons. The manufacturer-backed maldison/malathion identity link reaches chemical evidence; matched applications, plant-health measurements, harvest residues and human-risk outcomes remain missing. Retail storage/preparation and dietary claims are source background, not cultivation or safety defaults.
+
 The [current research guide](research/chemical_health/README.md), [readiness assessment](research/reports/DATA_READINESS.md) and [work plan](TODO.md) distinguish acquired sources, completed analyses and gaps. Scientific findings and correlation records are maintained in the [findings index](research/reports/README.md); obsolete plans and chronological setup logs have been removed.
 
 ## Deferred capabilities

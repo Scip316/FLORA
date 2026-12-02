@@ -2,6 +2,10 @@
 
 Repository review: 2 December 2026. Analysis date: 1 December 2026. This records formula-export validation and a first bounded **chemical-to-health evidence coverage EDA**. It does not establish causal human-health correlations or a risk score.
 
+## Subsequent quantitative case, 2 December 2026
+
+The [malathion/malaoxon case](MALATHION_MALAOXON_FINDINGS.md) now adds separate primary AChE dose-response data, current assessment context and two bounded assay-response models. The original coverage counts and two endpoint reviews below remain the 1 December snapshot; the new data are not inferred into the OpenFoodTox export. Human-risk prediction remains unvalidated.
+
 ## Main findings
 
 The existing 15-chemical target list now has a validated identity export and source-linked health-evidence views. Seven targets have exact-CAS health-study matches; nine have reference-family records. Missing matches remain unknown, not evidence of safety.
@@ -82,10 +86,10 @@ python -B EDA/scripts/notebook_support.py chemical_health --rebuild
 - Complete CSVs, summary, validation and input fingerprints: EDA/tables/chemical_health/; separate sample/ outputs.
 - Formula references, candidate comparison and code coverage: EDA/tables/chemistry/.
 
-Validation checked source acquisition hash, unchanged inputs, original selected fields, row/entity grain, projected family values against every contributing original row, target identities, sample/full consistency, workbook counts and source links. The scientific regression checks remain in the [test suite](../../../test_cases/README.md); notebook import/rendering checks bring the current suite to 47 tests. Source bytes and earlier scientific results are preserved.
+Validation checked source acquisition hash, unchanged inputs, original selected fields, row/entity grain, projected family values against every contributing original row, target identities, sample/full consistency, workbook counts and source links. The scientific regression checks remain in the [test suite](../../../test_cases/README.md); the current suite also includes notebook import/rendering and bounded-assay regression checks. Source bytes and earlier scientific results are preserved.
 
 ## Next work
 
-Review the malathion/malaoxon source studies and current applicable assessments for a specific endpoint. Resolve impurity/species, route, duration and effect context; distinguish reference points from guidance values and measured human outcomes. Expand exact-form coverage for nitrite, ammonium and copper octanoate without guessing chemical equivalence. Then assess whether compatible dose-response data support a bounded rule or model. Product-to-crop integration and risk-level training remain pending.
+The first [quantitative malathion/malaoxon AChE pass](MALATHION_MALAOXON_FINDINGS.md) is complete. Next seek independent replication and applicable exposure/internal-dose/clinical-outcome links. Resolve impurity/species, route, duration and effect context; distinguish reference points from guidance values and measured human outcomes. Expand exact-form coverage for nitrite, ammonium and copper octanoate without guessing chemical equivalence. The current assay-response prototype remains restricted to its measured protocols and cannot supply human-risk levels. Product-to-crop integration and risk-level training remain pending.
 
 The [publisher's dataset description](https://zenodo.org/records/19388272) identifies OpenFoodTox as structured hazard information and says original scientific outputs take precedence over export discrepancies. The findings here describe the locally acquired export and its selection, not a new safety assessment.

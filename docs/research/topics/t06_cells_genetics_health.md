@@ -120,3 +120,7 @@ These papers, reports, references and discovery indexes are retained for their r
 - Keep related versions and shared upstream datasets linked to avoid counting them as independent observations.
 - Store useful research even when data is unavailable or it answers a different project question.
 - Reuse completed source-specific EDA. Current work is bounded chemical-to-health endpoint review; see the [work plan](../../TODO.md). Retain conditions, dose and evidence status before interpreting effects.
+
+## Quantitative AChE example
+
+The [malathion/malaoxon notebook and findings](../reports/MALATHION_MALAOXON_FINDINGS.md) add 832 compatible observations across human-cell and recombinant-human-enzyme assays, current EU/JMPR reference context and two bounded assay-response models. Clinical outcomes, carcinogenicity and farm exposure are not predicted. Source protocols, incomplete fields and unsupported model contexts remain explicit.

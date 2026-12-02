@@ -138,7 +138,7 @@ Methodological guidance, rather than a new banana experiment. Supports explicit 
 
 The original scientific batch and current notebook analyses are acquired and executable. PANORAMIX DB001 has 80,738 response rows across eight assay sheets, 823 endpoint/chemical/unit groups, 29 defined mixtures and 696 component rows. The EPA DB004 acquisition contains mixture inputs, not experimental outcome labels. NRCB DB012 is an acquired calculator with six cultivar sheets and 90 formula cells, not an observed application or health-outcome dataset. See the [maintained acquired-data findings](../reports/ACQUIRED_DATA_FINDINGS.md).
 
-Retain chemical identity, route, dose, duration, matrix, measured endpoint, source locator and uncertainty. The immediate next case is malathion/malaoxon; the [work plan](../../TODO.md) owns priorities. Biological mixture responses, direct reactions, crop responses, co-occurrence and model predictions remain separate evidence types.
+Retain chemical identity, route, dose, duration, matrix, measured endpoint, source locator and uncertainty. The first [quantitative malathion/malaoxon AChE case](../reports/MALATHION_MALAOXON_FINDINGS.md) is complete; the [work plan](../../TODO.md) owns priorities. Biological mixture responses, direct reactions, crop responses, co-occurrence and model predictions remain separate evidence types.
 
 ## Additional source findings and research patterns
 

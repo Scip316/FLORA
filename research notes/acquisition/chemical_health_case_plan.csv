@@ -1,0 +1,15 @@
+﻿source_id,file_name,url,landing_url,expected_doi,required_for_case
+TOX21_2021_SUPPLEMENTS,tox21_2021_supplements.zip,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8041433/supplementaryFiles,https://doi.org/10.1289/EHP6993,,true
+TOX21_2021_ARTICLE,tox21_2021.xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8041433/fullTextXML,https://doi.org/10.1289/EHP6993,10.1289/EHP6993,true
+ACHE_1347395_DESCRIPTION,ache_1347395_description.json,https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/1347395/description/JSON,https://pubchem.ncbi.nlm.nih.gov/bioassay/1347395,,true
+ACHE_1347395_DATA,ache_1347395_data.json,"https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/1347395/JSON?cid=4004,15415",https://pubchem.ncbi.nlm.nih.gov/bioassay/1347395,,true
+ACHE_1347397_DESCRIPTION,ache_1347397_description.json,https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/1347397/description/JSON,https://pubchem.ncbi.nlm.nih.gov/bioassay/1347397,,true
+ACHE_1347397_DATA,ache_1347397_data.json,"https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/1347397/JSON?cid=4004,15415",https://pubchem.ncbi.nlm.nih.gov/bioassay/1347397,,true
+ACHE_1347399_DESCRIPTION,ache_1347399_description.json,https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/1347399/description/JSON,https://pubchem.ncbi.nlm.nih.gov/bioassay/1347399,,true
+ACHE_1347399_DATA,ache_1347399_data.json,"https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/1347399/JSON?cid=4004,15415",https://pubchem.ncbi.nlm.nih.gov/bioassay/1347399,,true
+APVMA_2024,malathion_apvma_2024.pdf,https://www.apvma.gov.au/sites/default/files/2024-05/Malathion%20-%20Final%20Review%20Technical%20Report%20-%202024.pdf,https://www.apvma.gov.au/chemicals-and-products/chemical-review/listing/malathion,,false
+PLOS_2025,malathion_kinetics_2025.xml,https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0335361&type=manuscript,https://doi.org/10.1371/journal.pone.0335361,10.1371/journal.pone.0335361,true
+EFSA_CCPR_2026,ccpr_2026.xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13711372/fullTextXML,https://doi.org/10.2903/j.efsa.2026.10326,10.2903/j.efsa.2026.10326,true
+EPA_PID_2024,malathion_pid_2024.pdf,https://downloads.regulations.gov/EPA-HQ-OPP-2009-0317-0175/content.pdf,https://www.epa.gov/pesticides/epa-releases-proposed-protections-pesticide-malathion,,false
+CID_4004_SIDS,cid_4004_sids.json,https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/4004/sids/JSON,https://pubchem.ncbi.nlm.nih.gov/compound/4004,,true
+CID_15415_SIDS,cid_15415_sids.json,https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/15415/sids/JSON,https://pubchem.ncbi.nlm.nih.gov/compound/15415,,true

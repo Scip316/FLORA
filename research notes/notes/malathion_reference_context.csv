@@ -1,0 +1,5 @@
+﻿reference_id,casrn,authority,assessment_year,descriptor,value_original,unit_original,duration_context,basis,source_id,source_location,applicability_limits
+MR001,121-75-5,EU as summarised by EFSA,2018,ADI,0.03,mg/kg bw/day,chronic,2-year rat NOAEL; standard UF100 and additional UF10 for isomalathion specification,EFSA_CCPR_2026,Table 5; EU column,"Guidance value; not a measured outcome, assay concentration, crop threshold or malaoxon acute limit"
+MR002,121-75-5,JMPR as summarised by EFSA,2025,ADI,0.3,mg/kg bw/day,chronic,2-year rat NOAEL; UF100,EFSA_CCPR_2026,Table 5; JMPR column,Different authority/specification basis from EU; no automatic selection or averaging
+MR003,121-75-5,EU as summarised by EFSA,2018,ARfD,0.3,mg/kg bw,acute,rabbit developmental NOAEL; UF100,EFSA_CCPR_2026,Table 5; EU column,Malaoxon developmental endpoint not investigated; no direct extension
+MR004,121-75-5,JMPR as summarised by EFSA,2025,ARfD,2,mg/kg bw,acute,human volunteer AChE NOAEL; UF10,EFSA_CCPR_2026,Table 5; JMPR column,Guidance value from a different study/basis; not interchangeable with EU acute value

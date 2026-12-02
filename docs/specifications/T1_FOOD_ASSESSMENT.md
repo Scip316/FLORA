@@ -42,7 +42,7 @@ A chemical name or identifier starts lookup; unresolved names and multiple candi
 | Mixture finding | Participants, concentrations/ratios, endpoint, conditions, reference model, observed result and uncertainty |
 | Source provenance | Original file/URL, version/date, row/page/section, access/review depth and hash where acquired |
 
-No new executable input schema or health-table implementation is asserted by this specification.
+The broad research contract does not imply a universal health-risk engine. The separate [bounded AChE prototype](../research/reports/MALATHION_MALAOXON_FINDINGS.md) accepts an exact chemical CAS, deposited assay ID and molar assay concentration; it returns an assay-response estimate or unknown. It does not accept farm exposure as interchangeable with laboratory concentration.
 
 ### 2.2 Later cultivation inputs
 
@@ -64,7 +64,9 @@ EDA should report coverage, missingness, duplicate/export grain, exact identity 
 
 [Pre-harvest EDA](../research/reports/PREHARVEST_FINDINGS.md) adds catalogue/identity analysis, aqueous equations, formulation declarations and condition/hazard records. It does not supply a general reaction database or validated chemical-to-human health model.
 
-[Formula snapshots and research notes](../research/chemical_health/README.md) support identity and pathway review. Formula exports are validated. The [first chemical-health coverage EDA](../research/reports/CHEMICAL_HEALTH_FINDINGS.md) preserves original study/reference fields, resolves source entities and critical-endpoint links, and retains two targeted source reviews. Quantitative endpoint interpretation and a trained T1 risk model remain pending.
+The separate [retail catalogue pilot](../research/reports/RETAIL_CATALOGUE_FINDINGS.md) now supports selecting gardening inputs and fresh-fruit listings and comparing declared fruit attributes. Reviewed composition may link an exact product to chemical evidence. Retail fruit identity is not a measured farm/harvest sample: product application, crop-health effects, residues and human risk remain unknown unless compatible evidence is acquired. Retail preparation/storage text remains background and does not change the cultivation boundary.
+
+[Formula snapshots and research notes](../research/chemical_health/README.md) support identity and pathway review. Formula exports are validated. The [first chemical-health coverage EDA](../research/reports/CHEMICAL_HEALTH_FINDINGS.md) preserves original study/reference fields, resolves source entities and critical-endpoint links, and retains two targeted source reviews. A separate [quantitative malathion/malaoxon case](../research/reports/MALATHION_MALAOXON_FINDINGS.md) now fits two bounded assay-response models from primary data. Human-risk interpretation and a validated T1 risk model remain pending.
 
 The [existing data contract](../research/notes/T1_DATA_CONTRACT.md) remains the contract for the historical consolidation; this specification does not silently change its fields or source stages.
 

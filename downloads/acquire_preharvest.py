@@ -20,7 +20,7 @@ FIELDS = ["asset_id", "source_id", "file_name", "url", "landing_url", "kind",
           "retrieved_at_utc", "error", "user_agent"]
 
 
-def target_for(row):
+def target_for(row, raw_root=None):
     if not re.fullmatch(r"[A-Z0-9_]+", row["asset_id"]):
         raise ValueError("Invalid asset identifier")
     name = row["file_name"]
@@ -30,7 +30,8 @@ def target_for(row):
         raise ValueError("Unexpected asset kind/extension")
     if not row["url"].startswith("https://"):
         raise ValueError("Only explicit HTTPS routes are supported")
-    return shared.resolve_target(row, RAW / row["asset_id"] / name)
+    directory = RAW if raw_root is None else Path(raw_root)
+    return shared.resolve_target(row, directory / row["asset_id"] / name)
 
 
 def validate_content(path, row):
@@ -61,21 +62,24 @@ def validate_content(path, row):
     return content
 
 
-def acquire_one(row, previous):
+def acquire_one(row, previous, raw_root=None, validate_extra=None):
     result = {key: row.get(key, "") for key in FIELDS}
     result.update(status="failed", retrieved_at_utc=datetime.now(timezone.utc).isoformat())
     try:
-        target = target_for(row)
+        directory = RAW if raw_root is None else Path(raw_root)
+        target = target_for(row, directory)
         old = previous.get(row["asset_id"])
         if target.exists():
             content = validate_content(target, row)
+            if validate_extra is not None:
+                validate_extra(content, row)
             if not old or old["url"] != row["url"] or old["sha256"] != hashlib.sha256(content).hexdigest():
                 raise ValueError("Existing raw snapshot has no matching URL/hash; refusing overwrite")
             if int(old["bytes"]) != len(content):
                 raise ValueError("Existing snapshot size disagrees with manifest")
             return old
-        RAW.mkdir(parents=True, exist_ok=True)
-        with tempfile.TemporaryDirectory(prefix=".staging_", dir=RAW) as staging:
+        directory.mkdir(parents=True, exist_ok=True)
+        with tempfile.TemporaryDirectory(prefix=".staging_", dir=directory) as staging:
             temporary = Path(staging) / row["file_name"]
             agent = row.get("user_agent", "")
             request = urllib.request.Request(row["url"], headers={"User-Agent": agent}) if agent else row["url"]
@@ -90,6 +94,8 @@ def acquire_one(row, previous):
                             raise ValueError("Streaming source exceeds acquisition limit")
                         output.write(chunk)
             content = validate_content(temporary, row)
+            if validate_extra is not None:
+                validate_extra(content, row)
             target.parent.mkdir(parents=True, exist_ok=True)
             if target.exists():
                 raise ValueError("Destination appeared during acquisition; refusing overwrite")

@@ -19,21 +19,23 @@ Chemical identity and health evidence -> bounded EDA -> supported algorithm/mode
 | Pre-harvest supporting research | [Completed catalogue/reaction/hazard pass](research/reports/PREHARVEST_FINDINGS.md): 14 separate acquired snapshots, three reviewed formulations, 252 aqueous/phase equations, six condition records. |
 | Formula references | 30 acquired property/synonym assets for 15 target substances. DB005 already contains formula/structure fields. Validated export: 7,890 reference rows, 15 CAS-corroborated PubChem candidates (12 formula matches), and 464 pesticide-code coverage records. |
 | Chemical-health coverage EDA | [First bounded pass](research/reports/CHEMICAL_HEALTH_FINDINGS.md): 116 study rows -> 97 document entities across seven targets; 51 reference-family records across nine targets; context gaps and two targeted endpoint reviews. |
+| Quantitative malathion/malaoxon case | [Completed source-specific AChE EDA/prototype](research/reports/MALATHION_MALAOXON_FINDINGS.md): 12 acquired assets, 832 compatible observations, 36 follow-up potency rows, six qualified evidence records and two assay-response models. Internal held-out-SID checks only; no clinical risk prediction. |
 | Source and pathway reviews | [18 source reviews and 10 pathway records](research/chemical_health/CHEMISTRY_FORMULA_RESEARCH.md) retained; pathways include transformation, biosynthesis and contamination/uptake as distinct mechanisms. |
 | Historical T1 executable | [CLI/Excel retrieval](../T1_Pipeline/README.md) exists with post-harvest orange scenarios and limited mass arithmetic. It does not implement the immediate health-evidence engine or later growth-period risk assessment. |
 | General reactions/health prediction | No acquired general experimental farming-mixture reaction dataset, validated health-risk score or trained T1 risk model. |
-| Product integration, substitution, T2, app | Deferred. |
+| Retail input/fruit catalogue pilot | [Seven selectable listings](research/reports/RETAIL_CATALOGUE_FINDINGS.md): four growing inputs, three fruits, twelve source snapshots, six partial declarations and a reviewed maldison/malathion identity link. Fruit comparisons cover declared attributes; crop/exposure outcomes remain unknown. |
+| Full product-to-harvest integration, substitution, T2, app | Deferred; the separate catalogue/selection pilot above is implemented. |
 
 Batch totals describe their separate manifests, not a deduplicated grand total of independent datasets. Formula identity and reference-value links do not establish human exposure or causality.
 
 ### 2.2 Next work in order
 
-1. Review malathion/malaoxon for a specific health endpoint using original studies and current applicable assessments. The first targeted review corroborates one historical animal-study reference point; it is not a human safety threshold.
-2. Expand the bounded evidence table with paired route, dose, duration, species/population, impurity and effect context. The first 15-target coverage EDA is complete; compatible quantitative outcome data remain to establish.
-3. Resolve exact-form gaps for nitrite, ammonium and copper octanoate, and the local malaoxon study gap. Preserve missing evidence rather than borrowing unreviewed salt/species data.
-4. Link condition-specific transformations and mixture evidence to reviewed endpoints. Reference points, guidance values, dimensionless margins and measured outcomes must remain distinct.
-5. Choose an evidence-based rule or model only for a target the data can support; validate before reporting risk levels or exporting a model.
-6. Later, connect products and planting-to-harvest crop observations to the chemical evidence. Resolve application, uptake, transformation and harvest-outcome gaps first.
+1. Replicate the completed malathion/malaoxon AChE case in an independent study or assay release. The current prototype has two source SIDs per chemical and internal validation; physical-lot/laboratory independence and clinical generalisation are unestablished.
+2. Extend the case from compatible in-vitro responses to reviewed exposure/internal-dose and clinical-outcome records. Resolve pH, formulation/purity and source-protocol gaps. Current assay models do not predict disease or safe intake.
+3. Resolve exact-form gaps for nitrite, ammonium and copper octanoate. The exact-CAS malaoxon study match is still absent in the old OpenFoodTox snapshot; separately acquired primary AChE data now provide a local quantitative malaoxon case.
+4. Acquire a compatible single-agent/mixture response matrix and independent transformation data. The new case retains condition-specific pathway/impurity/mixture findings and current EU/JMPR reference differences; none establishes a universal conversion or toxicity multiplier.
+5. Keep the two bounded assay-response models restricted to their exact chemical, deposited protocol and observed concentration range. Validate any later human-risk target separately before emitting risk levels; unsupported requests remain unknown.
+6. Extend the bounded retail catalogue with reviewed formulation versions and crop-compatible source labels. The selector already links a reviewed product declaration to chemical evidence; matched applications, uptake, transformation, crop health and harvest-residue outcomes remain to collect before any cultivation/risk prediction.
 
 ## 3 Cultivation boundary for later integration
 

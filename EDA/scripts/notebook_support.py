@@ -21,8 +21,10 @@ NOTEBOOKS = {
     "complete_eda": "EDA/notebooks/source_coverage/02_source_profiles.ipynb",
     "finish_eda": "EDA/notebooks/source_coverage/03_coverage_findings.ipynb",
     "preharvest_products": "EDA/notebooks/preharvest/01_products_reactions.ipynb",
+    "retail_catalogue": "EDA/notebooks/preharvest/02_retail_inputs_fruits.ipynb",
     "chemistry_formulas": "EDA/notebooks/chemical_health/01_chemical_identity.ipynb",
     "chemical_health": "EDA/notebooks/chemical_health/02_health_evidence.ipynb",
+    "malathion_case": "EDA/notebooks/chemical_health/03_malathion_malaoxon.ipynb",
     "hypothesis_eda": "EDA/notebooks/monitoring/01_hypotheses.ipynb",
     "raw_fruit_eda": "EDA/notebooks/monitoring/02_concentrations_clusters.ipynb",
     "monitoring_followup": "EDA/notebooks/monitoring/03_reporting_origins.ipynb",
@@ -31,7 +33,9 @@ NOTEBOOKS = {
 DEPENDENCIES = {
     "eda": [], "complete_eda": ["eda"], "finish_eda": ["eda", "complete_eda"],
     "preharvest_products": ["eda"], "chemistry_formulas": ["eda"],
+    "retail_catalogue": [],
     "chemical_health": ["chemistry_formulas"], "hypothesis_eda": ["eda", "complete_eda"],
+    "malathion_case": [],
     "raw_fruit_eda": ["hypothesis_eda", "complete_eda"],
     "monitoring_followup": ["raw_fruit_eda"], "consolidate_assessment": ["eda"],
 }

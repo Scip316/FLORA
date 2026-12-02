@@ -1,0 +1,13 @@
+﻿asset_id,source_id,file_name,url,landing_url,kind,required_markers,role,crop_group,variety_label,expected_name_fragment,user_agent,product_id
+FP_175093,FAIRPRICE,175093.html,https://www.fairprice.com.sg/product/175093,https://www.fairprice.com.sg,html,__NEXT_DATA__;175093,growing_input,,,Horti Horti On Insecticide,,FP_175093
+FP_174508,FAIRPRICE,174508.html,https://www.fairprice.com.sg/product/174508,https://www.fairprice.com.sg,html,__NEXT_DATA__;174508,growing_input,,,Horti Organic Fertiliser,,FP_174508
+FP_175829,FAIRPRICE,175829.html,https://www.fairprice.com.sg/product/175829,https://www.fairprice.com.sg,html,__NEXT_DATA__;175829,growing_input,,,Horti Gro-Plus Fertiliser,,FP_175829
+FP_90045879,FAIRPRICE,90045879.html,https://www.fairprice.com.sg/product/90045879,https://www.fairprice.com.sg,html,__NEXT_DATA__;90045879,access_probe_no_product_record,,,Horti-On Insecticide,,
+FP_13135270,FAIRPRICE,13135270.html,https://www.fairprice.com.sg/product/13135270,https://www.fairprice.com.sg,html,__NEXT_DATA__;13135270,fruit,banana,Cavendish,Fresh Cavendish Banana,,FP_13135270
+FP_13098888,FAIRPRICE,13098888.html,https://www.fairprice.com.sg/product/13098888,https://www.fairprice.com.sg,html,__NEXT_DATA__;13098888,fruit,banana,,Good Nature Organic Banana,,FP_13098888
+FP_13293397,FAIRPRICE,13293397.html,https://www.fairprice.com.sg/product/13293397,https://www.fairprice.com.sg,html,__NEXT_DATA__;13293397,access_probe_no_product_record,orange,Navel,Vitor,,
+HORTI_ON_100,HORTI,horti_on_100.html,https://horti.sg/product/horti-on-insecticide-100ml/,https://horti.sg/product/horti-on-insecticide-100ml/,html,8888288360106,manufacturer,,,,,
+HORTI_ORGANIC_600,HORTI,horti_organic_600.html,https://horti.sg/product/organic-fertiliser-600g/,https://horti.sg/product/organic-fertiliser-600g/,html,8888288050755,manufacturer,,,,,
+REALDATA_VENDOR,REALDATA,realdata_vendor.html,https://www.realdataapi.com/ntuc-fairprice-grocery-scraper.php,https://www.realdataapi.com/ntuc-fairprice-grocery-scraper.php,html,NTUC FairPrice,vendor_review,,,,,
+FP_90045879_CANONICAL,FAIRPRICE,canonical_90045879.html,https://www.fairprice.com.sg/product/horti-horti-on-insecticide-130-g-90045879,https://www.fairprice.com.sg,html,__NEXT_DATA__;90045879,growing_input,,,Horti-On Insecticide,,FP_90045879
+FP_13293397_CANONICAL,FAIRPRICE,canonical_13293397.html,https://www.fairprice.com.sg/product/vitor-australia-high-brix-navel-oranges-800g-13293397,https://www.fairprice.com.sg,html,__NEXT_DATA__;13293397,fruit,orange,Navel,Vitor,,FP_13293397

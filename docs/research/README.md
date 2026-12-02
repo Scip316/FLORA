@@ -38,3 +38,7 @@ Topic collections retain their recorded review dates and access limits. They are
 The later cultivation window ends at harvest; post-harvest factors are excluded and washing is not a baseline. Health-evidence route and dose remain necessary to interpret potential consequences.
 
 Original downloads stay under data/raw/, acquisition code under downloads/, analyses under EDA/, and runtime retrieval under T1_Pipeline/. This organisation does not relabel source observations or change executable assessment behaviour.
+
+## Quantitative chemical-health case
+
+The [malathion/malaoxon AChE case](reports/MALATHION_MALAOXON_FINDINGS.md) now connects reviewed primary sources, explicitly typed concentration/response data and a bounded assay-response prototype. It is a separate acquisition batch and notebook, with source-quality exclusions retained. This advances endpoint EDA without converting laboratory inhibition into a clinical risk score.

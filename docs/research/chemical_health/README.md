@@ -11,6 +11,7 @@ This is the immediate T1 research focus. Establish chemical identity and applica
 | [T1 research contract](../../specifications/T1_FOOD_ASSESSMENT.md) | Inputs, evidence context and expected outputs |
 | [Formula and formation research](CHEMISTRY_FORMULA_RESEARCH.md) | Validated formula exports, formation records and identity gaps |
 | [Chemical-health EDA](../reports/CHEMICAL_HEALTH_FINDINGS.md) | 15-target evidence coverage, context gaps and targeted source reviews |
+| [Malathion/malaoxon quantitative case](../reports/MALATHION_MALAOXON_FINDINGS.md) | 832 compatible observations, source conditions, model limits and terminal examples |
 | [Earlier chemical-food-health review](chemical_food_health.md) | Dated pathway/source review; downstream food-contact and processing sections are background |
 | [Health endpoints topic](../topics/t06_cells_genetics_health.md) | Cellular, genetic, organ and human evidence |
 | [Exposure/metabolism topic](../topics/t05_human_exposure_metabolism.md) | Route, dose, duration, internal exposure and evidence limits |
@@ -27,6 +28,6 @@ Existing [pre-harvest hazards and conditions](<../../../research notes/notes/PRE
 
 ## Next analysis
 
-The first bounded coverage EDA is complete. Next review the malathion/malaoxon case against original studies and current applicable assessments, resolve chemical-form and context gaps, and establish compatible quantitative outcome records. Formula strings, reference-value coverage, residue correlations and fitted groups do not by themselves quantify harm.
+The first coverage EDA and a [quantitative malathion/malaoxon AChE case](../reports/MALATHION_MALAOXON_FINDINGS.md) are complete. The case adds 832 compatible dose-response observations, 36 separate follow-up potency rows, six qualified evidence records, current EU/JMPR reference context and two assay-response models. These are in-vitro endpoint models. Next obtain independent assay/study replication, resolve impurity/protocol gaps, and establish applicable exposure/internal-dose and clinical-outcome links before human-risk prediction. Formula strings, reference-value coverage, residue correlations and fitted groups do not by themselves quantify harm.
 
 Later product/crop integration covers planting through harvest. Washing and other post-harvest factors are excluded as farming scenario inputs. See [current work](../../TODO.md) for delivery order.

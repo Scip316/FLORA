@@ -7,8 +7,10 @@ The immediate focus is [chemicals -> human health](../chemical_health/README.md)
 | Report | Role |
 |---|---|
 | [Chemical-health findings](CHEMICAL_HEALTH_FINDINGS.md) | Identity/formula coverage, 15-target health-evidence coverage and targeted endpoint reviews |
+| [Malathion/malaoxon quantitative findings](MALATHION_MALAOXON_FINDINGS.md) | Source-qualified AChE responses, assay conditions, current assessment comparison and prototype validation |
 | [Data readiness](DATA_READINESS.md) | Available evidence, immediate gaps and later integration requirements |
 | [Pre-harvest findings](PREHARVEST_FINDINGS.md) | Product declarations, source equations, applicable conditions and hazard-reference limits |
+| [Retail inputs and fruit catalogue](RETAIL_CATALOGUE_FINDINGS.md) | Bounded FairPrice/manufacturer acquisition, declaration identity checks, selection and fruit attribute comparisons |
 | [Acquired-data findings](ACQUIRED_DATA_FINDINGS.md) | Reconciled original batch: 52 files, 27 sources and 340 profiled tables |
 | [Hypothesis findings](HYPOTHESIS_FINDINGS.md) | The 140-question exploratory register, results and data gaps |
 | [Residue correlations and clusters](RESIDUE_CORRELATIONS.md) | Concentration associations, K-means/EM fits, stability and interpretation limits |

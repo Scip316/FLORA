@@ -8,6 +8,7 @@ These are supporting records for later product-to-chemical integration. Immediat
 |---|---|
 | [Products](manufacturer_products.csv) | Stable product IDs, exact manufacturer/formulation, reviewed label version and source links. |
 | [Ingredients](manufacturer_ingredients.csv) | Declared amounts and quantity bases, chemical forms, unresolved identity issues and undisclosed aggregate ingredients. |
+| [Retail declarations](retail_declarations.csv) | Six reviewed partial declarations for the separate FairPrice pilot; exact source quotes, barcodes, original quantity bases and unresolved identities. |
 | [Usage scenarios](usage_scenarios.csv) | Source-qualified crop/method alternatives; not observed farmer applications or automatic food-residue estimates. |
 | [Supplemental source manifest](manufacturer_source_manifest.csv) | Four pinned label/study PDFs, with version URLs, local paths, byte counts, SHA-256 and page counts. |
 
@@ -20,3 +21,7 @@ Unknown coformulants remain unknown. Preserve differences between mass percentag
 The [pre-harvest products](preharvest_products.csv) and [declarations](preharvest_ingredients.csv) add three reviewed growth-period formulations: Yara Calcinit, Bonide sulfur and Bonide liquid copper. Nutrient fractions, molecular ingredients, equivalent-metal statements and undisclosed remainders remain distinct. Label/version, market and use restrictions are retained; these records do not certify current legal use or define complete crop-specific application profiles.
 
 They support the [pre-harvest findings](../../docs/research/reports/PREHARVEST_FINDINGS.md) and [condition/hazard inventories](<../../research notes/notes/PREHARVEST_RESEARCH.md>). The existing `T1_Pipeline/assess.py` still consumes the historical catalogue filenames; these separate records are not automatically integrated into that executable or presented as farming recommendations.
+
+## Retail input and fruit pilot
+
+The [retail notebook](../../EDA/notebooks/preharvest/02_retail_inputs_fruits.ipynb) builds seven selectable listings from twelve separate source snapshots. Its generated catalogue and fruit comparisons are under `EDA/tables/retail_catalogue/`. The [terminal selector](../../T1_Pipeline/products.py) uses those validated exports; it does not merge them into the historical orange catalogue. The [findings](../../docs/research/reports/RETAIL_CATALOGUE_FINDINGS.md) retain missing ingredients, different pack/formulation declarations, retailer claims and crop/exposure gaps. Similar names or even matching barcodes do not automatically authorise borrowing composition across pack discrepancies.

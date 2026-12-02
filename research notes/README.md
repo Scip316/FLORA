@@ -17,6 +17,7 @@ Immediate focus: [chemicals -> human health](../docs/research/chemical_health/RE
 - [18 chemistry source reviews](catalogues/chemistry_source_review.csv).
 - [Ten formation/entry pathway notes](notes/chemistry_formation_pathways.csv).
 - [15 chemical targets](acquisition/chemistry_formula_targets.csv) and [30-asset property/synonym manifest](acquisition/chemistry_formula_manifest.csv).
+- [Malathion/malaoxon evidence](notes/malathion_case_evidence.csv) and [reference context](notes/malathion_reference_context.csv), with separate [case acquisition manifest](acquisition/chemical_health_case_manifest.csv).
 - [Earlier chemical-food study notes](notes/chemical_food_notes.csv), retaining source-specific scope.
 - [Pre-harvest hazard/condition guide](notes/PREHARVEST_RESEARCH.md).
 
@@ -24,7 +25,9 @@ The notebook exporter and complete source/pathway research tables are maintained
 
 ## Acquisition and reproducibility
 
-[Original acquisition manifest](acquisition/acquisition_manifest.csv), [pre-harvest manifest](acquisition/preharvest_source_manifest.csv), [chemistry manifest](acquisition/chemistry_formula_manifest.csv) and the [orange source manifest](../data/catalogues/manufacturer_source_manifest.csv) describe separate batches. Discovery-time access descriptions are historical; manifests establish local acquisition status.
+The separate retail [source plan](acquisition/retail_source_plan.csv) and [manifest](acquisition/retail_source_manifest.csv) preserve twelve HTML snapshots, including two unsuccessful numeric-route product probes. Seven usable retail listings support the [input/fruit pilot](../docs/research/reports/RETAIL_CATALOGUE_FINDINGS.md). Manufacturer declarations and retail listings retain distinct source identities; no fruit growing history or measured residue is inferred.
+
+[Original acquisition manifest](acquisition/acquisition_manifest.csv), [pre-harvest manifest](acquisition/preharvest_source_manifest.csv), [chemistry manifest](acquisition/chemistry_formula_manifest.csv) and the [orange source manifest](../data/catalogues/manufacturer_source_manifest.csv) describe separate batches. The [AChE case plan](acquisition/chemical_health_case_plan.csv) defines 12 required assets plus two optional assessment-PDF routes with explicit access failures. Discovery-time access descriptions are historical; manifests establish local acquisition status.
 
 Original downloads remain in data/raw/; curated manufacturer declarations in data/catalogues/; acquisition scripts in downloads/; topic analysis notebooks and generated outputs in EDA/. Preserve source hashes, units, reporting qualifiers, licences and study identity. Related versions/alternate formats are not independent studies.
 
