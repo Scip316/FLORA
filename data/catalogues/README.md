@@ -24,4 +24,6 @@ They support the [pre-harvest findings](../../docs/research/reports/PREHARVEST_F
 
 ## Retail input and fruit pilot
 
+The [product-chemistry EDA](../../docs/research/reports/PRODUCT_CHEMISTRY_FINDINGS.md) consumes these retail declarations and the three pre-harvest formulation records without changing their original grain or quantity bases. Its full inventory is seven growing products; two lack reviewed declarations. Compound, pair and crop-effect exports are separate from raw/curated inputs and the historical orange workflow.
+
 The [retail notebook](../../EDA/notebooks/preharvest/02_retail_inputs_fruits.ipynb) builds seven selectable listings from twelve separate source snapshots. Its generated catalogue and fruit comparisons are under `EDA/tables/retail_catalogue/`. The [terminal selector](../../T1_Pipeline/products.py) uses those validated exports; it does not merge them into the historical orange catalogue. The [findings](../../docs/research/reports/RETAIL_CATALOGUE_FINDINGS.md) retain missing ingredients, different pack/formulation declarations, retailer claims and crop/exposure gaps. Similar names or even matching barcodes do not automatically authorise borrowing composition across pack discrepancies.

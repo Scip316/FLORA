@@ -1,4 +1,4 @@
-"""Search verified retail identities and compare source-qualified fruit listings."""
+"""Select products, inspect compounds, and query qualified pair/crop evidence."""
 import argparse
 import json
 from pathlib import Path
@@ -23,7 +23,27 @@ def main(argv=None):
     trace = commands.add_parser("trace")
     trace.add_argument("--product", required=True)
     trace.add_argument("--fruit", required=True)
+    compounds = commands.add_parser("compounds", help="Partial declarations for one growing product")
+    compounds.add_argument("product_id")
+    compatibility = commands.add_parser("compatibility", help="Exact pair evidence plus conditional partner-class findings")
+    compatibility.add_argument("product_id")
+    compatibility.add_argument("other_product_id")
+    compatibility.add_argument("--crop", choices=["orange", "banana", "grape", "other"])
+    food = commands.add_parser("food-effects", help="Growing-crop evidence and missing fruit outcome links")
+    food.add_argument("product_id")
+    food.add_argument("--fruit")
     args = parser.parse_args(argv)
+    if args.command in {"compounds", "compatibility", "food-effects"}:
+        chemistry = load_module("product_chemistry")
+        try:
+            tables = chemistry.load_exports(args.sample)
+            result = chemistry.query_exports(tables, args.command, args.product_id,
+                getattr(args, "other_product_id", None) if args.command == "compatibility" else getattr(args, "fruit", None),
+                getattr(args, "crop", None))
+        except (OSError, ValueError, KeyError) as error:
+            parser.error(str(error))
+        print(json.dumps(result, indent=2, ensure_ascii=True, allow_nan=False))
+        return result
     catalogue = load_module("retail_catalogue")
     out = catalogue.OUTPUT / "sample" if args.sample else catalogue.OUTPUT
     try:

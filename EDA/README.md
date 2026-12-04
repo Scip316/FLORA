@@ -9,7 +9,7 @@ Start with the **chemical health** topic. Each notebook keeps the analysis code,
 | Topic | Notebooks | Findings |
 |---|---|---|
 | Chemical health | [1. Identity and formulas](notebooks/chemical_health/01_chemical_identity.ipynb), [2. Health evidence](notebooks/chemical_health/02_health_evidence.ipynb), [3. Malathion/malaoxon case](notebooks/chemical_health/03_malathion_malaoxon.ipynb) | Formula/identity coverage, endpoint/reference coverage, and source-specific AChE dose-response EDA with a bounded assay prototype |
-| Pre-harvest | [1. Products and reactions](notebooks/preharvest/01_products_reactions.ipynb), [2. Retail inputs and fruits](notebooks/preharvest/02_retail_inputs_fruits.ipynb) | Product declarations, source equations, condition restrictions, retail identity checks and fruit comparisons |
+| Pre-harvest | [1. Products and reactions](notebooks/preharvest/01_products_reactions.ipynb), [2. Retail inputs and fruits](notebooks/preharvest/02_retail_inputs_fruits.ipynb), [3. Compounds, pairs and crop effects](notebooks/preharvest/03_product_compounds_crop_effects.ipynb) | Product declarations, source equations, condition restrictions, retail identities, pair evidence and crop-effect coverage |
 | Residue monitoring | [1. Hypotheses](notebooks/monitoring/01_hypotheses.ipynb), [2. Concentrations and clusters](notebooks/monitoring/02_concentrations_clusters.ipynb), [3. Reporting states and origins](notebooks/monitoring/03_reporting_origins.ipynb) | Historical exploratory associations, K-means/EM, reporting states and identity links |
 | Source coverage | [1. Acquired data](notebooks/source_coverage/01_acquired_data.ipynb), [2. Source profiles](notebooks/source_coverage/02_source_profiles.ipynb), [3. Coverage findings](notebooks/source_coverage/03_coverage_findings.ipynb) | Original-batch EDA and reconciliation of 52 files / 27 sources / 340 profiled tables |
 | Evidence retrieval | [Consolidated evidence](notebooks/retrieval/01_consolidated_evidence.ipynb) | Linked research tables for the existing terminal/Excel retrieval prototype |
@@ -52,6 +52,8 @@ python -B EDA/scripts/notebook_support.py chemical_health --rebuild
 python -B EDA/scripts/notebook_support.py malathion_case --rebuild
 python -B EDA/scripts/notebook_support.py retail_catalogue --rebuild --sample
 python -B EDA/scripts/notebook_support.py retail_catalogue --rebuild
+python -B EDA/scripts/notebook_support.py product_chemistry --rebuild --sample
+python -B EDA/scripts/notebook_support.py product_chemistry --rebuild
 python -B EDA/scripts/notebook_support.py all
 python -B EDA/scripts/notebook_support.py all --rebuild
 ~~~
@@ -64,7 +66,7 @@ python -B EDA/scripts/notebook_support.py complete_eda --rebuild -- --only toxic
 
 ## Source code and generated files
 
-The twelve analysis implementations live in .ipynb files. Three tiny compatibility imports remain under scripts/ for the existing chemical-health/formula/pre-harvest tests; notebook_support.py loads only tagged definition cells for imports. Findings and rebuilds do not run on import. There is one implementation of each calculation.
+The thirteen analysis implementations live in .ipynb files. Three tiny compatibility imports remain under scripts/ for the existing chemical-health/formula/pre-harvest tests; notebook_support.py loads only tagged definition cells for imports. Findings and rebuilds do not run on import. There is one implementation of each calculation.
 
 The original scripts' exported data paths are preserved:
 

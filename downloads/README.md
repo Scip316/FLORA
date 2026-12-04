@@ -99,3 +99,15 @@ python -B EDA/scripts/notebook_support.py retail_catalogue --rebuild
 ~~~
 
 The sample is one input, its manufacturer and one fruit. Rebuilds also need the existing malathion PubChem synonym snapshot from the chemistry manifest and the curated malathion evidence CSV; the [retail findings](../docs/research/reports/RETAIL_CATALOGUE_FINDINGS.md) document those prerequisites. Matching source files are reused; schema drift or unmatched bytes fail without overwriting originals. The vendor page is a reviewed source lead, not a verified ingredient API integration.
+
+## Product chemistry and growing-crop evidence
+
+[acquire_product_chemistry.py](acquire_product_chemistry.py) processes the separate finite [plan](<../research notes/acquisition/product_chemistry_source_plan.csv>) and [manifest](<../research notes/acquisition/product_chemistry_source_manifest.csv>) under `data/raw/product_chemistry/`. It uses the existing immutable staging, source markers, PDF parsing, HTTPS and size limits. Three assets were acquired: Health Canada's chemical-fate assessment, the original navel-orange article and a banana publisher abstract. The original ISHS banana route timed out; a separate alternate public publisher route succeeded. Both outcomes remain visible for the same DOI; an alternate route is not another study.
+
+~~~powershell
+python -B downloads/acquire_product_chemistry.py --dry-run
+python -B downloads/acquire_product_chemistry.py --assets HC_MALATHION_FATE STUDY_NAVEL_2016 STUDY_BANANA_1998_ABSTRACT
+python -B EDA/scripts/notebook_support.py product_chemistry --rebuild
+~~~
+
+Without `--assets`, all four routes are attempted, including the known failed one. New analysis also uses the existing retail/pre-harvest snapshots and curated declarations; sources are not copied into a second raw inventory. See [findings and limits](../docs/research/reports/PRODUCT_CHEMISTRY_FINDINGS.md).

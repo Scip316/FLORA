@@ -28,7 +28,7 @@ Ten synthetic cases check exact/conflicting CAS links, nonunique entities, flatt
 
 ## Notebook migration checks
 
-The analysis definitions now live in [topic notebooks](../EDA/README.md). Five additional tests check definition-only imports, cell-tag/source identity, unchanged raw-byte hashing, and missing or duplicate notebook cells. Two inline-figure tests check in-memory SVG rendering and figure cleanup on failure. Saved outputs do not affect source fingerprints. The existing scientific test files and assertions are unchanged; the full suite now has 70 tests, including the bounded AChE and retail cases below.
+The analysis definitions now live in [topic notebooks](../EDA/README.md). Five additional tests check definition-only imports, cell-tag/source identity, unchanged raw-byte hashing, and missing or duplicate notebook cells. Two inline-figure tests check in-memory SVG rendering and figure cleanup on failure. Saved outputs do not affect source fingerprints. The existing scientific test files and assertions are unchanged; the suite now includes the bounded AChE, retail and product-chemistry cases below.
 
 ## Bounded AChE case checks
 
@@ -43,3 +43,7 @@ Actual sample/full rebuilds, source reconciliation and terminal examples are doc
 ## Retail catalogue checks
 
 Eleven synthetic regressions in [test_retail_catalogue.py](test_retail_catalogue.py) check missing ingredients, original units, exact SKU/category identity, absent/duplicate page records, source claim attribution, manufacturer parsing, refused cross-barcode ingredient borrowing, literal discovery, exact selection, bounded fruit comparisons and publication validation. A product/chemical evidence link leaves crop exposure and human risk unknown. These fixtures do not supply scientific observations. Sample/full source checks and actual selector examples are in the [retail findings](../docs/research/reports/RETAIL_CATALOGUE_FINDINGS.md).
+
+## Product chemistry and crop mapping
+
+Twelve synthetic regressions in [test_product_chemistry.py](test_product_chemistry.py) cover unresolved nutrient/mixture identities, symmetric unknown pairs, candidate phosphate-form concerns, elemental sulfur versus sulfate, solvent versus horticultural oil, exact/duplicate IDs, citrus interval overrides and grape restrictions, excluded post-harvest outcomes, source-quote/formulation validation, related-study crop contexts, missing declarations, fruit selection and stale fingerprints. Existing test sources are unchanged. Actual source reconciliation, sample/full builds and CLI results are documented in the [mapping findings](../docs/research/reports/PRODUCT_CHEMISTRY_FINDINGS.md).

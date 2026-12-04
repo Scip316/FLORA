@@ -6,7 +6,7 @@ Updated: 2 December 2026. This specification separates the immediate research ph
 
 Establish what the evidence says about individual chemicals, transformation products and mixtures affecting human health, including the conditions, magnitude and limits of those findings.
 
-The immediate chain is **chemical -> human health**. The later chain is **product -> chemicals -> crop/food -> human health**, supporting prevention during cultivation.
+The chemical-health chain is **chemical -> human health**. Current bounded mapping also covers **product -> declared compounds**, **product-pair conditions** and **product -> growing-crop evidence**. The full **product -> chemicals -> crop/food -> human health** prediction chain remains to establish, supporting prevention during cultivation.
 
 ### 1.1 Immediate workflow
 
@@ -21,7 +21,7 @@ The immediate chain is **chemical -> human health**. The later chain is **produc
 
 Use acquired reference data and authoritative or primary sources with explicit review depth. Keep exact formulation/chemical species, source version, original fields and units. A reference row or flattened study-export row is not necessarily an independent experiment.
 
-For the later product layer, manufacturer labels supply declared composition. Published examples/videos can supply provisional usage assumptions if the URL, relevant passage/timestamp, original quantity basis and uncertainty are retained. User actual-use records, such assumptions and measured crop outcomes remain separate. Undisclosed coformulants remain unknown.
+For the product layer, manufacturer labels supply declared composition. Published examples/videos can supply provisional usage assumptions if the URL, relevant passage/timestamp, original quantity basis and uncertainty are retained. User actual-use records, such assumptions and measured crop outcomes remain separate. Undisclosed coformulants remain unknown. A nutrient guarantee does not identify its molecular salts; an oil-spray restriction is not automatically applicable to every hydrocarbon solvent. Pair restrictions must retain exact products, partner identity/class, crop, concentration/pH/water context and mixture or sequential timing.
 
 For health evidence, preserve human, animal, cell and computational evidence separately. An occupational inhalation reference cannot automatically become a dietary threshold. ADI, ARfD, AOEL and other values retain their endpoint, population, units and intended scope; do not average them into one universal toxicity score.
 
@@ -59,6 +59,8 @@ A traceable chemical evidence profile: identity resolution, documented health en
 EDA should report coverage, missingness, duplicate/export grain, exact identity matches, compatible endpoint distributions and condition-specific relationships. Clusters and associations remain exploratory. Risk levels need a defined outcome, exposure basis, justified decision rule and validation; presence or hazard alone does not determine them.
 
 ## 4 Existing implementation and limits
+
+The [product/compound/pair/crop EDA](../research/reports/PRODUCT_CHEMISTRY_FINDINGS.md) now maps the seven reviewed growing products, all 21 distinct pairs, seven conditional partner-class findings and eleven crop records. One original related-chemical field paper and one publisher abstract supply different evidence depths. Product/fruit rows supply identity context only; composition remains partial, pair verdicts remain unknown and no exact-product harvest outcome or risk prediction is inferred. New `products.py` commands expose these qualified maps separately from the historical assessment.
 
 [assess.py](../../T1_Pipeline/assess.py) is an existing terminal/Excel **evidence-retrieval prototype** with limited declared-product-mass arithmetic. Its orange scenarios are post-harvest examples. It retrieves broad monitoring/reference evidence without enforcing the later cultivation boundary.
 

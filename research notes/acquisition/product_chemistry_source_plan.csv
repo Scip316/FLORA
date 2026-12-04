@@ -1,0 +1,5 @@
+asset_id,source_id,file_name,url,landing_url,kind,required_markers,user_agent
+HC_MALATHION_FATE,HEALTH_CANADA,malathion_fate.html,https://www.canada.ca/en/health-canada/services/publications/healthy-living/guidelines-canadian-drinking-water-quality-supporting-documents-malathion/exposure-considerations.html,https://www.canada.ca/en/health-canada/services/publications/healthy-living/guidelines-canadian-drinking-water-quality-supporting-documents-malathion.html,html,121-75-5;hydrolysis;monocarboxylic,
+STUDY_NAVEL_2016,DOI_OPAG_2016_0015,navel_2016.pdf,https://d-nb.info/1376980347/34,https://doi.org/10.1515/opag-2016-0015,pdf,10.1515/opag-2016-0015;Thompson;0.25,
+STUDY_BANANA_1998,DOI_ACTA_1998_490_40,banana_1998.html,https://ishs.org/ishs-article/490_40/,https://doi.org/10.17660/ActaHortic.1998.490.40,html,DEGRADATION STUDIES;malathion,
+STUDY_BANANA_1998_ABSTRACT,DOI_ACTA_1998_490_40,banana_1998_abstract.html,https://www.actahort.org/books/490/490_40.htm,https://doi.org/10.17660/ActaHortic.1998.490.40,html,malathion;490,

@@ -97,6 +97,16 @@ Two malaoxon contexts pass internal held-out-SID comparisons against constant an
 
 [products.py](products.py) is a separate bounded catalogue interface: four gardening-input listings and three fresh-fruit listings, sourced from public FairPrice/manufacturer snapshots. Acquire and rebuild with the [retail downloader instructions](../downloads/README.md#retail-gardening-inputs-and-fresh-fruit). Its analysis implementation and EDA live in the [retail notebook](../EDA/notebooks/preharvest/02_retail_inputs_fruits.ipynb).
 
+The same CLI now provides `compounds`, `compatibility` and `food-effects` for those four growing inputs plus the three reviewed pre-harvest label formulations. These commands consume the separate [product-chemistry notebook](../EDA/notebooks/preharvest/03_product_compounds_crop_effects.ipynb) exports. They retain partial/unknown recipes, conditional partner classes, crop-specific alternatives and related-chemical versus exact-product evidence. They do not turn missing evidence into permission to mix or a food/health prediction. Full source prerequisites, findings and commands are in the [mapping report](../docs/research/reports/PRODUCT_CHEMISTRY_FINDINGS.md).
+
+~~~powershell
+python -B EDA/scripts/notebook_support.py product_chemistry --rebuild
+python -B T1_Pipeline/products.py compounds PH_YARA_CALCINIT_US
+python -B T1_Pipeline/products.py compatibility PH_YARA_CALCINIT_US FP_174508
+python -B T1_Pipeline/products.py compatibility PH_BONIDE_SULFUR_US FP_175093 --crop orange
+python -B T1_Pipeline/products.py food-effects FP_175093 --fruit FP_13135270
+~~~
+
 ~~~powershell
 python -B T1_Pipeline/products.py search Horti --role growing_input
 python -B T1_Pipeline/products.py show FP_175093

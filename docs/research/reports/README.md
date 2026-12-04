@@ -11,6 +11,7 @@ The immediate focus is [chemicals -> human health](../chemical_health/README.md)
 | [Data readiness](DATA_READINESS.md) | Available evidence, immediate gaps and later integration requirements |
 | [Pre-harvest findings](PREHARVEST_FINDINGS.md) | Product declarations, source equations, applicable conditions and hazard-reference limits |
 | [Retail inputs and fruit catalogue](RETAIL_CATALOGUE_FINDINGS.md) | Bounded FairPrice/manufacturer acquisition, declaration identity checks, selection and fruit attribute comparisons |
+| [Product compounds, pairs and crop effects](PRODUCT_CHEMISTRY_FINDINGS.md) | Seven-product declaration map, all 21 pairs, conditional class findings, source-qualified growing-crop effects and missing outcome links |
 | [Acquired-data findings](ACQUIRED_DATA_FINDINGS.md) | Reconciled original batch: 52 files, 27 sources and 340 profiled tables |
 | [Hypothesis findings](HYPOTHESIS_FINDINGS.md) | The 140-question exploratory register, results and data gaps |
 | [Residue correlations and clusters](RESIDUE_CORRELATIONS.md) | Concentration associations, K-means/EM fits, stability and interpretation limits |

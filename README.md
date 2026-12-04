@@ -4,12 +4,13 @@ Repository status reviewed: 2 December 2026.
 
 FLORA researches how agricultural chemicals may affect human health and, later, how cultivation choices can prevent harmful outcomes.
 
-**Current T1 focus: chemicals -> human health.** Identify substances precisely, organise health evidence by endpoint, route, dose and duration, and study documented transformations and mixture effects. Start with the [chemical-health research guide](docs/research/chemical_health/README.md), [T1 specification](docs/specifications/T1_FOOD_ASSESSMENT.md) and [current work](docs/TODO.md).
+**Current T1 work: chemical-health evidence and product/compound/crop mapping.** Identify substances precisely, organise health evidence by endpoint, route, dose and duration, and map product declarations, conditional incompatibilities and growing-crop effects. Start with the [chemical-health research guide](docs/research/chemical_health/README.md), [T1 specification](docs/specifications/T1_FOOD_ASSESSMENT.md) and [current work](docs/TODO.md).
 
 The later integration is **products -> chemicals -> crop/food -> human health**. Its farming window runs from planting through harvest, inclusive. Post-harvest washing, storage, transport and preparation are excluded as assessment factors. Washing varies by product and method, so it is not a baseline.
 
 ## What exists
 
+- [Product/compound/pair/crop EDA](docs/research/reports/PRODUCT_CHEMISTRY_FINDINGS.md): seven growing products, 15 partial declarations, all 21 product pairs, seven conditional class findings and eleven crop-evidence records. All pair compatibility verdicts and exact-product harvest outcomes remain unknown.
 - [Retail inputs and fruit pilot](docs/research/reports/RETAIL_CATALOGUE_FINDINGS.md): four gardening-input listings and three fruit listings, exact identity/declaration checks, a terminal selector and fruit attribute comparisons. Crop outcomes, residues and human risk remain unknown.
 - Source inventories, downloaded scientific datasets and source-specific EDA. The original completed batch contains 52 files from 27 source IDs; later batches have separate manifests.
 - [Pre-harvest catalogue, equation and hazard EDA](docs/research/reports/PREHARVEST_FINDINGS.md), including three reviewed formulations, 252 aqueous/phase equations and condition-specific findings.

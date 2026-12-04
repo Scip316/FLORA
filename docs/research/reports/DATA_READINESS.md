@@ -16,6 +16,7 @@ Updated: 2 December 2026. Immediate focus: **chemicals -> human health**.
 | [Pre-harvest EDA](PREHARVEST_FINDINGS.md) | Product declarations, identity gaps, 252 aqueous/phase equations and six condition records | Not a general farming-mixture reaction or risk dataset |
 | Maintained monitoring/hypothesis findings | Residue occurrence, exploratory associations and reporting-state analysis | Unknown treatment stage and missing application/exposure links prevent causal attribution |
 | Historical T1 retrieval | Traceable lookup and limited applied-ingredient mass arithmetic | Post-harvest orange examples; no validated health prediction |
+| [Product/compound/pair/crop EDA](PRODUCT_CHEMISTRY_FINDINGS.md) | 15 declaration rows for seven products, 21 pair rows, seven class findings, eleven crop records; one related full field paper and one publisher abstract | Incomplete formulations; no proven compatible/incompatible inventory pair; no exact-product harvest outcomes or human-risk prediction |
 | [Retail input/fruit pilot](RETAIL_CATALOGUE_FINDINGS.md) | Seven listings, six partial declarations, a reviewed product-to-malathion identity link and fruit attribute comparisons from twelve snapshots | No matched application histories, crop-health outcomes, harvest residues or human-risk labels; source marketing claims remain claims |
 
 Separate batch manifests remain authoritative. Discovery counts and literature leads are not acquisition counts.

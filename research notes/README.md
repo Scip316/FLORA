@@ -25,6 +25,8 @@ The notebook exporter and complete source/pathway research tables are maintained
 
 ## Acquisition and reproducibility
 
+Product mapping uses a separate [chemistry/crop source plan](acquisition/product_chemistry_source_plan.csv), [manifest](acquisition/product_chemistry_source_manifest.csv), [additional chemical-stability rule](notes/product_chemistry_rules.csv) and [eleven crop-evidence records](notes/product_crop_effects.csv). Existing six pre-harvest interaction records are referenced rather than copied. Full paper, publisher abstract, product claims and historical label precautions retain distinct evidence types; failed and alternate routes remain explicit.
+
 The separate retail [source plan](acquisition/retail_source_plan.csv) and [manifest](acquisition/retail_source_manifest.csv) preserve twelve HTML snapshots, including two unsuccessful numeric-route product probes. Seven usable retail listings support the [input/fruit pilot](../docs/research/reports/RETAIL_CATALOGUE_FINDINGS.md). Manufacturer declarations and retail listings retain distinct source identities; no fruit growing history or measured residue is inferred.
 
 [Original acquisition manifest](acquisition/acquisition_manifest.csv), [pre-harvest manifest](acquisition/preharvest_source_manifest.csv), [chemistry manifest](acquisition/chemistry_formula_manifest.csv) and the [orange source manifest](../data/catalogues/manufacturer_source_manifest.csv) describe separate batches. The [AChE case plan](acquisition/chemical_health_case_plan.csv) defines 12 required assets plus two optional assessment-PDF routes with explicit access failures. Discovery-time access descriptions are historical; manifests establish local acquisition status.

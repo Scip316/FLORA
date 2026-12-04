@@ -2,7 +2,7 @@
 
 Updated: 2 December 2026.
 
-FLORA is an agricultural research and decision-support project. T1 investigates chemicals and potential human-health effects; later it will connect those findings to products, crops and preventive cultivation choices. T2 is a deferred crop-planning workstream.
+FLORA is an agricultural research and decision-support project. T1 investigates chemicals and potential human-health effects, with bounded product/compound/pair/crop evidence maps now implemented. Matched preventive cultivation predictions remain to validate. T2 is a deferred crop-planning workstream.
 
 ## Immediate research goal
 
@@ -19,6 +19,8 @@ The agricultural assessment window is planting through harvest, inclusive. Futur
 Manufacturer labels identify declared composition and formulation versions. Traceable published examples or videos may provide provisional usage assumptions, with URLs, passages/timestamps, original units and uncertainty. Such examples are not observed farm averages, measured food residues or validated exposure defaults.
 
 ## Existing implementation
+
+The [product-chemistry notebook and CLI](research/reports/PRODUCT_CHEMISTRY_FINDINGS.md) map seven growing products to partial declarations, all 21 product pairs and source-qualified crop effects. Class restrictions, mechanisms and claims remain distinct from tested pairs and exact-product outcomes. Related field evidence for calcium nitrate on navel oranges and a banana/malathion publisher abstract do not identify the treatment or residues of a selected retail fruit.
 
 The [T1 executable](../T1_Pipeline/README.md) retrieves source-linked evidence and performs limited declared-ingredient mass arithmetic. Its orange scenarios are post-harvest and remain historical demonstrations. It does not enforce the future pre-harvest scenario boundary or predict health risk.
 

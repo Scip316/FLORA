@@ -4,7 +4,7 @@ Updated: 2 December 2026.
 
 ## 1 Immediate priority
 
-**Chemicals -> human health**, before integrating products and crop/food outcomes. Organise exact identities/formulas, endpoints, route, dose, duration, transformations, mixtures and uncertainty. The [T1 specification](specifications/T1_FOOD_ASSESSMENT.md) defines the research contract.
+Maintain **chemicals -> human health** evidence while developing the requested **product -> declared compounds, product-pair conditions and growing-crop effects** maps. Keep molecular identity, nutrient guarantees, source claims, label restrictions and measured results distinct. The [T1 specification](specifications/T1_FOOD_ASSESSMENT.md) defines the research contract.
 
 ## 2 Delivery order
 
@@ -25,6 +25,7 @@ Chemical identity and health evidence -> bounded EDA -> supported algorithm/mode
 | General reactions/health prediction | No acquired general experimental farming-mixture reaction dataset, validated health-risk score or trained T1 risk model. |
 | Retail input/fruit catalogue pilot | [Seven selectable listings](research/reports/RETAIL_CATALOGUE_FINDINGS.md): four growing inputs, three fruits, twelve source snapshots, six partial declarations and a reviewed maldison/malathion identity link. Fruit comparisons cover declared attributes; crop/exposure outcomes remain unknown. |
 | Full product-to-harvest integration, substitution, T2, app | Deferred; the separate catalogue/selection pilot above is implemented. |
+| Product/compound/pair/crop mapping | [Completed bounded EDA](research/reports/PRODUCT_CHEMISTRY_FINDINGS.md): seven products, 15 declarations, 21 pairs, seven partner-class findings and eleven crop records. One full related-chemical field paper and one publisher abstract; no exact-product harvest predictions or safe-pair verdicts. |
 
 Batch totals describe their separate manifests, not a deduplicated grand total of independent datasets. Formula identity and reference-value links do not establish human exposure or causality.
 
@@ -35,7 +36,7 @@ Batch totals describe their separate manifests, not a deduplicated grand total o
 3. Resolve exact-form gaps for nitrite, ammonium and copper octanoate. The exact-CAS malaoxon study match is still absent in the old OpenFoodTox snapshot; separately acquired primary AChE data now provide a local quantitative malaoxon case.
 4. Acquire a compatible single-agent/mixture response matrix and independent transformation data. The new case retains condition-specific pathway/impurity/mixture findings and current EU/JMPR reference differences; none establishes a universal conversion or toxicity multiplier.
 5. Keep the two bounded assay-response models restricted to their exact chemical, deposited protocol and observed concentration range. Validate any later human-risk target separately before emitting risk levels; unsupported requests remain unknown.
-6. Extend the bounded retail catalogue with reviewed formulation versions and crop-compatible source labels. The selector already links a reviewed product declaration to chemical evidence; matched applications, uptake, transformation, crop health and harvest-residue outcomes remain to collect before any cultivation/risk prediction.
+6. Extend the completed product/compound/pair/crop maps: resolve Gro-Plus Gardens composition, the 130 G pack identity and nutrient forms; acquire exact-product mixing studies and matched planting-to-harvest outcomes. The banana abstract supplies a protocol only; full trial data are still needed. Keep related calcium-nitrate evidence separate from the Calcinit double-salt formulation.
 
 ## 3 Cultivation boundary for later integration
 
