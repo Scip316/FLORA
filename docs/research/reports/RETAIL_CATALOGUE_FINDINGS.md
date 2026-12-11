@@ -72,9 +72,9 @@ Storage, peeling and other retail preparation text remain post-harvest backgroun
 From the repository root with the pinned EDA dependencies:
 
 ~~~powershell
-python -B downloads/acquire_retail_catalogue.py --sample
+python -B downloads/download.py retail --sample
 python -B EDA/scripts/notebook_support.py retail_catalogue --rebuild --sample
-python -B downloads/acquire_retail_catalogue.py
+python -B downloads/download.py retail
 python -B EDA/scripts/notebook_support.py retail_catalogue --rebuild
 python -B T1_Pipeline/products.py search Horti --role growing_input
 python -B T1_Pipeline/products.py search banana --role fruit
@@ -85,7 +85,7 @@ python -B T1_Pipeline/products.py trace --product FP_175093 --fruit FP_13135270
 
 The original chemistry synonym snapshot and curated chemical evidence are prerequisites for declaration/trace validation; they retain their existing acquisition contracts. The downloader validates exact product schema/identity before publishing new snapshots, preserves existing matching snapshots, records per-source failures and never overwrites unrecognised raw bytes.
 
-Generated CSV/JSON exports live under EDA/tables/retail_catalogue/, with sample/ separate. Curated declarations are in [retail_declarations.csv](../../../data/catalogues/retail_declarations.csv). Analysis code and the inline chart live only in the notebook; the terminal command loads tagged definitions without rebuilding EDA. It checks input fingerprints and refuses stale exports.
+Generated CSV/JSON exports live under data/derived/T1/retail_catalogue/, with sample/ separate. Curated declarations are in [retail_declarations.csv](../../../data/catalogues/retail_declarations.csv). Analysis code and the inline chart live only in the notebook; the terminal command loads tagged definitions without rebuilding EDA. It checks input fingerprints and refuses stale exports.
 
 ## What is still needed
 

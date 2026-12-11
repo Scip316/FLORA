@@ -1,0 +1,78 @@
+﻿source_id,file_name,url,landing_url
+DB021,climate.xlsx,https://dataverse.cirad.fr/api/access/datafile/33980?format=original,https://doi.org/10.18167/DVN1/XWSCXO
+DB021,management.xlsx,https://dataverse.cirad.fr/api/access/datafile/33982?format=original,https://doi.org/10.18167/DVN1/XWSCXO
+DB021,banana_cycle_1.xlsx,https://dataverse.cirad.fr/api/access/datafile/33981?format=original,https://doi.org/10.18167/DVN1/XWSCXO
+DB021,4.banana_cycle_2.tab; 5.banana_cycle_3.tab; 6.cover_crop.tab; 7.Soil_N.tab,,https://doi.org/10.18167/DVN1/XWSCXO
+DB022,banana_irrigation_dataset_v1.csv; README_dataset.txt,,https://data.mendeley.com/datasets/wyhw7zyxmm/1
+DB023,peerj-14-21912-s003.xlsx,https://doi.org/10.7717/peerj.21912/supp-3,https://doi.org/10.7717/peerj.21912
+DB028,ADME_Parameters.xlsx,https://ice.ntp.niehs.nih.gov/downloads/DataonICE/ADME_Parameters.xlsx,https://ice.ntp.niehs.nih.gov/downloads/DataonICE/
+DB028,Cancer.xlsx,https://ice.ntp.niehs.nih.gov/downloads/DataonICE/Cancer.xlsx,https://ice.ntp.niehs.nih.gov/downloads/DataonICE/
+DB028,Endocrine.xlsx,https://ice.ntp.niehs.nih.gov/downloads/DataonICE/Endocrine.xlsx,https://ice.ntp.niehs.nih.gov/downloads/DataonICE/
+DB028,DART.xlsx,https://ice.ntp.niehs.nih.gov/downloads/DataonICE/DART.xlsx,https://ice.ntp.niehs.nih.gov/downloads/DataonICE/
+DB040,DB_Processing_factors_v2.xlsx,,https://zenodo.org/records/6827098
+DB012,Ready Reckoner for NPK application.xlsx,https://nrcb.org.in/oldwebsite/pdf/Ready%20Reckoner%20for%20NPK%20application.xlsx,https://nrcb.org.in/Pages/databases
+DB001,D3.1 - Data base (UPDATED).zip,,https://zenodo.org/records/20178342
+DB046,media-1.xlsx / supplementary Tables S1-S9 (preprint version),,https://pmc.ncbi.nlm.nih.gov/articles/PMC11601348/
+DB034,DrugMatrix Histopathology; ClinicalChemistry Hematology; assay data; array-label spreadsheet,,https://cebs-ext.niehs.nih.gov/cebs/paper/15670
+DB024,Agricultural daily weather response,,https://power.larc.nasa.gov/docs/services/api/temporal/daily/
+DB051,Raw GCMS data_Musa fruit quality.xlsx,,https://data.mendeley.com/datasets/rntnvdyb8s/1
+DB051,Raw LCMS data_Musa fruit quality.xlsx,,https://data.mendeley.com/datasets/rntnvdyb8s/1
+DB053,ECVAM_Ames_positives_DB.xls,ftp://cidportal.jrc.ec.europa.eu/jrc-opendata/EURL-ECVAM/datasets/genotox/ECVAM_Ames_positives_DB.xls,https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/EURL-ECVAM/datasets/genotox/instructions.pdf
+DB053,Ames-negative database (repository title; exact filename pending),,https://doi.org/10.2905/JRC.XJC81N0
+DB054,DILIrank2.xlsx,https://www.fda.gov/media/113052/download?attachment,https://www.fda.gov/science-research/liver-toxicity-knowledge-base-ltkb/drug-induced-liver-injury-rank-dilirank-20-dataset
+DB055,toxics-12-00481-s001.zip,https://pmc.ncbi.nlm.nih.gov/articles/instance/11281031/bin/toxics-12-00481-s001.zip,https://pmc.ncbi.nlm.nih.gov/articles/PMC11281031/
+DB057,elements_2003_2017.zip,https://www.fda.gov/media/151752/download?attachment,https://www.fda.gov/food/fda-total-diet-study-tds/fda-total-diet-study-tds-1991-2017
+DB057,radionuclides_2003_2017.zip,https://www.fda.gov/media/149818/download?attachment,https://www.fda.gov/food/fda-total-diet-study-tds/fda-total-diet-study-tds-1991-2017
+DB057,pesticides_2003_2017.zip,https://www.fda.gov/media/149821/download?attachment,https://www.fda.gov/food/fda-total-diet-study-tds/fda-total-diet-study-tds-1991-2017
+DB058,PFAS_TDS_2024.xlsx,https://www.fda.gov/media/190254/download?attachment,https://www.fda.gov/food/environmental-contaminants-food/analytical-results-testing-food-pfas-environmental-contamination
+DB060,microbial_metabolites.csv.zip,https://exposome-explorer.iarc.fr/system/downloads/current/microbial_metabolites.csv.zip,https://exposome-explorer.iarc.fr/downloads
+DB060,concentrations.csv.zip,https://exposome-explorer.iarc.fr/system/downloads/current/concentrations.csv.zip,https://exposome-explorer.iarc.fr/downloads
+DB066,PhyFoodComp_1.0.xlsx,https://www.fao.org/fileadmin/templates/food_composition/documents/PhyFoodComp_1.0.xlsx,https://www.fao.org/infoods/infoods/tables-and-databases/faoinfoods-databases/en/
+DB067,WAFCT_2019.xlsx,https://www.fao.org/fileadmin/user_upload/faoweb/2020/WAFCT_2019.xlsx,https://www.fao.org/infoods/infoods/tables-and-databases/faoinfoods-databases/en/
+DB068,Flav_R03-3.accdb,https://ndownloader.figshare.com/files/43636305,https://catalog.data.gov/dataset/usda-database-for-the-flavonoid-content-of-selected-foods-release-3-3-march-2018
+DB069,Ciqual 2025 composition export (exact XLSX filename pending),,https://doi.org/10.57745/RDMHWY
+DB070,McCance_Widdowsons_Composition_of_Foods_Integrated_Dataset_2021..xlsx,https://assets.publishing.service.gov.uk/media/60538b91e90e07527df82ae4/McCance_Widdowsons_Composition_of_Foods_Integrated_Dataset_2021..xlsx,https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+DB078,2024.06.05_Quality_Determination.xlsx,https://datadryad.org/downloads/file_stream/4803597,https://datadryad.org/dataset/doi:10.5061/dryad.wm37pvn33
+DB078,Irrigation_Data_1-4.xlsx,,https://datadryad.org/dataset/doi:10.5061/dryad.wm37pvn33
+DB078,Photosynthetic_Data.xlsx,,https://datadryad.org/dataset/doi:10.5061/dryad.wm37pvn33
+DB078,Statistics_Table_of_Leaf__Stem_and_Fruit_Weight.xlsx,,https://datadryad.org/dataset/doi:10.5061/dryad.wm37pvn33
+DB079,Raw data Dosing Experiment.xlsx,https://zenodo.org/records/17794636/files/Raw%20data%20Dosing%20Experiment.xlsx?download=1,https://zenodo.org/records/17794636
+DB085,Survey-of-patulin-in-apple-juice-and-other-apple-products_Report.pdf,https://www.foodstandards.gov.au/sites/default/files/2023-12/Survey-of-patulin-in-apple-juice-and-other-apple-products_Report.pdf,https://www.foodstandards.gov.au/publications/patulin
+DB086,S112_FCCMIGEX.csv,https://zenodo.org/records/15852269/files/S112_FCCMIGEX.csv?download=1,https://zenodo.org/records/15852269
+DB086,S112_FCCMIGEX.xlsx,https://zenodo.org/records/15852269/files/S112_FCCMIGEX.xlsx?download=1,https://zenodo.org/records/15852269
+DB087,FCCdb_201130_v5_Zenodo.xlsx,,https://zenodo.org/records/4296944
+DB090,2025 Competent Authority Report GB and NI Annual Data.ods,https://s3.eu-west-1.amazonaws.com/data.defra.gov.uk/PRIF/2025+Competent+Authority+Report+GB+and+NI+Annual+Data.ods,https://www.data.gov.uk/dataset/5d5028ef-9918-4ab7-8755-81f3ad06f308/pesticide-residues-in-food
+DB091,Donnees_BPA_EAT2_LHN.XLSX,https://www.anses.fr/fr/system/files?file=Donnees_BPA_EAT2_LHN.XLSX,https://www.anses.fr/fr/article/les-etudes-de-lalimentation-totale-eat
+DB091,EAT2 interregional exposure annex (published label; filename pending),,https://www.anses.fr/fr/article/les-etudes-de-lalimentation-totale-eat
+DB093,es3c06685_si_001.pdf,https://pmc.ncbi.nlm.nih.gov/articles/instance/11137871/bin/es3c06685_si_001.pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC11137871/
+DB095,Table_S5_PFAS_in_Land-Applied_Biosolids_Streets.xlsx (spelling/hyphen to verify),,https://pmc.ncbi.nlm.nih.gov/articles/PMC13373352/
+DB096,2024-04-23_Occurrence_of_cadmium_in_prepared_foods_of_BfR_MEAL_study.xlsx,https://www.bfr.bund.de/cm/343/2024-04-23_Occurrence_of_cadmium_in_prepared_foods_of_BfR_MEAL_study.xlsx,https://www.bfr.bund.de/forschung/forschungsfelder/forschung-zu-expositionsschaetzung/meal-studie/
+DB096,2024-04-23_Occurrence_of_arsenic_in_prepared_foods_of_BfR_MEAL_study.xlsx,https://www.bfr.bund.de/cm/343/2024-04-23_Occurrence_of_arsenic_in_prepared_foods_of_BfR_MEAL_study.xlsx,https://www.bfr.bund.de/forschung/forschungsfelder/forschung-zu-expositionsschaetzung/meal-studie/
+DB097,SampleData2024.zip,https://www.fda.gov/media/195049/download?attachment,https://www.fda.gov/food/pesticides/pesticide-residue-monitoring-report-and-data-fy-2024
+DB097,ReferenceFiles2024.zip,https://www.fda.gov/media/195047/download?attachment,https://www.fda.gov/food/pesticides/pesticide-residue-monitoring-report-and-data-fy-2024
+DB098,CFIA_fruit_vegetables_2009_2010.csv,https://open.canada.ca/data/dataset/33cebf9e-c10c-437e-bea4-8080ec1a89c5/resource/4333c385-e684-47cc-82b0-38dfa2a43409/download/fsap-chem-ts-pesticides-residues-in-fresh-fruit-and-vegetables_2009-2010_paaspa-chem-ec-residus-.csv,https://open.canada.ca/data/en/dataset/33cebf9e-c10c-437e-bea4-8080ec1a89c5
+DB099,annual_residue_data_2023.xlsx,https://www.cdpr.ca.gov/wp-content/uploads/2025/07/annual_residue_data_2023.xlsx,https://www.cdpr.ca.gov/report/2023-california-pesticide-residue-monitoring-program-report/
+DB100,toxics-12-00269-s001.zip,https://pmc.ncbi.nlm.nih.gov/articles/instance/11054258/bin/toxics-12-00269-s001.zip,https://pmc.ncbi.nlm.nih.gov/articles/PMC11054258/
+DB101,fertilizer_registrations.json,https://data.moa.gov.tw/Service/OpenData/FromM/FertilizerData.aspx,https://data.moa.gov.tw/open_detail.aspx?id=035
+DB102,es303525x_si_001.xlsx,https://ndownloader.figshare.com/files/4065586,https://doi.org/10.1021/es303525x
+DB102,figshare_metadata.json,https://api.figshare.com/v2/articles/2423794,https://doi.org/10.1021/es303525x
+DB103,Plant_dissipation_data_August_2017.xlsx,https://www.mdpi.com/2306-5729/2/3/28/s1,https://doi.org/10.3390/data2030028
+DB044,product.zip,https://www3.epa.gov/pesticides/PPISdata/product.zip,https://www.epa.gov/ingredients-used-pesticide-products/ppis-download-product-information-data
+DB044,formula.zip,https://www3.epa.gov/pesticides/PPISdata/formula.zip,https://www.epa.gov/ingredients-used-pesticide-products/ppis-download-product-information-data
+DB044,chemcas.zip,https://www3.epa.gov/pesticides/PPISdata/chemcas.zip,https://www.epa.gov/ingredients-used-pesticide-products/ppis-download-product-information-data
+DB044,chemname.zip,https://www3.epa.gov/pesticides/PPISdata/chemname.zip,https://www.epa.gov/ingredients-used-pesticide-products/ppis-download-product-information-data
+DB044,prodsite.zip,https://www3.epa.gov/pesticides/PPISdata/prodsite.zip,https://www.epa.gov/ingredients-used-pesticide-products/ppis-download-product-information-data
+DB044,sitename.zip,https://www3.epa.gov/pesticides/PPISdata/sitename.zip,https://www.epa.gov/ingredients-used-pesticide-products/ppis-download-product-information-data
+DB044,ppis_dictionary_2021.pdf,https://www.epa.gov/sites/default/files/2021-01/documents/ppis-data-dictionary.pdf,
+DB097,DataDictionary2024.pdf,https://www.fda.gov/media/195056/download?attachment,
+DB040,Annex D_DB_Processing_v5.xlsx,https://zenodo.org/records/15363279/files/Annex%20D_DB_Processing_v5.xlsx?download=1,https://zenodo.org/records/15363279
+DB005,OFT3.0 export repository.xlsx,https://zenodo.org/records/19388272/files/OFT3.0%20export%20repository.xlsx?download=1,https://zenodo.org/records/19388272
+DB087,FCCdb_201130_v5_Zenodo.xlsx,https://zenodo.org/records/4296944/files/FCCdb_201130_v5_Zenodo.xlsx?download=1,https://zenodo.org/records/4296944
+DB001,D3.1 - Data base (UPDATED).zip,https://zenodo.org/records/20178342/files/D3.1%20-%20Data%20base%20(UPDATED).zip?download=1,https://zenodo.org/records/20178342
+DB004,ATG_mixtures_upload.xlsx,https://raw.githubusercontent.com/USEPA/CompTox-ToxCast-mixtures/main/input/ATG_mixtures_upload.xlsx,https://github.com/USEPA/CompTox-ToxCast-mixtures
+DB004,pfas.csv,https://raw.githubusercontent.com/USEPA/CompTox-ToxCast-mixtures/main/input/pfas.csv,https://github.com/USEPA/CompTox-ToxCast-mixtures
+DB004,README.md,https://raw.githubusercontent.com/USEPA/CompTox-ToxCast-mixtures/main/README.md,
+DB021,banana_cycle_2.xlsx,https://dataverse.cirad.fr/api/access/datafile/33978?format=original,https://doi.org/10.18167/DVN1/XWSCXO
+DB021,banana_cycle_3.xlsx,https://dataverse.cirad.fr/api/access/datafile/33983?format=original,https://doi.org/10.18167/DVN1/XWSCXO
+DB021,cover_crop.xlsx,https://dataverse.cirad.fr/api/access/datafile/33984?format=original,https://doi.org/10.18167/DVN1/XWSCXO
+DB021,Soil_N.xlsx,https://dataverse.cirad.fr/api/access/datafile/33979?format=original,https://doi.org/10.18167/DVN1/XWSCXO

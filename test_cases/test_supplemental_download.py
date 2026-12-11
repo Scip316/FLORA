@@ -13,7 +13,7 @@ from unittest.mock import patch
 
 from pypdf import PdfWriter
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'downloads'))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'downloads/sources'))
 import acquire as shared
 import acquire_manufacturer_sources as supplemental
 

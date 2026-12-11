@@ -30,6 +30,8 @@ htmlcov/
 # Keep catalogues, manifests, templates, scripts and research notes versionable.
 /data/raw/
 /data/processed/
+/data/derived/*/*
+!/data/derived/*/README.md
 /EDA/tables/
 # Charts belong inline in notebooks; ignore accidental standalone exports.
 /EDA/figures/
@@ -38,6 +40,19 @@ htmlcov/
 /EDA/workbooks/
 /EDA/metadata/
 /EDA/*.json
+
+# Dataset database/columnar files wherever a local export is placed.
+# Download inventories, authored curated inputs and blank templates stay versioned.
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.parquet
+*.arrow
+*.feather
+*.h5
+*.hdf5
 
 # Interrupted downloads/writes and editor temporary files
 *.part

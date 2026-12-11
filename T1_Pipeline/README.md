@@ -1,6 +1,6 @@
 # T1 product comparison and evidence retrieval
 
-Updated: 6 December 2026.
+Updated: 11 December 2026.
 
 T1 compares Product A and Product B through disclosed ingredients, individual health evidence, documented interactions and supported crop/human consequences. Its agricultural window is planting through harvest. The [current contract](../docs/specifications/T1_FOOD_ASSESSMENT.md) and [findings](../docs/research/reports/PRODUCT_FRUIT_HEALTH_CHAIN_FINDINGS.md) define the evidence boundary.
 
@@ -42,12 +42,14 @@ python -B EDA/scripts/notebook_support.py product_chain --rebuild --sample
 python -B EDA/scripts/notebook_support.py product_chain --rebuild
 ~~~
 
-Raw bytes are reused in place. Generated tables remain under `EDA/tables/product_chain/`, with separate sample outputs. Canonical analysis lives in the notebook and charts render inline.
+Raw bytes are reused in place. Generated tables remain under `data/derived/T1/product_chain/`, with separate sample outputs. Canonical analysis lives in the notebook and charts render inline.
 
 ## Bounded assay prototype
 
 `health_case.py` exposes the [malathion/malaoxon laboratory-response case](../docs/research/reports/MALATHION_MALAOXON_FINDINGS.md). Its chemical, assay and concentration constraints remain applicable; it is not a human-risk or cultivation model.
 
-The older `assess.py`/Excel demonstration and its source-labelled orange records are retained for source reproduction under the [consolidated-data contract](../docs/research/notes/T1_DATA_CONTRACT.md). They do not implement the current A/B preharvest workflow. Active usage instructions are the selector commands above.
-
 The [linked reference database](../docs/research/reports/LINKED_DATASET_FINDINGS.md) is generated separately by `linked_databases`. It supplies CSV/SQLite research joins and does not add a validated human-risk model or automatically change the existing selector's output.
+
+The additional [product/component/reaction database](../docs/research/reports/PRODUCT_REACTION_DATABASE_FINDINGS.md), built by `product_reaction_database`, copies those reference tables and adds external product-register, soil-fate, PubChem and predicted-transformation records. Its CSVs and SQLite views expose qualified links and unknown consequences; the existing selector retains its established inputs.
+
+Past delivery changes and reproduction references are in [LEGACY.md](../docs/LEGACY.md).

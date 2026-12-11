@@ -96,8 +96,8 @@ The prototype returns assay_response_only for supported within-range requests an
 From the repository root, after installing the pinned EDA dependencies:
 
 ~~~powershell
-python -B downloads/acquire_health_case.py --core --dry-run
-python -B downloads/acquire_health_case.py --core
+python -B downloads/download.py health-case --core --dry-run
+python -B downloads/download.py health-case --core
 python -B EDA/scripts/notebook_support.py malathion_case --rebuild --sample
 python -B EDA/scripts/notebook_support.py malathion_case --rebuild
 python -B T1_Pipeline/health_case.py --cas 1634-78-2 --evidence
@@ -107,7 +107,7 @@ python -B T1_Pipeline/health_case.py --cas 1634-78-2 --assay 1347397 --concentra
 
 The assay example gives approximately **48.37% normalised AChE inhibition**, with human_risk_level=null. The human-risk request returns unknown. Neither output describes ingestion of a food containing 5 uM of a chemical.
 
-The notebook generates complete CSVs, a transparent assay_response_model.json, summaries, input hashes and validation under EDA/tables/malathion_case/; sample/ is separate. Charts render inline. The terminal command imports the notebook definitions without rerunning EDA. The existing orange retrieval executable and consolidated-data contract are unchanged.
+The notebook generates complete CSVs, a transparent assay_response_model.json, summaries, input hashes and validation under data/derived/T1/malathion_case/; sample/ is separate. Charts render inline. The terminal command imports the notebook definitions without rerunning EDA. The existing orange retrieval executable and consolidated-data contract are unchanged.
 
 ## Remaining work
 

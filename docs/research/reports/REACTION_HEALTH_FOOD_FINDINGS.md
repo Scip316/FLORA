@@ -75,8 +75,8 @@ Health Canada's dimethoate Table 1 prints an inconsistent CAS number. It is pres
 ## Reproduce and verify
 
 ~~~powershell
-python -B downloads/acquire_reaction_health.py --dry-run
-python -B downloads/acquire_reaction_health.py --sample
+python -B downloads/download.py reaction-health --dry-run
+python -B downloads/download.py reaction-health --sample
 python -B EDA/scripts/notebook_support.py reaction_health --rebuild --sample
 python -B EDA/scripts/notebook_support.py reaction_health --rebuild
 python -B -m unittest discover -s test_cases -q
@@ -84,7 +84,7 @@ python -B -m unittest discover -s test_cases -q
 
 The downloader reuses immutable raw snapshots in `data/raw/reaction_health/`. Its full plan also retries failed routes; use `--assets` to select an affected route. The first representative acquisition exposed a blocked publisher metaldehyde PDF. The current sample uses its verified public PMC HTML alternative and passes all three source checks; the failed original route stays in the full manifest. No original raw asset or older curated table is replaced.
 
-Analysis code, previews, interpretation and charts live together in the notebook. Complete tables, fingerprints and validation are under `EDA/tables/reaction_health/`, with separate `sample/` outputs. Curated source reviews, claims, observations, reference values, targets and searches are versionable; raw files, generated tables and audits remain ignored. No standalone chart file is created. Sample/full notebook execution passed. The reaction/health regression checks passed; earlier test sources were unchanged. The [test guide](../../../test_cases/README.md) records the maintained suite. The final audit is `EDA/metadata/reaction_health_review_2026-12-06.json` and records source, notebook and record-level reconciliation checks.
+Analysis code, previews, interpretation and charts live together in the notebook. Complete tables, fingerprints and validation are under `data/derived/T1/reaction_health/`, with separate `sample/` outputs. Curated source reviews, claims, observations, reference values, targets and searches are versionable; raw files, generated tables and audits remain ignored. No standalone chart file is created. Sample/full notebook execution passed. The reaction/health regression checks passed; earlier test sources were unchanged. The [test guide](../../../test_cases/README.md) records the maintained suite. The final audit is `EDA/metadata/reaction_health_review_2026-12-06.json` and records source, notebook and record-level reconciliation checks.
 
 All fifteen notebooks pass v4.5 schema, compilation and definition-import checks; only the new reaction/health notebook was reexecuted for this final validation. Five hundred acquired raw assets across separate manifests pass hash/size checks, including the 21 new assets. Sample/full profiles, pair rows, claims, observations and reference values reconcile; original declarations match while sample evidence links retain their selected context. Three existing terminal workflows remain functional. Earlier scientific CSVs retain only the two previously verified metadata differences. The user's `.gitignore` addition was preserved. No staging, commit or push was performed.
 

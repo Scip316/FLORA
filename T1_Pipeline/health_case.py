@@ -21,7 +21,7 @@ def main(argv=None):
     parser.add_argument("--unit", default="uM")
     parser.add_argument("--purpose", default="assay_response", choices=["assay_response", "human_risk", "mixture"])
     parser.add_argument("--evidence", action="store_true", help="Retrieve source-qualified mechanisms/reference contexts")
-    parser.add_argument("--model", type=Path, default=ROOT / "EDA/tables/malathion_case/assay_response_model.json")
+    parser.add_argument("--model", type=Path, default=ROOT / "data/derived/T1/malathion_case/assay_response_model.json")
     args = parser.parse_args(argv)
     case = load_module("malathion_case")
     if args.evidence:

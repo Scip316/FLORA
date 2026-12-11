@@ -8,7 +8,7 @@ from unittest.mock import patch
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'EDA/scripts'))
-sys.path.insert(0,str(ROOT/'downloads'))
+sys.path.insert(0,str(ROOT/'downloads/sources'))
 from notebook_support import load_module
 import acquire_retail_collection as rc
 m=load_module('retail_collection')

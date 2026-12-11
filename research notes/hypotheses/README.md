@@ -32,7 +32,7 @@ python EDA/scripts/notebook_support.py hypothesis_eda --rebuild --sample
 python EDA/scripts/notebook_support.py hypothesis_eda --rebuild
 ```
 
-The representative sample exercises a within-food comparison, a paired chemical concentration, processing, a plot-level crop association, the explicit metabolite-link adapter and both clustering methods. Full results go to `EDA/tables/hypotheses/`, charts directly in the topic notebook, and the review workbook to `EDA/workbooks/hypothesis_eda.xlsx`. Sample outputs remain under `EDA/tables/hypotheses/sample/` and do not count as full-pass evidence.
+The representative sample exercises a within-food comparison, a paired chemical concentration, processing, a plot-level crop association, the explicit metabolite-link adapter and both clustering methods. Full results go to `data/derived/T1/hypotheses/`, charts directly in the topic notebook, and the review workbook to `EDA/workbooks/hypothesis_eda.xlsx`. Sample outputs remain under `data/derived/T1/hypotheses/sample/` and do not count as full-pass evidence.
 
 The analysis reuses the existing source adapters, source files and prior tables. All original downloads are checked against the acquisition manifest; no raw measurements are overwritten. Unmatched chemical aliases, combined definitions, unresolved UUIDs and missing health links remain visible.
 

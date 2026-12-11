@@ -91,8 +91,8 @@ The acquisition manifest preserves three unsuccessful exploratory routes: a Hort
 Raw snapshots are immutable and separate from all earlier batches under `data/raw/retail_collection/`. The finite plan preserves every route. It is a dated snapshot, not an automatic live refresh. Re-running acquisition reuses matching snapshots and retains failures; use explicit asset IDs when only one route needs attention. The helper uses up to three independent download workers only through its batch function, with a single manifest writer. No downloaded script is executed. Fifteen original manufacturer label images are retained as source bytes in `.dat` assets; these are distinct from generated EDA charts, which remain inline with no standalone chart duplicates.
 
 ~~~powershell
-python -B downloads/acquire_retail_collection.py --dry-run
-python -B downloads/acquire_retail_collection.py
+python -B downloads/download.py collection --dry-run
+python -B downloads/download.py collection
 python -B EDA/scripts/notebook_support.py retail_collection --rebuild --sample
 python -B EDA/scripts/notebook_support.py retail_collection --rebuild
 python -B T1_Pipeline/products.py --collection search Horti
@@ -101,7 +101,7 @@ python -B T1_Pipeline/products.py --collection compounds FP_175829
 python -B T1_Pipeline/products.py --collection compounds FP_90045879
 ~~~
 
-Rebuilds require the pinned EDA dependencies and the earlier malathion synonym snapshot. Source declarations, direct declarations, label transcriptions, category scope, source plan/manifest, chemical identities and conflict reviews are versionable; raw files, generated tables and audit metadata remain ignored. Complete outputs are in `EDA/tables/retail_collection/`, with separate `sample/` results. Analysis code and charts live in the notebook. The `--collection` option supports search/show/compounds; existing pair/crop queries retain their original reviewed seven-product scope and are not automatically expanded into unsupported interactions.
+Rebuilds require the pinned EDA dependencies and the earlier malathion synonym snapshot. Source declarations, direct declarations, label transcriptions, category scope, source plan/manifest, chemical identities and conflict reviews are versionable; raw files, generated tables and audit metadata remain ignored. Complete outputs are in `data/derived/T1/retail_collection/`, with separate `sample/` results. Analysis code and charts live in the notebook. The `--collection` option supports search/show/compounds; existing pair/crop queries retain their original reviewed seven-product scope and are not automatically expanded into unsupported interactions.
 
 ## Remaining collection requirements
 

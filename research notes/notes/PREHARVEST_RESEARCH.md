@@ -12,6 +12,6 @@ Scope reviewed: 6 December 2026. These source records support current Product A/
 | [Acquisition plan](../acquisition/preharvest_source_plan.csv) | Expected assets, explicit routes, source-identity markers and request user agent where needed. |
 | [Acquisition manifest](../acquisition/preharvest_source_manifest.csv) | Current outcome per asset with path, hash, byte count and errors; separate from earlier batches. |
 
-Original source snapshots are under `data/raw/preharvest/`. Generated complete tables, provenance and validation are under `EDA/tables/preharvest/`, with separate sample outputs. The workbook previews long tables and points to complete CSVs. Reproduce with the [download guide](../../downloads/README.md) and [EDA guide](../../EDA/README.md).
+Original source snapshots are under `data/raw/preharvest/`. Generated complete tables, provenance and validation are under `data/derived/T1/preharvest/`, with separate sample outputs. The workbook previews long tables and points to complete CSVs. Reproduce with the [download guide](../../downloads/README.md) and [EDA guide](../../EDA/README.md).
 
 The [findings report](../../docs/research/reports/PREHARVEST_FINDINGS.md) documents coverage, equations, quality exceptions and next evidence needs. Keep source identifiers, original units, conditions, quantities and uncertainty. Missing evidence stays unknown; washing is not a baseline.

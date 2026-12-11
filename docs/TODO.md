@@ -1,6 +1,6 @@
 # FLORA: current work
 
-Updated: 6 December 2026.
+Updated: 11 December 2026.
 
 ## Target
 
@@ -17,7 +17,8 @@ Given Product A and Product B: identify disclosed ingredients, compare each iden
 | Structured outcomes | Eight extraction units from seven acquired assets: 83 crop/region rows, 929 source-list entries, fifteen clinical observations, two animal endpoints, fourteen harvested-fruit/context records and fourteen fitted field parameters |
 | Linked source datasets | Eighteen acquired assets from CPDat, ToxRefDB, selected ToxValDB sources, USDA PDP and Rhea/ChEBI; CSV and SQLite reference joins retain applicability limits |
 | Health references | Original OpenFoodTox extraction: 105 document entities and 32 reference-family records; additional clinical/crop observations remain separate |
-| Analysis delivery | Seventeen topic notebooks with inline charts, maintained Markdown findings and source-qualified selector queries |
+| Product/reaction database extension | 24 additional assets; APVMA external components, soil fate, source annotations and a 38,828-entry reaction/context catalogue with predictions labelled; [coverage](research/reports/PRODUCT_REACTION_DATABASE_FINDINGS.md) |
+| Analysis delivery | Nineteen topic notebooks with inline charts, maintained Markdown findings and source-qualified selector queries |
 | Quantitative prototype | Two bounded malathion/malaoxon assay-response models; no validated human-risk or farm recommendation model |
 
 See the [integrated findings](research/reports/PRODUCT_FRUIT_HEALTH_CHAIN_FINDINGS.md), [report index](research/reports/README.md) and [notebook guide](../EDA/README.md). Counts describe their stated source grain, not independent experiments or complete recipes.

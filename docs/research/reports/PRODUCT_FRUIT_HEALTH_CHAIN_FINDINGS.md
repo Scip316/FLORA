@@ -52,7 +52,7 @@ For the newly linked imidacloprid and salicylic-acid declarations, and reviewed 
 
 ## General product-combination table
 
-The complete generated table is [general_product_combinations.csv](../../../EDA/tables/product_chain/general_product_combinations.csv). It retains exact product IDs/names, declarations, resolved CAS sets, shared ingredients, conditional rules, related biological evidence, individual fruit-evidence contexts, source scope and unknown direct pair outcomes. Pair ordering is symmetric and each distinct pair appears once.
+The complete generated table is [general_product_combinations.csv](../../../data/derived/T1/product_chain/general_product_combinations.csv). It retains exact product IDs/names, declarations, resolved CAS sets, shared ingredients, conditional rules, related biological evidence, individual fruit-evidence contexts, source scope and unknown direct pair outcomes. Pair ordering is symmetric and each distinct pair appears once.
 
 | Product/partner context | Evidence retained | Fruit and human interpretation |
 |---|---|---|
@@ -81,10 +81,10 @@ To establish a harmful fruit-to-human link, compatible evidence must identify wh
 
 ## Reproduction and validation
 
-Use the pinned notebook environment and existing acquired sources. The [source helper](../../../downloads/acquire_product_chain.py) has a separate 27-route plan/manifest: 21 acquired assets and six failed routes. Database pages, discovery metadata and primary assessments remain different source kinds. No failed acquisition is counted as acquired evidence.
+Use the pinned notebook environment and existing acquired sources. The [source helper](../../../downloads/sources/acquire_product_chain.py) has a separate 27-route plan/manifest: 21 acquired assets and six failed routes. Database pages, discovery metadata and primary assessments remain different source kinds. No failed acquisition is counted as acquired evidence.
 
 ~~~powershell
-python -B downloads/acquire_product_chain.py --dry-run
+python -B downloads/download.py product-chain --dry-run
 python -B EDA/scripts/notebook_support.py retail_collection --rebuild
 python -B EDA/scripts/notebook_support.py reaction_health --rebuild
 python -B EDA/scripts/notebook_support.py product_chain --rebuild --sample

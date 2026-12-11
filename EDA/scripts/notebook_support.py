@@ -30,10 +30,12 @@ NOTEBOOKS = {
     "reaction_health": "EDA/notebooks/chemical_health/04_reactions_health_food.ipynb",
     "product_chain": "EDA/notebooks/preharvest/05_product_fruit_health_chain.ipynb",
     "linked_databases": "EDA/notebooks/chemical_health/05_linked_databases.ipynb",
+    "product_reaction_database": "EDA/notebooks/chemical_health/06_product_reaction_database.ipynb",
     "hypothesis_eda": "EDA/notebooks/monitoring/01_hypotheses.ipynb",
     "raw_fruit_eda": "EDA/notebooks/monitoring/02_concentrations_clusters.ipynb",
     "monitoring_followup": "EDA/notebooks/monitoring/03_reporting_origins.ipynb",
     "consolidate_assessment": "EDA/notebooks/retrieval/01_consolidated_evidence.ipynb",
+    "shared_datasets": "EDA/notebooks/source_coverage/04_shared_datasets.ipynb",
 }
 DEPENDENCIES = {
     "eda": [], "complete_eda": ["eda"], "finish_eda": ["eda", "complete_eda"],
@@ -46,7 +48,9 @@ DEPENDENCIES = {
     "reaction_health": [],
     "product_chain": [],
     "linked_databases": [],
+    "product_reaction_database": [],
     "raw_fruit_eda": ["hypothesis_eda", "complete_eda"],
+    "shared_datasets": [],
     "monitoring_followup": ["raw_fruit_eda"], "consolidate_assessment": ["eda"],
 }
 

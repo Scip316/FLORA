@@ -22,9 +22,9 @@ A representative PHREEQC/CAMEO/sulfur-label acquisition passed before the full b
 From the repository root:
 
 ~~~powershell
-python -B downloads/acquire_preharvest.py --dry-run
-python -B downloads/acquire_preharvest.py --sample
-python -B downloads/acquire_preharvest.py
+python -B downloads/download.py preharvest --dry-run
+python -B downloads/download.py preharvest --sample
+python -B downloads/download.py preharvest
 python -B EDA/scripts/notebook_support.py preharvest_products --rebuild --sample
 python -B EDA/scripts/notebook_support.py preharvest_products --rebuild
 python -B -m unittest discover -s test_cases -p test_preharvest_products.py -v
@@ -95,7 +95,7 @@ PANORAMIX's 823 existing assay/chemical/unit summary groups remain background me
 ## Outputs and validation
 
 - [Review workbook](../../../EDA/workbooks/preharvest_products.xlsx): CSV index and limits; long tables are explicitly previewed to 2,000 rows per sheet, with complete row counts and CSV paths.
-- [Complete CSV tables and validation](../../../EDA/tables/preharvest): 19 analysis tables plus input manifest, summary and validation JSON.
+- [Complete CSV tables and validation](../../../data/derived/T1/preharvest): 19 analysis tables plus input manifest, summary and validation JSON.
 - [Figure (inline notebook chart)](../../../EDA/notebooks/preharvest/01_products_reactions.ipynb): ingredient-declaration frequency and an explicitly illustrative speciation sensitivity; neither panel ranks health risk.
 - [Implementation](../../../EDA/notebooks/preharvest/01_products_reactions.ipynb) and [focused regression checks](../../../test_cases/test_preharvest_products.py).
 

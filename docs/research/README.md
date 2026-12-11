@@ -31,7 +31,7 @@ Topic collections retain their recorded review dates and access limits. They are
 ## Contracts and background
 
 - [T1 specification and source policy](../specifications/T1_FOOD_ASSESSMENT.md).
-- [Existing consolidated-data contract](notes/T1_DATA_CONTRACT.md).
+- [Past agreements and reproduction references](../LEGACY.md).
 - [Initial source review](notes/T1_SOURCE_REVIEW.md).
 - [Lifecycle review and stage map](notes/FRUIT_LIFECYCLE_RESEARCH.md).
 

@@ -1,11 +1,12 @@
 # Research findings and correlation tracking
 
-Repository status reviewed: 6 December 2026. Original study and analysis dates remain explicit in each report.
+Repository status reviewed: 8 December 2026. Original study and analysis dates remain explicit in each report.
 
 The current focus follows products, substances, interactions, growing food and human health together. These reports retain scientific findings, methods, correlations and limitations; the [work plan](../../TODO.md) sets priorities.
 
 | Report | Role |
 |---|---|
+| [Product/component/reaction database](PRODUCT_REACTION_DATABASE_FINDINGS.md) | Additional APVMA, soil-fate, PubChem and model datasets; SQLite/CSV product links, acquired reaction catalogue, qualified impacts and coverage gaps |
 | [Linked CSV and SQLite datasets](LINKED_DATASET_FINDINGS.md) | Acquired composition, toxicology, residue-monitoring and reaction data; checked identifiers, source grains, SQL examples and unresolved applicability |
 | [Product, fruit and health chain](PRODUCT_FRUIT_HEALTH_CHAIN_FINDINGS.md) | Integrated 70-product/122-declaration/2,415-pair EDA, substance health endpoints, conditional interactions and traceable fruit-to-human evidence gaps |
 | [Reactions, human health and growing food](REACTION_HEALTH_FOOD_FINDINGS.md) | Four partial profiles, all six resolved-chemical pairs, 27 source-qualified claims, food effects, unresolved ingredient identities and explicit search/source limits |

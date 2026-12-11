@@ -1,6 +1,6 @@
 # T1 consolidated research-data contract
 
-Contract version 1, established 30 November 2026. Repository implementation and scope reviewed: 2 December 2026. Generated files live under `data/processed/t1/`; the builder is [01_consolidated_evidence.ipynb](../../../EDA/notebooks/retrieval/01_consolidated_evidence.ipynb). It consumes validated existing EDA exports. It does not recompute associations, refit clusters, replace original measurements or imply that a commercial product caused an observed residue.
+Contract version 1, established 30 November 2026. Repository implementation and scope reviewed: 2 December 2026. Generated files live under `data/derived/T1/evidence/`; the builder is [01_consolidated_evidence.ipynb](../../../EDA/notebooks/retrieval/01_consolidated_evidence.ipynb). It consumes validated existing EDA exports. It does not recompute associations, refit clusters, replace original measurements or imply that a commercial product caused an observed residue.
 
 **Scope alignment, 6 December 2026; historical export contract retained:** Current research follows products, substances, interactions, growing food and human health. T1 cultivation scenarios run from planting through harvest. This existing broad research export is not a validated pre-harvest dataset. Records whose treatment stage is unresolved cannot be assumed to describe harvest conditions; explicit post-harvest scenarios and measurements remain background. Washing fields retain source/unknown metadata only and do not define a baseline or correction factor. No schema, source stage or scientific value is changed by this scope clarification.
 
@@ -11,7 +11,7 @@ python -B EDA/scripts/notebook_support.py consolidate_assessment --rebuild --sam
 python -B EDA/scripts/notebook_support.py consolidate_assessment --rebuild
 ```
 
-The pilot uses `data/processed/t1/sample/`. It selects complete sample/portion units from all four programmes, orange candidates where present, trace/nondetection cases and linked parent/metabolite observations. Aggregate evidence in a pilot remains the original full-cohort result, rather than a test recomputed on the small pilot draw. Consumers should use the full default folder and require `validation.json` with `status="passed"`, `generated_sample=false`, and `contract_version=1`.
+The pilot uses `data/derived/T1/evidence/sample/`. It selects complete sample/portion units from all four programmes, orange candidates where present, trace/nondetection cases and linked parent/metabolite observations. Aggregate evidence in a pilot remains the original full-cohort result, rather than a test recomputed on the small pilot draw. Consumers should use the full default folder and require `validation.json` with `status="passed"`, `generated_sample=false`, and `contract_version=1`.
 
 Input hashes, source row numbers, exact source values and stable source keys are retained. Every original input column is checked against its source row after consolidation; identity/sample joins, duplicate keys and parent/metabolite measurement links must reconcile. The acquired raw-file hashes are checked against the acquisition manifest. Scientific input files are never written by this builder.
 

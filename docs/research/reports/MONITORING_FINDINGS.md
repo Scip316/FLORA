@@ -96,10 +96,10 @@ For example, the California cherry GMM profile has V about 0.602 across 33 sampl
 ## Deliverables and reproduction
 
 - [Review workbook](../../../EDA/workbooks/monitoring_followup.xlsx): 17 sheets, including the guide and sixteen top-level CSV tables.
-- [Sample states](../../../EDA/tables/monitoring_followup/sample_reporting_states.csv), [state summary](../../../EDA/tables/monitoring_followup/reporting_state_summary.csv) and [scope checks](../../../EDA/tables/monitoring_followup/reporting_scope_checks.csv).
-- [Origin tests](../../../EDA/tables/monitoring_followup/origin_concentration_tests.csv), [group distributions](../../../EDA/tables/monitoring_followup/origin_concentration_groups.csv) and [eligibility gaps](../../../EDA/tables/monitoring_followup/origin_test_eligibility.csv).
-- [Full identity audit](../../../EDA/tables/monitoring_followup/full_identity_audit.csv), [identity coverage extension](../../../EDA/tables/monitoring_followup/identity_coverage_extension.csv) and [expanded parent/metabolite measurements](../../../EDA/tables/monitoring_followup/expanded_same_sample_parent_metabolite.csv).
-- [Cluster-origin descriptions](../../../EDA/tables/monitoring_followup/cluster_origin_descriptions.csv), [cell counts](../../../EDA/tables/monitoring_followup/cluster_origin_counts.csv), [metrics](../../../EDA/tables/monitoring_followup/run_summary.json) and [validation](../../../EDA/tables/monitoring_followup/validation.json).
+- [Sample states](../../../data/derived/T1/monitoring_followup/sample_reporting_states.csv), [state summary](../../../data/derived/T1/monitoring_followup/reporting_state_summary.csv) and [scope checks](../../../data/derived/T1/monitoring_followup/reporting_scope_checks.csv).
+- [Origin tests](../../../data/derived/T1/monitoring_followup/origin_concentration_tests.csv), [group distributions](../../../data/derived/T1/monitoring_followup/origin_concentration_groups.csv) and [eligibility gaps](../../../data/derived/T1/monitoring_followup/origin_test_eligibility.csv).
+- [Full identity audit](../../../data/derived/T1/monitoring_followup/full_identity_audit.csv), [identity coverage extension](../../../data/derived/T1/monitoring_followup/identity_coverage_extension.csv) and [expanded parent/metabolite measurements](../../../data/derived/T1/monitoring_followup/expanded_same_sample_parent_metabolite.csv).
+- [Cluster-origin descriptions](../../../data/derived/T1/monitoring_followup/cluster_origin_descriptions.csv), [cell counts](../../../data/derived/T1/monitoring_followup/cluster_origin_counts.csv), [metrics](../../../data/derived/T1/monitoring_followup/run_summary.json) and [validation](../../../data/derived/T1/monitoring_followup/validation.json).
 
 ```powershell
 python EDA/scripts/notebook_support.py monitoring_followup --rebuild --sample

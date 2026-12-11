@@ -1,6 +1,6 @@
 # Test cases
 
-Repository status reviewed: 6 December 2026. Current offline suite: 164 passing checks.
+Checks reviewed: 11 December 2026. All 189 offline tests pass. Source-specific regressions cover the existing workflows and the product/component/reaction database; organisation checks cover categorical paths, source-inventory conflicts, workbook preservation and Windows batch failure/dry-run handling.
 
 Standard-library unittest checks cover the current product/substance/interaction/crop/health evidence pipeline, structured extraction, acquisition and bounded supporting prototypes. Existing scientific inputs are not modified by these fixtures. T2 and a validated exposure/clinical-risk engine remain unimplemented.
 
@@ -8,7 +8,7 @@ Standard-library unittest checks cover the current product/substance/interaction
 python -B -m unittest discover -s test_cases -p "test_*.py"
 ```
 
-The T1 checks exercise exact crop matching, source/matrix separation, optional quantities, unknown inputs, explicit percentage bases, scenario alternatives, unresolved labels and retained study qualifiers. Full-workflow CLI/Excel validation is described in the [worked-case report](../T1_Pipeline/README.md). Earlier EDA validation remains beside each pass under `EDA/tables/`; use the [report index](../docs/research/reports/README.md).
+The T1 checks exercise exact crop matching, source/matrix separation, optional quantities, unknown inputs, explicit percentage bases, scenario alternatives, unresolved labels and retained study qualifiers. Full-workflow CLI/Excel validation is described in the [worked-case report](../T1_Pipeline/README.md). Earlier EDA validation remains beside each pass under `data/derived/Shared/` or `data/derived/T1/`; use the [report index](../docs/research/reports/README.md).
 
 ## Pre-harvest batch regression checks
 
@@ -67,3 +67,15 @@ Fifteen synthetic cases in [test_product_outcome_extraction.py](test_product_out
 ## Linked dataset checks
 
 Ten [linked dataset regressions](test_linked_databases.py) cover CAS checksums, toxicology missing sentinels, guidance versus clinical evidence, ND/BQL result handling, parent/metabolite separation, external product composites, ambiguous ChEBI forms, explicit Rhea participants/master IDs and atomic database publication on a broken foreign key. Source-data and actual SQL reconciliation are recorded in the [dataset findings](../docs/research/reports/LINKED_DATASET_FINDINGS.md).
+
+## Repository structure and shared datasets
+
+`test_restructure.py` checks compatible-schema combination, exact-copy lineage, retained conflicting values, leading zeros and blanks, schema/key errors, download option forwarding and continued independent batches after failure. Existing downloader tests retain their assertions and fixtures; only their import paths were updated with user approval.
+
+## Product/component/reaction database
+
+`python -B -m unittest test_cases.test_product_reaction_database` runs ten regressions for missing/censored values, model-versus-observation semantics, citation/pointer preservation, metabolite identities, APVMA orphan/selection handling, source checksums, path boundaries and failed-publication preservation. The [database report](../docs/research/reports/PRODUCT_REACTION_DATABASE_FINDINGS.md) records source reconciliation and actual CSV/SQLite integration checks.
+
+## Folder organisation and source inventories
+
+`python -B -m unittest test_cases.test_repository_organisation` runs six cases covering explicit export categories, unattempted and manifest-only routes, conflicting asset URLs, acquired-versus-local-file state, idempotent Excel refreshes preserving unrelated sheets, and native Windows batch failure/dry-run propagation. The current acceptance receipt is `EDA/metadata/repository_organisation_validation_2026-12-11.json`.

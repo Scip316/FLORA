@@ -12,7 +12,7 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "EDA/scripts"))
-sys.path.insert(0, str(ROOT / "downloads"))
+sys.path.insert(0, str(ROOT / "downloads/sources"))
 import preharvest_products as analysis
 import acquire_preharvest as acquisition
 

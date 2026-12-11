@@ -93,9 +93,9 @@ The [earlier health-reference pass](HYPOTHESIS_FINDINGS.md#by-products-an-explic
 
 ## All-data coverage and interpretation
 
-The [acquired-file coverage](../../../EDA/tables/raw_fruit/acquired_file_coverage.csv) accounts for every acquired file. Earlier growth, product/fertiliser, composition, persistence, processing, mixture, cell, biomarker and health-reference EDA remains available in the [complete report](ACQUIRED_DATA_FINDINGS.md). Concentration analysis does not replace those streams.
+The [acquired-file coverage](../../../data/derived/T1/raw_fruit/acquired_file_coverage.csv) accounts for every acquired file. Earlier growth, product/fertiliser, composition, persistence, processing, mixture, cell, biomarker and health-reference EDA remains available in the [complete report](ACQUIRED_DATA_FINDINGS.md). Concentration analysis does not replace those streams.
 
-The [stage readiness table](../../../EDA/tables/raw_fruit/stage_data_readiness.csv) retains thirteen streams. Continue further EDA as compatible measurements become available. Current gaps are:
+The [stage readiness table](../../../data/derived/T1/raw_fruit/stage_data_readiness.csv) retains thirteen streams. Continue further EDA as compatible measurements become available. Current gaps are:
 
 The historical pass identified gaps in paired washing/preparation, coating, packaging and storage observations; those remain background outside cultivation scenario inputs. Current priorities are applicable chemical/endpoint evidence and, later, growth-period formulation/application histories linked to measured crop/part outcomes at harvest, including separately measured parent/by-products. DB104 remains an unacquired exposure-background lead. Catalogue pointers are not observations.
 
@@ -104,10 +104,10 @@ The [work plan](../../TODO.md) owns current priorities. Manufacturer-label compo
 ## Deliverables and reproduction
 
 - [Excel workbook](../../../EDA/workbooks/raw_fruit_eda.xlsx): 23 sheets, including the run guide and 22 top-level CSV tables.
-- [Decision audit](../../../EDA/tables/raw_fruit/source_record_decisions.csv), [target records](../../../EDA/tables/raw_fruit/target_records.csv) and [cohort coverage](../../../EDA/tables/raw_fruit/cohort_coverage.csv).
-- [Associations](../../../EDA/tables/raw_fruit/association_contrasts.csv), [cross-programme comparison](../../../EDA/tables/raw_fruit/cross_programme_pair_comparison.csv) and [sensitivities](../../../EDA/tables/raw_fruit/fruit_signal_sensitivity.csv).
-- [Model grid](../../../EDA/tables/raw_fruit/model_selection_grid.csv), [selected fits](../../../EDA/tables/raw_fruit/cluster_selections.csv), [stability](../../../EDA/tables/raw_fruit/cluster_stability.csv), [assignments](../../../EDA/tables/raw_fruit/cluster_assignments.csv) and [concentration summaries](../../../EDA/tables/raw_fruit/cluster_concentration_summaries.csv).
-- [Parent/metabolite measurements](../../../EDA/tables/raw_fruit/same_sample_parent_metabolite.csv), [metrics](../../../EDA/tables/raw_fruit/run_summary.json) and [validation](../../../EDA/tables/raw_fruit/validation.json).
+- [Decision audit](../../../data/derived/T1/raw_fruit/source_record_decisions.csv), [target records](../../../data/derived/T1/raw_fruit/target_records.csv) and [cohort coverage](../../../data/derived/T1/raw_fruit/cohort_coverage.csv).
+- [Associations](../../../data/derived/T1/raw_fruit/association_contrasts.csv), [cross-programme comparison](../../../data/derived/T1/raw_fruit/cross_programme_pair_comparison.csv) and [sensitivities](../../../data/derived/T1/raw_fruit/fruit_signal_sensitivity.csv).
+- [Model grid](../../../data/derived/T1/raw_fruit/model_selection_grid.csv), [selected fits](../../../data/derived/T1/raw_fruit/cluster_selections.csv), [stability](../../../data/derived/T1/raw_fruit/cluster_stability.csv), [assignments](../../../data/derived/T1/raw_fruit/cluster_assignments.csv) and [concentration summaries](../../../data/derived/T1/raw_fruit/cluster_concentration_summaries.csv).
+- [Parent/metabolite measurements](../../../data/derived/T1/raw_fruit/same_sample_parent_metabolite.csv), [metrics](../../../data/derived/T1/raw_fruit/run_summary.json) and [validation](../../../data/derived/T1/raw_fruit/validation.json).
 
 ```powershell
 python EDA/scripts/notebook_support.py raw_fruit_eda --rebuild --sample

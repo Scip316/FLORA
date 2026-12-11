@@ -1,6 +1,6 @@
 """Acquire the research file batch with Windows/system TLS trust; never execute source code.
 
-Usage: python downloads/acquire.py --dry-run; python downloads/acquire.py --sample
+Usage: python downloads/download.py scientific --dry-run; python downloads/download.py scientific --sample
 The original discovery catalogues remain unchanged. Raw downloads are immutable:
 an existing path is reused only when its recorded SHA-256 still matches.
 """
@@ -19,7 +19,7 @@ import urllib.request
 import zipfile
 from datetime import datetime, timezone
 
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
 ROOT = PROJECT_ROOT / "data"
 ACQUISITION = PROJECT_ROOT / "research notes" / "acquisition"
 RAW = ROOT / "raw"
@@ -52,59 +52,15 @@ def item(source, name, url, landing=""):
 
 
 def build_plan():
-    plan = []
-    for row in read_csv(ACQUISITION / "downloads.csv"):
-        name = row["file_name"]
-        # Display labels are not filenames; the response extension is explicitly known.
-        if row["source_id"] == "DB021" and row["file_url"]:
-            name = {"33980": "climate.xlsx", "33982": "management.xlsx",
-                    "33981": "banana_cycle_1.xlsx"}[re.search(r"datafile/(\d+)", row["file_url"])[1]]
-        elif row["source_id"] == "DB023":
-            name = "peerj-14-21912-s003.xlsx"
-        elif row["source_id"] == "DB054":
-            name = "DILIrank2.xlsx"
-        elif row["source_id"] == "DB057":
-            name = {"151752": "elements_2003_2017.zip", "149818": "radionuclides_2003_2017.zip",
-                    "149821": "pesticides_2003_2017.zip"}[re.search(r"media/(\d+)", row["file_url"])[1]]
-        elif row["source_id"] == "DB058":
-            name = "PFAS_TDS_2024.xlsx"
-        elif row["source_id"] == "DB098":
-            name = "CFIA_fruit_vegetables_2009_2010.csv"
-        plan.append(item(row["source_id"], name, row["file_url"], row["landing_url"]))
-    base = "https://www3.epa.gov/pesticides/PPISdata/"
-    for name in ["product.zip", "formula.zip", "chemcas.zip", "chemname.zip", "prodsite.zip", "sitename.zip"]:
-        plan.append(item("DB044", name, base + name,
-                         "https://www.epa.gov/ingredients-used-pesticide-products/ppis-download-product-information-data"))
-    plan += [
-        item("DB044", "ppis_dictionary_2021.pdf", "https://www.epa.gov/sites/default/files/2021-01/documents/ppis-data-dictionary.pdf"),
-        item("DB097", "DataDictionary2024.pdf", "https://www.fda.gov/media/195056/download"),
-        item("DB040", "Annex D_DB_Processing_v5.xlsx", "https://zenodo.org/records/15363279/files/Annex%20D_DB_Processing_v5.xlsx?download=1", "https://zenodo.org/records/15363279"),
-        item("DB005", "OFT3.0 export repository.xlsx", "https://zenodo.org/records/19388272/files/OFT3.0%20export%20repository.xlsx?download=1", "https://zenodo.org/records/19388272"),
-        item("DB087", "FCCdb_201130_v5_Zenodo.xlsx", "https://zenodo.org/records/4296944/files/FCCdb_201130_v5_Zenodo.xlsx?download=1", "https://zenodo.org/records/4296944"),
-        item("DB001", "D3.1 - Data base (UPDATED).zip", "https://zenodo.org/records/20178342/files/D3.1%20-%20Data%20base%20(UPDATED).zip?download=1", "https://zenodo.org/records/20178342"),
-        item("DB004", "ATG_mixtures_upload.xlsx", "https://raw.githubusercontent.com/USEPA/CompTox-ToxCast-mixtures/main/input/ATG_mixtures_upload.xlsx", "https://github.com/USEPA/CompTox-ToxCast-mixtures"),
-        item("DB004", "pfas.csv", "https://raw.githubusercontent.com/USEPA/CompTox-ToxCast-mixtures/main/input/pfas.csv", "https://github.com/USEPA/CompTox-ToxCast-mixtures"),
-        item("DB004", "README.md", "https://raw.githubusercontent.com/USEPA/CompTox-ToxCast-mixtures/main/README.md"),
-    ]
-    for file_id, name in [(33978, "banana_cycle_2.xlsx"), (33983, "banana_cycle_3.xlsx"),
-                          (33984, "cover_crop.xlsx"), (33979, "Soil_N.xlsx")]:
-        plan.append(item("DB021", name, f"https://dataverse.cirad.fr/api/access/datafile/{file_id}?format=original",
-                         "https://doi.org/10.18167/DVN1/XWSCXO"))
-    # Match the exact query string in FDA's published hrefs. An added '=' yields 404.
-    for row in plan:
-        if "fda.gov/media/" in row["url"]:
-            row["url"] = row["url"].replace("?attachment=", "?attachment")
-            if row["file_name"] == "DataDictionary2024.pdf":
-                row["url"] += "?attachment"
-    # Collapse only exact source+URL duplicates; retain unresolved discovery routes.
-    seen = set()
-    unique = []
-    for row in plan:
-        key = (row["source_id"], row["url"] or row["file_name"])
-        if key not in seen:
-            seen.add(key)
-            unique.append(row)
-    return unique
+    """Load the explicit acquisition routes; missing endpoints stay unresolved."""
+    rows = read_csv(ACQUISITION / "scientific_source_plan.csv")
+    required = {"source_id", "file_name", "url", "landing_url"}
+    if any(not required.issubset(row) for row in rows):
+        raise ValueError("Scientific plan is missing required columns")
+    keys = [(row["source_id"], row["url"] or row["file_name"]) for row in rows]
+    if len(keys) != len(set(keys)):
+        raise ValueError("Duplicate scientific source route")
+    return rows
 
 
 def safe_name(name):
@@ -282,6 +238,8 @@ def main():
     results += [r for r in previous_rows if (r["source_id"], r["url"] or r["file_name"]) not in seen]
     write_csv(manifest_path, sorted(results, key=lambda r: (r["source_id"], r["file_name"])), FIELDS)
     print(json.dumps({"attempted_entries": len(plan), "acquired": sum(r["status"] == "acquired" for r in results)}))
+    if any(row["status"] != "acquired" for row in results if (row["source_id"], row["url"] or row["file_name"]) in seen):
+        raise SystemExit(1)
 
 
 if __name__ == "__main__":

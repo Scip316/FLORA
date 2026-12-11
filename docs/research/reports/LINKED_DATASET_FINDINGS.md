@@ -4,11 +4,11 @@ Collected: 6 December 2026. The deliverable is machine-readable source data, lin
 
 ## Files and reproduction
 
-The canonical implementation is [05_linked_databases.ipynb](../../../EDA/notebooks/chemical_health/05_linked_databases.ipynb), module `linked_databases`. It exports tables to `EDA/tables/linked_databases/` and `data/processed/t1/linked_chemical_evidence.sqlite`. These generated outputs and immutable raw downloads are ignored by Git; the notebook, acquisition script, curated review, plan and manifest remain versionable.
+The canonical implementation is [05_linked_databases.ipynb](../../../EDA/notebooks/chemical_health/05_linked_databases.ipynb), module `linked_databases`. It exports tables to `data/derived/T1/linked_databases/` and `data/derived/T1/evidence/linked_chemical_evidence.sqlite`. These generated outputs and immutable raw downloads are ignored by Git; the notebook, acquisition script, curated review, plan and manifest remain versionable.
 
 ```powershell
-python -B downloads/acquire_linked_databases.py --dry-run
-python -B downloads/acquire_linked_databases.py
+python -B downloads/download.py linked --dry-run
+python -B downloads/download.py linked
 python -B EDA/scripts/notebook_support.py linked_databases --rebuild
 python -B EDA/scripts/notebook_support.py linked_databases --rebuild --sample
 ```

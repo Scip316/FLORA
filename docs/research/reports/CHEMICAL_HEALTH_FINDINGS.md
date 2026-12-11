@@ -83,8 +83,8 @@ python -B EDA/scripts/notebook_support.py chemical_health --rebuild
 
 - [Review workbook](../../../EDA/workbooks/chemical_health.xlsx): eleven complete table previews with an index, including the two reviewed endpoints. All tables in this run fit within the 2,000-row limit; no cells needed alteration in the actual previews. CSVs remain the authoritative full exports.
 - [Coverage figure (inline notebook chart)](../../../EDA/notebooks/chemical_health/02_health_evidence.ipynb).
-- Complete CSVs, summary, validation and input fingerprints: EDA/tables/chemical_health/; separate sample/ outputs.
-- Formula references, candidate comparison and code coverage: EDA/tables/chemistry/.
+- Complete CSVs, summary, validation and input fingerprints: data/derived/T1/chemical_health/; separate sample/ outputs.
+- Formula references, candidate comparison and code coverage: data/derived/Shared/chemistry/.
 
 Validation checked source acquisition hash, unchanged inputs, original selected fields, row/entity grain, projected family values against every contributing original row, target identities, sample/full consistency, workbook counts and source links. The scientific regression checks remain in the [test suite](../../../test_cases/README.md); the current suite also includes notebook import/rendering and bounded-assay regression checks. Source bytes and earlier scientific results are preserved.
 

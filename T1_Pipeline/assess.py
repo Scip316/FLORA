@@ -15,7 +15,7 @@ import pandas as pd
 
 
 ROOT = Path(__file__).resolve().parents[1]
-TABLE_ROOT = ROOT / 'data/processed/t1'
+TABLE_ROOT = ROOT / 'data/derived/T1/evidence'
 CATALOGUE_ROOT = ROOT / 'data/catalogues'
 STUDIES = ROOT / 'research notes/notes/orange_treatment_studies.csv'
 PAIRED_MEASUREMENTS = ROOT / 'research notes/notes/orange_paired_measurements.csv'
@@ -381,7 +381,7 @@ def main():
         result=assess(frames,crop,requests)
         if args.input:
             result['assessment_input_manifest'].append(fingerprint(args.input, 'user input workbook'))
-        directory=args.output_dir or ROOT/'data/processed/t1_runs'/datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S%fZ')
+        directory=args.output_dir or ROOT/'data/derived/T1/runs'/datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S%fZ')
         paths=write_outputs(result,directory)
         print(json.dumps(dict(crop=result['crop'],mode=result['mode'],products=len(result['selected_products']),
             measured_records=len(result['measured_concentration_records']),

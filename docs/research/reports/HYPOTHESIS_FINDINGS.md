@@ -20,7 +20,7 @@ Created a [140-hypothesis register](<../../../research notes/hypotheses/hypothes
 
 There are **107 numerical association contrasts**, including **88 inferential concentration contrasts**. All 88 received global multiplicity adjustment; the other 19 remain descriptive. The broader descriptive analyses also include distributions, matched-condition summaries and 2,154 within-study assay curves. These counts are not numbers of independent experiments or people.
 
-Results are saved in the [review workbook](../../../EDA/workbooks/hypothesis_eda.xlsx), [hypothesis outcomes](../../../EDA/tables/hypotheses/hypothesis_results.csv), [association table](../../../EDA/tables/hypotheses/association_contrasts.csv) and [run summary](../../../EDA/tables/hypotheses/run_summary.json). Raw source files remain unchanged, with all 52 SHA-256 values verified.
+Results are saved in the [review workbook](../../../EDA/workbooks/hypothesis_eda.xlsx), [hypothesis outcomes](../../../data/derived/T1/hypotheses/hypothesis_results.csv), [association table](../../../data/derived/T1/hypotheses/association_contrasts.csv) and [run summary](../../../data/derived/T1/hypotheses/run_summary.json). Raw source files remain unchanged, with all 52 SHA-256 values verified.
 
 ## Selected target and eligibility
 
@@ -48,7 +48,7 @@ These are positive relationships between measured concentrations **within select
 
 Other preselected pairs give useful counterexamples. Chlorate/mandipropamid has rho **0.027** in prepacked salad and **0.119** in spinach; co-occurrence does not imply that concentrations move together. Captan-sum/flonicamid-sum in apple juice has rho **0.440**, but does not survive the global BY screen (q approximately **0.427**). Neither a non-significant result nor a small rho proves that a biological interaction is absent.
 
-The [pair sensitivity table](../../../EDA/tables/hypotheses/pair_sensitivity.csv) adds within-origin/region descriptions, rank residuals after accounting for country and region, and leave-one-sample-out checks. These are explicitly exploratory follow-ups, not an independent replication or a second confirmatory test family.
+The [pair sensitivity table](../../../data/derived/T1/hypotheses/pair_sensitivity.csv) adds within-origin/region descriptions, rank residuals after accounting for country and region, and leave-one-sample-out checks. These are explicitly exploratory follow-ups, not an independent replication or a second confirmatory test family.
 
 The country/region residual-rank coefficients remain positive for all three screened pairs: approximately 0.863, 0.881 and 0.850 respectively. This reduces one simple source-mixing explanation but does not identify a causal mechanism or remove all confounding.
 
@@ -68,7 +68,7 @@ Both requested methods were run on the same 62 mango joint concentration profile
 
 The fitted distributions are more complex than a single Gaussian, but **the proposed partitions are fragile**. Resampling agreement is moderate, and the GMM contains a very small group. High fitted membership probabilities do not overcome that instability. The minimum-five-members / ARI-0.7 fragility review is a pilot-informed check, not a validated discovery threshold.
 
-Both measured concentration axes were used to define the clusters. Differences on those axes are therefore descriptive, rather than independent evidence of prediction quality. These clusters are not established exposure populations, chemical compatibility classes or human safety categories. The [selection grid](../../../EDA/tables/hypotheses/clustering_model_selection.csv), [stability table](../../../EDA/tables/hypotheses/clustering_stability.csv) and [cluster records](../../../EDA/tables/hypotheses/mango_joint_concentration_clusters.csv) preserve the alternatives and uncertainty.
+Both measured concentration axes were used to define the clusters. Differences on those axes are therefore descriptive, rather than independent evidence of prediction quality. These clusters are not established exposure populations, chemical compatibility classes or human safety categories. The [selection grid](../../../data/derived/T1/hypotheses/clustering_model_selection.csv), [stability table](../../../data/derived/T1/hypotheses/clustering_stability.csv) and [cluster records](../../../data/derived/T1/hypotheses/mango_joint_concentration_clusters.csv) preserve the alternatives and uncertainty.
 
 ## Processing and persistence findings
 
@@ -114,7 +114,7 @@ The source extraction preserves **1,584 positive ADI/ARfD value rows**: 1,007 AD
 
 One food sample co-reports dimethoate and omethoate, a parent/by-product relationship discussed in the [FAO JMPR practice document](https://www.fao.org/4/X5848E/X5848e07.htm). Co-reporting does not identify the application or prove that one residue formed from the other in that sample.
 
-The [explicit link table](../../../EDA/tables/hypotheses/explicit_metabolite_links.csv), [monitoring identity audit](../../../EDA/tables/hypotheses/monitored_identity_audit.csv), [oral-reference coverage](../../../EDA/tables/hypotheses/oral_reference_coverage.csv) and [selected-pair metabolite candidates](../../../EDA/tables/hypotheses/selected_residue_metabolites.csv) provide the next research inputs. Together they begin to connect food measurements to chemical transformation and health references, while exposing the missing concentration, intake and kinetic links.
+The [explicit link table](../../../data/derived/T1/hypotheses/explicit_metabolite_links.csv), [monitoring identity audit](../../../data/derived/T1/hypotheses/monitored_identity_audit.csv), [oral-reference coverage](../../../data/derived/T1/hypotheses/oral_reference_coverage.csv) and [selected-pair metabolite candidates](../../../data/derived/T1/hypotheses/selected_residue_metabolites.csv) provide the next research inputs. Together they begin to connect food measurements to chemical transformation and health references, while exposing the missing concentration, intake and kinetic links.
 
 ## Statistical and scientific limits
 

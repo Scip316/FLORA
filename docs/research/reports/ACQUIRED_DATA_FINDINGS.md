@@ -10,9 +10,9 @@ The first comprehensive descriptive and structural EDA of **all 52 acquired file
 “Complete” refers to this acquired batch and this first EDA pass. It does not mean every discovery-catalogue entry has been downloaded, every possible correlation has been tested, or a general health predictor has been validated. Acquisition failures and unresolved routes remain visible in the manifest.
 
 - [33-sheet complete EDA workbook](../../../EDA/workbooks/complete_eda_summary.xlsx): results, file/table completion, crop candidates and an index of derived CSVs.
-- [File completion matrix](../../../EDA/tables/profiles/eda_file_completion.csv): all 52 files, original URLs, hashes, analysis stream and output locations.
-- [Table completion matrix](../../../EDA/tables/profiles/eda_table_completion.csv): all 340 profiled tables, their role and analysis references.
-- [Derived-table index](../../../EDA/tables/profiles/eda_artifact_index.csv): navigation to the other 106 CSV exports; long-form records remain outside Excel where appropriate.
+- [File completion matrix](../../../data/derived/Shared/profiles/eda_file_completion.csv): all 52 files, original URLs, hashes, analysis stream and output locations.
+- [Table completion matrix](../../../data/derived/Shared/profiles/eda_table_completion.csv): all 340 profiled tables, their role and analysis references.
+- [Derived-table index](../../../data/derived/Shared/profiles/eda_artifact_index.csv): navigation to the other 106 CSV exports; long-form records remain outside Excel where appropriate.
 - [Baseline metrics](../../../EDA/metadata/metrics.json), [expanded metrics](../../../EDA/metadata/complete_metrics.json), [completion counts](../../../EDA/metadata/completion.json) and [environment](../../../EDA/metadata/complete_environment.json).
 
 All 52 raw-file SHA-256 hashes were verified. No source observations were overwritten, and no missing residues, unreported constituents or health outcomes were invented. Earlier acquisition drafts have been consolidated here; the final acquired-file inventory is authoritative.
@@ -104,7 +104,7 @@ Some dilution entries were stored as Excel times, and EC units are unresolved in
 
 ## What the combined EDA supports
 
-We have substantial, complementary information for a research system: declared ingredients, food co-occurrence, persistence, processing, crop outcomes, food composition, toxicology endpoints and biomarker summaries. The [crop-candidate matrix](../../../EDA/tables/crops/crop_source_candidate_coverage.csv) locates banana, apple, tomato, lettuce, cucumber and strawberry streams while retaining original labels and preparation context. It is keyword retrieval, not a validated crop taxonomy or a matched sample cohort.
+We have substantial, complementary information for a research system: declared ingredients, food co-occurrence, persistence, processing, crop outcomes, food composition, toxicology endpoints and biomarker summaries. The [crop-candidate matrix](../../../data/derived/Shared/crops/crop_source_candidate_coverage.csv) locates banana, apple, tomato, lettuce, cucumber and strawberry streams while retaining original labels and preparation context. It is keyword retrieval, not a validated crop taxonomy or a matched sample cohort.
 
 The central missing bridge is still **application history → edible-food concentration → consumed dose → endpoint-specific response**, with mixture composition and timing represented along that path. Matching CAS numbers or crop names does not create those observations. A manufacturer's composition and an online usage example can define a provisional scenario; neither establishes its resulting food residue.
 

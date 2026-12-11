@@ -61,7 +61,7 @@ Each product can be selected against the existing fruit IDs, but the resulting 2
 Prerequisites: existing retail/pre-harvest raw snapshots, curated catalogues, the malathion synonym snapshot and pinned EDA dependencies. The new acquisition plan adds three acquired assets and one failed route. To reproduce required new sources without retrying the known failed route:
 
 ~~~powershell
-python -B downloads/acquire_product_chemistry.py --assets HC_MALATHION_FATE STUDY_NAVEL_2016 STUDY_BANANA_1998_ABSTRACT
+python -B downloads/download.py product-chemistry --assets HC_MALATHION_FATE STUDY_NAVEL_2016 STUDY_BANANA_1998_ABSTRACT
 python -B EDA/scripts/notebook_support.py product_chemistry --rebuild --sample
 python -B EDA/scripts/notebook_support.py product_chemistry --rebuild
 python -B T1_Pipeline/products.py compounds FP_175093
@@ -72,7 +72,7 @@ python -B T1_Pipeline/products.py food-effects PH_YARA_CALCINIT_US --fruit FP_13
 python -B T1_Pipeline/products.py food-effects FP_175093 --fruit FP_13135270
 ~~~
 
-The sample uses three products covering active ingredient, nutrient-only composition and a conditional class concern; the full pass includes missing recipes and unresolved pack identity. Generated tables/validation live under `EDA/tables/product_chemistry/`, with separate `sample/` outputs. Notebook figures are inline only. `compounds`, `compatibility` and `food-effects` accept both retail and reviewed-label growing-product IDs; the earlier retail search/show/trace commands retain their existing scope. Changed source fingerprints require rebuilding.
+The sample uses three products covering active ingredient, nutrient-only composition and a conditional class concern; the full pass includes missing recipes and unresolved pack identity. Generated tables/validation live under `data/derived/T1/product_chemistry/`, with separate `sample/` outputs. Notebook figures are inline only. `compounds`, `compatibility` and `food-effects` accept both retail and reviewed-label growing-product IDs; the earlier retail search/show/trace commands retain their existing scope. Changed source fingerprints require rebuilding.
 
 ## Next evidence needed
 
