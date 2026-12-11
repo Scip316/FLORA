@@ -1,6 +1,6 @@
 # T02: Fertilisers, pesticides and product formulations
 
-Supporting research for later product-to-chemical integration. Preserve exact formulation, chemical forms and declared quantity bases; unknown coformulants remain unknown. Immediate T1 work is chemical identity and applicable human-health evidence.
+Supporting research for current product-to-substance evidence and its interaction, food and human-health links. Preserve exact formulation, chemical forms and declared quantity bases; unknown coformulants remain unknown.
 
 [Research hub](../README.md) | [Current T1 contract](../../specifications/T1_FOOD_ASSESSMENT.md)
 
@@ -17,7 +17,7 @@ Capture mixtures inside a product as well as mixtures made by combining products
 
 ## Research notes
 
-[CDFA](https://apps1.cdfa.ca.gov/fertilizerproducts/) and [Washington](https://agr.wa.gov/departments/pesticides-and-fertilizers/fertilizers/fertilizer-database) have fertiliser-product records. EPA [PPLS](https://www.epa.gov/pesticide-labels/pesticide-product-label-system-ppls-application-program-interface-api) documents active-ingredient percentages and label history. CPDat is another product-composition candidate.
+[CDFA](https://apps1.cdfa.ca.gov/fertilizerproducts/) and [Washington](https://agr.wa.gov/departments/pesticides-and-fertilizers/fertilizers/fertilizer-database) have fertiliser-product records. EPA [PPLS](https://www.epa.gov/pesticide-labels/pesticide-product-label-system-ppls-application-program-interface-api) documents active-ingredient percentages and label history. A CPDat composition snapshot is now acquired in the [linked-dataset pass](../reports/LINKED_DATASET_FINDINGS.md); its external document/product records are separate from exact NTUC formulations.
 
 Record nitrate, nitrate-nitrogen, elemental nutrients and oxide-equivalent label values exactly as reported. A guaranteed nutrient analysis is not a complete chemical recipe. Store unknown ingredients as unknown and distinguish declared maxima, nutrient guarantees and laboratory measurements. The formulation-versus-active-substance paper in the literature collection is retained as a study to appraise, not as a blanket conclusion about products.
 
@@ -79,7 +79,7 @@ These papers, reports, references and discovery indexes are retained for their r
 
 DB101, the Taiwan MOA export, now supplies 8,988 fertiliser registration records and 33,818 declared component entries. The [follow-up EDA](../reports/ACQUIRED_DATA_FINDINGS.md) links the original JSON, product/composition CSVs and Excel view. Preserve nitrate-N versus nitrate mass, overlapping nitrogen forms, oxide equivalents, unknown values and source-specific quantity bases. These declarations do not provide crop application rates or measured food residues. The separate WSDA export remains unresolved.
 
-## Collection next steps
+## Source coverage and open questions
 
 - Read source methods or documentation and inspect a representative data/codebook sample where accessible.
 - Retain original identifiers, quantities, conditions, versions and unknowns before harmonising anything.

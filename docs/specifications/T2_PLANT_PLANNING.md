@@ -2,7 +2,7 @@
 
 Repository status reviewed: 2 December 2026.
 
-T2 is a later FLORA workstream. No planning executable, optimisation model or validated agronomic recommendations are implemented. The immediate priority is [T1 chemicals -> human-health research](T1_FOOD_ASSESSMENT.md).
+T2 is a later FLORA workstream. No planning executable, optimisation model or validated agronomic recommendations are implemented. The immediate priority is [T1 product/substance/interaction/food/human-health research](T1_FOOD_ASSESSMENT.md).
 
 ## Intended purpose
 

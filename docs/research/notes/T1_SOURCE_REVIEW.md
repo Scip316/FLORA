@@ -1,6 +1,6 @@
 # T1 source review: mixtures, food interactions and banana research
 
-Historical source review supporting the current chemical-to-human-health phase and later product/crop integration. The [current T1 research/source policy](../../specifications/T1_FOOD_ASSESSMENT.md#12-current-research-direction-and-source-policy) uses manufacturer labels and traceable online/video usage baselines. The source-review observations below remain historical; registered-label acquisition is an optional reference route, not a current entry requirement.
+Dated source discovery and applicability review supporting the [current Product A/B contract](../../specifications/T1_FOOD_ASSESSMENT.md#12-current-research-direction-and-source-policy). Use the maintained findings for acquired coverage; the source descriptions below retain their recorded dates and review depth.
 
 Reviewed: 30 November 2026. Scope: the five user-supplied GitHub links, selected related repositories, authoritative databases and supporting papers. This is an initial source and applicability review, not an exhaustive systematic review, code audit or validated FLORA assessment. Repositories were reviewed through their published descriptions and documentation; code was not executed and full datasets were not imported.
 

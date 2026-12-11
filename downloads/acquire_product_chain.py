@@ -1,0 +1,38 @@
+"""Acquire the finite product-to-fruit-to-health source plan immutably."""
+import argparse
+from concurrent.futures import ThreadPoolExecutor
+import json
+
+import acquire as shared
+import acquire_preharvest as snapshots
+
+ROOT=shared.PROJECT_ROOT
+PLAN=ROOT/'research notes/acquisition/product_chain_source_plan.csv'
+MANIFEST=ROOT/'research notes/acquisition/product_chain_source_manifest.csv'
+RAW=ROOT/'data/raw/product_chain'
+
+
+def main(argv=None):
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--assets',nargs='+');parser.add_argument('--dry-run',action='store_true')
+    args=parser.parse_args(argv);plan=shared.read_csv(PLAN)
+    ids=[r['asset_id'] for r in plan]
+    if len(ids)!=len(set(ids)):raise ValueError('Duplicate planned asset')
+    if args.assets:
+        if set(args.assets)-set(ids):parser.error('Unknown asset')
+        plan=[r for r in plan if r['asset_id'] in args.assets]
+    for row in plan:snapshots.target_for(row,RAW)
+    if args.dry_run:
+        print(json.dumps(dict(assets=[r['asset_id'] for r in plan],writes=False,network=False)));return
+    previous={r['asset_id']:r for r in shared.read_csv(MANIFEST)} if MANIFEST.exists() else {}
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        results=list(pool.map(lambda row:snapshots.acquire_one(row,previous,RAW),plan))
+    previous.update({r['asset_id']:r for r in results})
+    temporary=MANIFEST.with_suffix('.csv.part');shared.write_csv(temporary,list(previous.values()),snapshots.FIELDS)
+    temporary.replace(MANIFEST)
+    print(json.dumps(dict(expected=len(plan),acquired=sum(r['status']=='acquired' for r in results),
+        failed=[dict(asset_id=r['asset_id'],error=r['error']) for r in results if r['status']!='acquired']),indent=2))
+    if any(r['status']!='acquired' for r in results):raise SystemExit(1)
+
+
+if __name__=='__main__':main()

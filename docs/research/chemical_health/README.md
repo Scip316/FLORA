@@ -1,13 +1,15 @@
 # Chemicals -> human health
 
-Repository status reviewed: 2 December 2026.
+Repository status reviewed: 6 December 2026.
 
-This is the immediate T1 research focus. Establish chemical identity and applicable health evidence before connecting products to crop/food outcomes.
+T1 follows the [Product A/B comparison contract](../../specifications/T1_FOOD_ASSESSMENT.md): disclosed ingredients -> substance health evidence -> documented interactions -> supported crop/human consequences. The integrated inventory and structured outcome extraction are in the [current findings](../reports/PRODUCT_FRUIT_HEALTH_CHAIN_FINDINGS.md). Earlier chemical and assay studies remain bounded supporting evidence; exact-product and fruit-to-human causal predictions remain unvalidated.
 
 ## Start here
 
 | Resource | Contents |
 |---|---|
+| [Product, fruit and health chain](../reports/PRODUCT_FRUIT_HEALTH_CHAIN_FINDINGS.md) | Current integrated EDA, general combination table, original endpoint/reference extraction and fruit-to-human evidence gaps |
+| [Reactions, health and growing food](../reports/REACTION_HEALTH_FOOD_FINDINGS.md) | Current four-profile/six-pair EDA, condition-dependent transformations, food effects, named-pair identity discrepancy and source-access limits |
 | [T1 research contract](../../specifications/T1_FOOD_ASSESSMENT.md) | Inputs, evidence context and expected outputs |
 | [Formula and formation research](CHEMISTRY_FORMULA_RESEARCH.md) | Validated formula exports, formation records and identity gaps |
 | [Chemical-health EDA](../reports/CHEMICAL_HEALTH_FINDINGS.md) | 15-target evidence coverage, context gaps and targeted source reviews |
@@ -28,6 +30,10 @@ Existing [pre-harvest hazards and conditions](<../../../research notes/notes/PRE
 
 ## Next analysis
 
+For each chemical, review source-linked endpoints, affected systems/mechanisms, acute and repeated-exposure context, route, dose, duration and evidence system. For each pair, maintain separate fields for chemical transformations/products and joint biological effects, with source conditions and uncertainty. Treat physical incompatibilities separately too. Relevant transformation products extend the case evidence without being counted as original retail ingredients. Record unknown and contradictory results explicitly; reaction occurrence, hazard and real-world human risk require different evidence. Collect physical/chemical properties where they help interpret these questions.
+
 The first coverage EDA and a [quantitative malathion/malaoxon AChE case](../reports/MALATHION_MALAOXON_FINDINGS.md) are complete. The case adds 832 compatible dose-response observations, 36 separate follow-up potency rows, six qualified evidence records, current EU/JMPR reference context and two assay-response models. These are in-vitro endpoint models. Next obtain independent assay/study replication, resolve impurity/protocol gaps, and establish applicable exposure/internal-dose and clinical-outcome links before human-risk prediction. Formula strings, reference-value coverage, residue correlations and fitted groups do not by themselves quantify harm.
 
-Later product/crop integration covers planting through harvest. Washing and other post-harvest factors are excluded as farming scenario inputs. See [current work](../../TODO.md) for delivery order.
+Product/crop evidence covers planting through harvest. Washing and other post-harvest factors are excluded as farming scenario inputs. See [current work](../../TODO.md) for delivery order.
+
+[Linked datasets and SQL examples](../reports/LINKED_DATASET_FINDINGS.md) add acquired product composition, toxicology, residue monitoring and biochemical reaction files. The canonical implementation is the linked-datasets topic notebook; endpoint and identity provenance remain separate from exposure and causal claims.

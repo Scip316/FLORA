@@ -3,7 +3,7 @@
 Repository review: 2 December 2026. Source analysis/review: 30 November 2026. Retained as evidence and correlation tracking; current implementation is in the topic notebooks. Original study dates and scope remain explicit.
 
 
-> Scope update, 1 December 2026: The later T1 cultivation boundary covers planting through harvest. This historical monitoring analysis retains its source context and results; unresolved sampling/treatment stage does not establish harvest conditions. Post-harvest factors and washing baselines are excluded from active T1.
+> Scope update, 1 December 2026: The T1 cultivation boundary covers planting through harvest. This historical monitoring analysis retains its source context and results; unresolved sampling/treatment stage does not establish harvest conditions. Post-harvest factors and washing baselines are excluded from active T1.
 
 Date: 30 November 2026. Continues the [concentration and clustering pass](RESIDUE_CORRELATIONS.md). This pass analysed fresh fruit before eating; broader acquired-food results retain separate scope labels.
 
@@ -108,6 +108,6 @@ python EDA/scripts/notebook_support.py monitoring_followup --rebuild
 
 Sample outputs are separate. Validation reconciles the 13,730 source units and 20,943 positive analyte records, retains all previously resolved identities, checks the omnibus statistic against SciPy, verifies earlier input hashes and all 52 raw-file hashes, and checks exported workbook/CSV dimensions. The previous 74 cluster fits and 254-test results remain unchanged.
 
-Follow-up proposed at this report date included linked application histories, paired as-sold/washed concentrations and parent/by-product measurements. Washing/storage remain historical research context, excluded from later cultivation scenario factors. The immediate chemical-to-health work needs applicable endpoint, route, dose and duration evidence.
+Follow-up proposed at this report date included linked application histories, paired as-sold/washed concentrations and parent/by-product measurements. Washing/storage remain historical research context, excluded from current cultivation scenario factors. Linking products, interactions and food to human health needs applicable endpoint, route, dose and duration evidence.
 
 Method references: [SciPy Kruskal–Wallis](https://docs.scipy.org/doc/scipy-1.15.3/reference/generated/scipy.stats.kruskal.html), [permutation testing](https://docs.scipy.org/doc/scipy-1.15.3/reference/generated/scipy.stats.permutation_test.html), [categorical association](https://docs.scipy.org/doc/scipy-1.15.3/reference/generated/scipy.stats.contingency.association.html).

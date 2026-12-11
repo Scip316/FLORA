@@ -1,15 +1,21 @@
 # FLORA
 
-Repository status reviewed: 2 December 2026.
+Repository status reviewed: 6 December 2026.
 
-FLORA researches how agricultural chemicals may affect human health and, later, how cultivation choices can prevent harmful outcomes.
+FLORA researches how products used during cultivation, their substances and interactions may affect growing food and human health, to support prevention before harvest.
 
-**Current T1 work: chemical-health evidence and product/compound/crop mapping.** Identify substances precisely, organise health evidence by endpoint, route, dose and duration, and map product declarations, conditional incompatibilities and growing-crop effects. Start with the [chemical-health research guide](docs/research/chemical_health/README.md), [T1 specification](docs/specifications/T1_FOOD_ASSESSMENT.md) and [current work](docs/TODO.md).
+**Current T1 target: compare Product A and Product B through disclosed ingredients, substance health evidence, documented interactions and supported fruit/crop and human effects.** The full chain is products -> substances -> interactions -> growing food -> human health. Missing formulations, reactions and exposure links stay unknown. See the [T1 contract](docs/specifications/T1_FOOD_ASSESSMENT.md), [current work](docs/TODO.md) and [integrated findings](docs/research/reports/PRODUCT_FRUIT_HEALTH_CHAIN_FINDINGS.md).
 
-The later integration is **products -> chemicals -> crop/food -> human health**. Its farming window runs from planting through harvest, inclusive. Post-harvest washing, storage, transport and preparation are excluded as assessment factors. Washing varies by product and method, so it is not a baseline.
+The farming window runs from planting through harvest, inclusive. Post-harvest washing, storage, transport and preparation are excluded as assessment factors. Washing is not a baseline. Toxicology and dietary-reference context remain necessary to interpret potential human consequences.
 
 ## What exists
 
+- [Linked CSV and SQLite datasets](docs/research/reports/LINKED_DATASET_FINDINGS.md): actual CPDat composition, ToxRefDB, selected ToxValDB, USDA PDP and Rhea/ChEBI downloads with source IDs and qualified chemical/study/sample/reaction joins. External product records and monitoring do not establish exact NTUC formulations or preharvest causal outcomes.
+
+- Structured outcome extraction from seven acquired assets: 83 crop/region summaries, 929 source-list entries, fifteen clinical observations, two animal endpoints, fourteen harvested-fruit/context records and fourteen source-fitted field parameters. Units, cohort overlap, repeated lists and uncertainty remain explicit.
+- [Integrated product/fruit/health EDA](docs/research/reports/PRODUCT_FRUIT_HEALTH_CHAIN_FINDINGS.md): 70 inventoried products, 122 declaration links, eight named reference CAS identities and all 2,415 distinct product pairs. Conditional label/group rules, substance health references, fruit evidence and unknown exact-product outcomes remain explicit.
+- [Reactions, health and growing-food EDA](docs/research/reports/REACTION_HEALTH_FOOD_FINDINGS.md): all 113 collected declaration links accounted for; four partial health profiles, six chemical pairs, source-qualified transformations and food effects. Three pairs have nonhuman biological evidence; one additional named pair has an unresolved identity discrepancy. No human-risk or safe-mixture verdict.
+- [Expanded farming-product collection](docs/research/reports/RETAIL_COLLECTION_FINDINGS.md): all 223 listings exposed in four named public FairPrice guest categories, plus three historical pilot products. Forty-one products have 113 source-qualified declaration links, including reviewed label-photo evidence; complete formulations and the paid vendor inventory remain unverified.
 - [Product/compound/pair/crop EDA](docs/research/reports/PRODUCT_CHEMISTRY_FINDINGS.md): seven growing products, 15 partial declarations, all 21 product pairs, seven conditional class findings and eleven crop-evidence records. All pair compatibility verdicts and exact-product harvest outcomes remain unknown.
 - [Retail inputs and fruit pilot](docs/research/reports/RETAIL_CATALOGUE_FINDINGS.md): four gardening-input listings and three fruit listings, exact identity/declaration checks, a terminal selector and fruit attribute comparisons. Crop outcomes, residues and human risk remain unknown.
 - Source inventories, downloaded scientific datasets and source-specific EDA. The original completed batch contains 52 files from 27 source IDs; later batches have separate manifests.
@@ -17,7 +23,6 @@ The later integration is **products -> chemicals -> crop/food -> human health**.
 - Validated [formula export](EDA/notebooks/chemical_health/01_chemical_identity.ipynb): 15 CAS-corroborated PubChem candidates, with 12 matching exact-CAS OpenFoodTox formula strings.
 - [First chemical-to-health evidence EDA](docs/research/reports/CHEMICAL_HEALTH_FINDINGS.md): 97 source document entities across seven chemicals, 51 reference-family records across nine chemicals, explicit context gaps and two targeted endpoint reviews. This is evidence coverage, not causal correlation or a risk score.
 - [Quantitative malathion/malaoxon AChE case](docs/research/reports/MALATHION_MALAOXON_FINDINGS.md): 832 compatible assay observations, qualified pathway/mixture findings and two bounded assay-response models. No clinical risk score is claimed.
-- A historical [terminal/Excel evidence-retrieval prototype](T1_Pipeline/README.md). Its orange scenarios are post-harvest examples. It has no validated health-risk model or cultivation recommendation engine.
 
 Discovery entries, formula matches, co-occurrence, plant injury and human harm represent different evidence. Missing evidence remains unknown.
 
@@ -42,7 +47,7 @@ See the [data versioning guide](data/README.md#what-belongs-in-git) and [.gitign
 
 ## Running existing work
 
-Open the [chemical identity notebook](EDA/notebooks/chemical_health/01_chemical_identity.ipynb), then the [health-evidence notebook](EDA/notebooks/chemical_health/02_health_evidence.ipynb) and [quantitative malathion/malaoxon case](EDA/notebooks/chemical_health/03_malathion_malaoxon.ipynb). The [notebook guide](EDA/README.md) groups all analyses into five topics and explains viewing results versus rebuilding them. Analysis implementations live in the notebooks; small import adapters preserve the existing tested interfaces.
+Start with the [product-to-fruit-to-health notebook](EDA/notebooks/preharvest/05_product_fruit_health_chain.ipynb). The identity, health, reaction and retail notebooks provide its supporting evidence. The [notebook guide](EDA/README.md) groups all 16 analyses into five topics and explains viewing results versus rebuilding them. Small import adapters preserve existing tested interfaces.
 
 Use a Python 3.10 environment with the [pinned notebook dependencies](EDA/requirements.txt) installed. Select that environment as the notebook kernel. [req.txt](req.txt) is a full historical environment freeze, not a minimal installation manifest. Reproduction commands and prerequisites are in the [download](downloads/README.md), [EDA](EDA/README.md) and [prototype](T1_Pipeline/README.md) guides.
 

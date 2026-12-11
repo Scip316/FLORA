@@ -1,6 +1,6 @@
 # T07: Food composition, nutrition and natural radioactivity
 
-Supporting references for natural constituents and later crop/food integration. Preparation/combined-ingestion and radioactivity examples retain their source context; they do not imply a universal food-pair toxicity rule. Immediate work is chemical identity and human-health evidence.
+Supporting references for natural constituents and current crop/food/health integration. Preparation, combined-ingestion and radioactivity examples retain their source context; they do not imply a universal food-pair toxicity rule.
 
 [Research hub](../README.md) | [Current T1 contract](../../specifications/T1_FOOD_ASSESSMENT.md)
 
@@ -86,10 +86,10 @@ These papers, reports, references and discovery indexes are retained for their r
 | RS069 | [Salad Safety Risks of Raw Vegetables - Singapore Food Agency](https://www.sfa.gov.sg/food-safety-tips/food-risk-concerns/risk-at-a-glance/salad-safety) | SFA_web_article |
 | RS090 | [What's in your food? BfR MEAL Study final report](https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Wissenschaftsberichte_englisch/whats-in-your-food-bfr-meal-study-final-report.pdf) | final_report_year_not_confirmed |
 
-## Collection next steps
+## Source coverage and open questions
 
 - Read source methods or documentation and inspect a representative data/codebook sample where accessible.
 - Retain original identifiers, quantities, conditions, versions and unknowns before harmonising anything.
 - Keep related versions and shared upstream datasets linked to avoid counting them as independent observations.
 - Store useful research even when data is unavailable or it answers a different project question.
-- Reuse completed source-specific EDA. Current work is bounded chemical-to-health endpoint review; see the [work plan](../../TODO.md). Retain conditions, dose and evidence status before interpreting effects.
+- Reuse completed source-specific EDA. Current work follows the Product A/B ingredient, interaction and crop/human-health workflow; see the [work plan](../../TODO.md). Retain conditions, dose and evidence status before interpreting effects.

@@ -1,6 +1,6 @@
 # The whole fruit journey: research review and coverage map
 
-Sources reviewed: 30 November 2026. Repository scope/status reviewed: 2 December 2026. Immediate T1 work is chemicals to human health; later product/crop integration covers planting through harvest, inclusive, with banana as one example. This broader lifecycle source review is retained as background where it extends beyond harvest; it is not a new numerical EDA or a completed health-risk model.
+Sources reviewed: 30 November 2026. Repository scope/status reviewed: 2 December 2026. Current T1 research follows products, substances, interactions, growing food and human health from planting through harvest, inclusive, with banana as one example. Scope alignment checked 6 December 2026. This broader lifecycle source review is retained as background where it extends beyond harvest; it is not a new numerical EDA or a completed health-risk model.
 
 The later crop-integration pathway is planting and growing environment → products and application history → crop growth, uptake and interactions → composition and residues at harvest. The goal is prevention through cultivation choices. Record species/cultivar, farming method, location, soil/substrate, water, climate, application conditions and compatible crop outcomes. Research includes benefits, adverse findings and little or no change. Pesticides are one part of the scope.
 
@@ -103,6 +103,6 @@ The wider historical review connects wash systems to by-products, storage to fun
 
 The completed [140-hypothesis EDA](../reports/HYPOTHESIS_FINDINGS.md) remains a concentration-focused pass on the acquired data. This review does not rerun it or relabel its clusters as safety classes. Coverage of natural composition, packaging, sanitation, preservation and exposure needs further quantitative acquisition; broad literature coverage is not equivalent to a linked numerical dataset.
 
-Later integration needs include sourced growth-period product/application histories, growing conditions and measured crop/part outcomes at harvest; exact formulation and source-unit extraction; and a bounded endpoint with validation. Stage-unknown monitoring remains unknown. The immediate work is the [chemical-to-health evidence base](../chemical_health/README.md); see [current work](../../TODO.md).
+Remaining integration needs include sourced growth-period product/application histories, growing conditions and measured crop/part outcomes at harvest; exact formulation and source-unit extraction; and a bounded endpoint with validation. Stage-unknown monitoring remains unknown. The current target is the [product/food/health evidence chain](../reports/PRODUCT_FRUIT_HEALTH_CHAIN_FINDINGS.md); see [current work](../../TODO.md).
 
 This pass adds 24 literature records (RS105–RS128), one aggregate-data candidate (DB104) and 13 stage-coverage records. It adds no newly acquired raw scientific dataset, trained model or clinical risk estimate. Existing measurements, raw files, the supplied PDF and earlier EDA outputs are preserved.

@@ -3,9 +3,9 @@
 Repository review: 2 December 2026. Source analysis/review: 30 November 2026. Retained as evidence and correlation tracking; current implementation is in the topic notebooks. Original study dates and scope remain explicit.
 
 
-> Scope update, 1 December 2026: The later T1 cultivation window is planting through harvest. This dated report retains its original broader scope and results. Post-harvest evidence is background; stage-unknown monitoring is not automatically harvest data. Washing is not an active assessment baseline.
+> Scope update, 1 December 2026: The T1 cultivation window is planting through harvest. This dated report retains its original broader scope and results. Post-harvest evidence is background; stage-unknown monitoring is not automatically harvest data. Washing is not an active assessment baseline.
 
-Date: 30 November 2026. Original analysis scope at the report date: fresh fruit through ordinary washing, immediately before eating. This is outside the later cultivation scenario boundary. The completed pass retains background foods in separate cohorts.
+Date: 30 November 2026. Original analysis scope at the report date: fresh fruit through ordinary washing, immediately before eating. This is outside the current cultivation scenario boundary. The completed pass retains background foods in separate cohorts.
 
 ## Outcome
 

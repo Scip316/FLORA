@@ -1,20 +1,20 @@
 # FLORA research notebooks
 
-Repository status reviewed: 2 December 2026.
+Repository status reviewed: 6 December 2026.
 
-Start with the **chemical health** topic. Each notebook keeps the analysis code, source context, findings, result tables and relevant charts together.
+Start with the **product/fruit/health chain** in the pre-harvest topic. Each notebook keeps analysis code, source context, findings, result tables and inline charts together.
 
 ## Topics and findings
 
 | Topic | Notebooks | Findings |
 |---|---|---|
-| Chemical health | [1. Identity and formulas](notebooks/chemical_health/01_chemical_identity.ipynb), [2. Health evidence](notebooks/chemical_health/02_health_evidence.ipynb), [3. Malathion/malaoxon case](notebooks/chemical_health/03_malathion_malaoxon.ipynb) | Formula/identity coverage, endpoint/reference coverage, and source-specific AChE dose-response EDA with a bounded assay prototype |
-| Pre-harvest | [1. Products and reactions](notebooks/preharvest/01_products_reactions.ipynb), [2. Retail inputs and fruits](notebooks/preharvest/02_retail_inputs_fruits.ipynb), [3. Compounds, pairs and crop effects](notebooks/preharvest/03_product_compounds_crop_effects.ipynb) | Product declarations, source equations, condition restrictions, retail identities, pair evidence and crop-effect coverage |
+| Chemical health | [1. Identity and formulas](notebooks/chemical_health/01_chemical_identity.ipynb), [2. Health evidence](notebooks/chemical_health/02_health_evidence.ipynb), [3. Malathion/malaoxon case](notebooks/chemical_health/03_malathion_malaoxon.ipynb), [4. Reactions, health and food](notebooks/chemical_health/04_reactions_health_food.ipynb), [5. Linked datasets](notebooks/chemical_health/05_linked_databases.ipynb) | Formula/identity coverage, endpoint/reference coverage, source-specific AChE EDA, six-pair reaction/mixture review and effects on growing food |
+| Pre-harvest | [1. Products and reactions](notebooks/preharvest/01_products_reactions.ipynb), [2. Retail inputs and fruits](notebooks/preharvest/02_retail_inputs_fruits.ipynb), [3. Compounds, pairs and crop effects](notebooks/preharvest/03_product_compounds_crop_effects.ipynb), [4. Expanded catalogue collection](notebooks/preharvest/04_retail_catalogue_collection.ipynb), [5. Product, fruit and health chain](notebooks/preharvest/05_product_fruit_health_chain.ipynb) | Declarations, equations, condition restrictions, retail identities, pair/crop coverage and reconciled public-category collection |
 | Residue monitoring | [1. Hypotheses](notebooks/monitoring/01_hypotheses.ipynb), [2. Concentrations and clusters](notebooks/monitoring/02_concentrations_clusters.ipynb), [3. Reporting states and origins](notebooks/monitoring/03_reporting_origins.ipynb) | Historical exploratory associations, K-means/EM, reporting states and identity links |
 | Source coverage | [1. Acquired data](notebooks/source_coverage/01_acquired_data.ipynb), [2. Source profiles](notebooks/source_coverage/02_source_profiles.ipynb), [3. Coverage findings](notebooks/source_coverage/03_coverage_findings.ipynb) | Original-batch EDA and reconciliation of 52 files / 27 sources / 340 profiled tables |
 | Evidence retrieval | [Consolidated evidence](notebooks/retrieval/01_consolidated_evidence.ipynb) | Linked research tables for the existing terminal/Excel retrieval prototype |
 
-Immediate T1 work is chemicals to human health. Later product/crop integration covers planting through harvest. Post-harvest records retain their source context; washing is not a baseline. Coverage, correlation and clusters do not establish causal human-health effects or risk classes.
+Current T1 research follows products -> substances -> interactions -> growing food -> human health, including direct substance/mixture health routes. Planting through harvest is the farming boundary. Post-harvest records retain their source context; washing is not a baseline. Coverage, correlation, crop injury and shared ingredients do not establish causal human-health effects.
 
 ## Open and run
 
@@ -54,6 +54,12 @@ python -B EDA/scripts/notebook_support.py retail_catalogue --rebuild --sample
 python -B EDA/scripts/notebook_support.py retail_catalogue --rebuild
 python -B EDA/scripts/notebook_support.py product_chemistry --rebuild --sample
 python -B EDA/scripts/notebook_support.py product_chemistry --rebuild
+python -B EDA/scripts/notebook_support.py retail_collection --rebuild --sample
+python -B EDA/scripts/notebook_support.py retail_collection --rebuild
+python -B EDA/scripts/notebook_support.py reaction_health --rebuild
+python -B EDA/scripts/notebook_support.py product_chain --rebuild --sample
+python -B EDA/scripts/notebook_support.py product_chain --rebuild
+python -B EDA/scripts/notebook_support.py linked_databases --rebuild
 python -B EDA/scripts/notebook_support.py all
 python -B EDA/scripts/notebook_support.py all --rebuild
 ~~~
@@ -66,7 +72,11 @@ python -B EDA/scripts/notebook_support.py complete_eda --rebuild -- --only toxic
 
 ## Source code and generated files
 
-The thirteen analysis implementations live in .ipynb files. Three tiny compatibility imports remain under scripts/ for the existing chemical-health/formula/pre-harvest tests; notebook_support.py loads only tagged definition cells for imports. Findings and rebuilds do not run on import. There is one implementation of each calculation.
+The seventeen analysis implementations live in .ipynb files. Three tiny compatibility imports remain under scripts/ for the existing chemical-health/formula/pre-harvest tests; notebook_support.py loads only tagged definition cells for imports. Findings and rebuilds do not run on import. There is one implementation of each calculation.
+
+The expanded retail notebook requires its separate acquisition plan/manifest, curated composition/conflict reviews, hash-bound manual label transcriptions and earlier malathion synonym snapshot. See the [collection findings](../docs/research/reports/RETAIL_COLLECTION_FINDINGS.md). Original manufacturer label photos remain raw evidence, distinct from generated charts. Its current-category denominator is separate from historical pilot additions; it does not automatically expand the interaction notebook's reviewed seven-product scope.
+
+The [reaction/health/food notebook](notebooks/chemical_health/04_reactions_health_food.ipynb) requires current expanded collection exports, its own source plan/manifest and curated evidence, and the reused malathion sources. It accounts for all declaration rows, keeps individual health, binary biology, identity-limited candidates and chemical transformations separate, and renders charts inline. Rebuild with `python -B EDA/scripts/notebook_support.py reaction_health --rebuild --sample`, then omit `--sample` for the full pass. [Findings and source limits](../docs/research/reports/REACTION_HEALTH_FOOD_FINDINGS.md).
 
 The original scripts' exported data paths are preserved:
 
@@ -82,3 +92,11 @@ Notebooks, their compact saved result previews, curated records and manifests re
 For notebook inputs, hash_basis=notebook_source_cells identifies the canonical source representation; its bytes field measures that representation. Original downloaded-source byte counts retain their physical-file meaning.
 
 See the [current chemical-health findings](../docs/research/reports/CHEMICAL_HEALTH_FINDINGS.md), [source inventory](<../research notes/README.md>) and [work plan](../docs/TODO.md).
+
+The [integrated chain notebook](notebooks/preharvest/05_product_fruit_health_chain.ipynb) requires current `retail_collection` and `reaction_health` exports, the separate product-chain acquisition plan/manifest, curated identity/role/evidence records and the original DB005 workbook. It links 70 inventoried products and all 2,415 pairs; 159 seed-treatment identities remain unknown and excluded from chemical pairing. Its hash-validated OpenFoodTox cache is shared by sample/full runs, without changing the original health module. FAO web-only residue transcription stays explicitly separate from acquired bytes. [Findings, provenance and commands](../docs/research/reports/PRODUCT_FRUIT_HEALTH_CHAIN_FINDINGS.md).
+
+The 6December follow-up adds nine qualified cases and one tomato residue observation to `product_chain`. Web-only fruit transcriptions retain an empty original hash; transcriptions from acquired originals retain that source's verified SHA-256. Neither status means the numerical transcription was automatically validated. The original mandarin chart stays within its own trial; different crops, formulations and clinical routes are not pooled. [Follow-up findings and source-quality flags](../docs/research/reports/PRODUCT_FRUIT_HEALTH_CHAIN_FINDINGS.md#follow-up-collection-6-december-2026).
+
+The same `product_chain` notebook now extracts structured human/crop outcomes from an eight-unit plan over seven acquired assets. New CSVs retain clinical cohort overlap, animal protocols, original crop series/qualifiers/multiplicities, harvested-fruit mean/SD records and source-fitted field parameters separately. Six source tables retain 750 physical cell origins; 929 list entries are not 929 independent experiments. The source-specific preview and charts are part of the existing notebook, with no second implementation or standalone image exports. [Extraction contract and findings](../docs/research/reports/PRODUCT_FRUIT_HEALTH_CHAIN_FINDINGS.md#structured-outcome-extraction-6-december-2026).
+
+The [linked-datasets notebook](notebooks/chemical_health/05_linked_databases.ipynb) acquires no data on execution: it verifies the separate 18-asset manifest, parses actual CPDat/ToxRef/ToxVal/PDP/Rhea files, reuses qualified chain outcomes and writes CSVs plus a SQLite database with checked keys. External products, monitoring, guidance, animal studies, clinical cases and biochemical reaction candidates retain separate scopes. [Dataset findings and SQL examples](../docs/research/reports/LINKED_DATASET_FINDINGS.md).

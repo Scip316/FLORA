@@ -1,6 +1,6 @@
 # Pre-harvest research inventories
 
-Updated: 2 December 2026. These files support later T1 product/crop integration from planting through harvest. Immediate work focuses on chemical identity and human-health evidence. They are not a ready-to-use risk model or current-use authorisation.
+Scope reviewed: 6 December 2026. These source records support current Product A/B, substance, interaction and crop/health research from planting through harvest. Original source dates and measured findings retain their meaning; records do not provide complete recipes, universal risk scores or current-use authorisation.
 
 | Inventory | Grain and role |
 |---|---|

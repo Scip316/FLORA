@@ -1,8 +1,8 @@
 # Source acquisition
 
-Repository status reviewed: 2 December 2026. Source snapshots retain their recorded acquisition dates.
+Repository status reviewed: 6 December 2026. Source snapshots retain their recorded acquisition dates.
 
-Immediate focus: [chemical identity and human-health evidence](../docs/research/chemical_health/README.md). Acquisition batches have separate plans/manifests; source discovery, successful acquisition and applicable health evidence are different statuses. Original source bytes remain under ignored data/raw/.
+Current sources support the [Product A/B workflow](../docs/specifications/T1_FOOD_ASSESSMENT.md): composition, chemical/substance health, documented interactions and growing-crop/food effects. Acquisition batches retain separate plans/manifests and original bytes under ignored `data/raw/`. Discovery, acquisition and applicable evidence remain different statuses.
 
 Run commands from the repository root. Existing hash-matching snapshots are reused; do not edit source files in place.
 
@@ -111,3 +111,50 @@ python -B EDA/scripts/notebook_support.py product_chemistry --rebuild
 ~~~
 
 Without `--assets`, all four routes are attempted, including the known failed one. New analysis also uses the existing retail/pre-harvest snapshots and curated declarations; sources are not copied into a second raw inventory. See [findings and limits](../docs/research/reports/PRODUCT_CHEMISTRY_FINDINGS.md).
+
+## Expanded FairPrice farming-product collection
+
+[acquire_retail_collection.py](acquire_retail_collection.py) acquires the finite [plan](<../research notes/acquisition/retail_collection_plan.csv>) into a separate immutable `data/raw/retail_collection/` root and [manifest](<../research notes/acquisition/retail_collection_manifest.csv>). Its category enumerator follows the website's observed public API request shape and reconciles count/page/SKU identities. It never treats repeated HTML page-one data as later pages. HTML, JSON-bearing `.dat` snapshots and original label-image `.dat` assets are source bytes, never executable code. All 223 current-category product pages and three historical details were acquired, along with manufacturer, identity and discovery evidence. Fifteen selected manufacturer gallery images supplement manual label review. Failed optional routes stay visible; no access-control bypass or vendor actor execution is used.
+
+~~~powershell
+python -B downloads/acquire_retail_collection.py --dry-run
+python -B downloads/acquire_retail_collection.py
+python -B EDA/scripts/notebook_support.py retail_collection --rebuild --sample
+python -B EDA/scripts/notebook_support.py retail_collection --rebuild
+~~~
+
+This reproduces the dated snapshot, reusing matching files; it does not silently overwrite them with live versions. Use `--assets ASSET_ID ...` for selected routes. The manifest includes three failed discovery routes; running the full plan also reattempts those. Initial collection used a three-worker batch with one manifest writer; the default replay is serial. The [findings](../docs/research/reports/RETAIL_COLLECTION_FINDINGS.md) distinguish complete named-category enumeration, partial ingredient disclosure, unverified paid NTUC service coverage and Cold Storage/Giant research gaps. The earlier PubChem malathion synonym asset is an additional notebook prerequisite.
+
+## Reaction, health and growing-food sources
+
+[acquire_reaction_health.py](acquire_reaction_health.py) uses its own finite [plan](<../research notes/acquisition/reaction_health_source_plan.csv>), [manifest](<../research notes/acquisition/reaction_health_source_manifest.csv>) and immutable `data/raw/reaction_health/` root. Thirty routes reconcile to 21 acquired assets and nine unresolved routes. Public abstracts, full-text articles, assessment documents, discovery metadata and failed alternatives remain distinct. Three download workers use one manifest writer. Matching snapshots are reused; signature, expected identity markers, size and hash checks remain enforced. Discovery metadata does not establish scientific results.
+
+~~~powershell
+python -B downloads/acquire_reaction_health.py --dry-run
+python -B downloads/acquire_reaction_health.py --sample
+python -B EDA/scripts/notebook_support.py reaction_health --rebuild --sample
+python -B EDA/scripts/notebook_support.py reaction_health --rebuild
+~~~
+
+The current three-source sample uses the verified public PMC alternative to a blocked publisher PDF. Full acquisition also retries the nine failed routes; select `--assets` for affected sources. The [review findings](../docs/research/reports/REACTION_HEALTH_FOOD_FINDINGS.md) document source alternatives, identity issues, quantitative limits and the reused malathion prerequisites. No access-control bypass or standalone chart download/generation is used.
+
+## Integrated product/fruit/health sources
+
+[acquire_product_chain.py](acquire_product_chain.py) uses a separate finite [27-route plan](<../research notes/acquisition/product_chain_source_plan.csv>), [manifest](<../research notes/acquisition/product_chain_source_manifest.csv>) and immutable `data/raw/product_chain/` root. Twenty-one assets were acquired; six routes remain HTTP403. The follow-up added eight acquired assets through ten new routes, without retrying the original failures. Three workers share one manifest writer and reuse the existing signature/marker/size/hash checks. Database owner pages document capabilities; they do not count as downloaded database records. Original DB005 and earlier label/study files are reused in place.
+
+~~~powershell
+python -B downloads/acquire_product_chain.py --dry-run
+python -B downloads/acquire_product_chain.py --assets CHAIN_CHITOSAN_EFSA2025 CHAIN_SALICYLIC_ID CHAIN_EMIT_ID
+python -B EDA/scripts/notebook_support.py product_chain --rebuild --sample
+python -B EDA/scripts/notebook_support.py product_chain --rebuild
+~~~
+
+Running without `--assets` also retries known failures. The FAO 2004 PDF was reviewed through web-extracted primary text after native downloads failed; its manual residue records retain that limitation and are never marked as locally hash-verified. [Source distinctions and findings](../docs/research/reports/PRODUCT_FRUIT_HEALTH_CHAIN_FINDINGS.md).
+
+Follow-up primary articles/assessments and author abstracts retain separate review depths. Select new source IDs such as `CHAIN_IM_HUMAN_2009`, `CHAIN_IM_TOMATO_2024` and `CHAIN_COS_STRAWBERRY_2018` with `--assets`. The salicylic-acid publisher HTML and official public PDF alternatives both failed403; they represent one study, not two experiments. See the [follow-up review inventory](<../research notes/catalogues/product_chain_followup_review.csv>).
+
+## Joinable machine-readable datasets
+
+[acquire_linked_databases.py](acquire_linked_databases.py) uses its own [18-asset plan](<../research notes/acquisition/linked_database_source_plan.csv>) and [checkpointed manifest](<../research notes/acquisition/linked_database_source_manifest.csv>). All eighteen assets are acquired. Sources include actual CPDat composition, ToxRefDB 3.0, five ToxValDB 9.7.0 source workbooks, USDA PDP 2024/2025 and Rhea/ChEBI files. Matching immutable bytes are reused, gzip/ZIP integrity and owner byte counts are checked, and interrupted completed files require explicit verified recovery. `--assets` selects affected units; `--dry-run` makes no network requests or raw writes.
+
+Run `python -B downloads/acquire_linked_databases.py`, then `python -B EDA/scripts/notebook_support.py linked_databases --rebuild`. The notebook requires current full `product_chain` exports. It writes linked CSVs and SQLite, with no standalone charts. [Dataset grains, applicability and SQL examples](../docs/research/reports/LINKED_DATASET_FINDINGS.md).

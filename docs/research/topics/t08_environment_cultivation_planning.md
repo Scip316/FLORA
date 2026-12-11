@@ -1,6 +1,6 @@
 # T08: Environment, cultivation systems and later crop planning
 
-Supporting research for later growing-condition and crop integration. Preserve soil/water entry, cultivation stage and carry-over context. T2 planning remains deferred while immediate T1 work focuses on chemicals and human health.
+Supporting research for current growing-condition and crop evidence. Preserve soil/water entry, cultivation stage and carry-over context. T2 planning remains deferred; T1 links products, substances, interactions, growing food and human health.
 
 [Research hub](../README.md) | [Current T1 contract](../../specifications/T1_FOOD_ASSESSMENT.md)
 
@@ -89,10 +89,10 @@ These papers, reports, references and discovery indexes are retained for their r
 | RS099 | [Reclaimed water irrigation in hydroponics: Dose-dependent uptake of PMT substances and implications for lettuce and human health](https://www.sciencedirect.com/science/article/pii/S0269749125015763) | journal_article_2025 |
 | RS100 | [PFAS in land-applied biosolids: accumulation in soils, crop uptake, and potential dietary risk](https://pmc.ncbi.nlm.nih.gov/articles/PMC13373352/) | journal_article_2026 |
 
-## Collection next steps
+## Source coverage and open questions
 
 - Read source methods or documentation and inspect a representative data/codebook sample where accessible.
 - Retain original identifiers, quantities, conditions, versions and unknowns before harmonising anything.
 - Keep related versions and shared upstream datasets linked to avoid counting them as independent observations.
 - Store useful research even when data is unavailable or it answers a different project question.
-- Reuse completed source-specific EDA. Current work is bounded chemical-to-health endpoint review; see the [work plan](../../TODO.md). Retain conditions, dose and evidence status before interpreting effects.
+- Reuse completed source-specific EDA. Current work follows the Product A/B ingredient, interaction and crop/human-health workflow; see the [work plan](../../TODO.md). Retain conditions, dose and evidence status before interpreting effects.

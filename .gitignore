@@ -46,6 +46,7 @@ htmlcov/
 *.swo
 ~$*
 .~lock.*#
+acceptance_workflow_report.md
 
 # Operating-system files
 .DS_Store

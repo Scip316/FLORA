@@ -69,7 +69,7 @@ Only one document has reported route, species, duration, effect value and unit i
 
 [Reviewed endpoint records](<../../../research notes/notes/health_endpoint_reviews.csv>) link the most complete malathion candidate to its original assessment. The 2009 report supports the 90-day rat oral NOAEL record of 34.4 mg/kg body weight/day for brain acetylcholinesterase inhibition, with 0.03% isomalathion in the tested material. This is a study-specific animal reference point, not a human intake limit. The same report qualifies its malaoxon potency comparisons; no universal conversion factor is adopted. Relevant sections were reviewed, not the underlying experimental reports. [Original EFSA assessment, pages 15, 17, 26 and 61](https://efsa.onlinelibrary.wiley.com/doi/pdf/10.2903/j.efsa.2009.333r).
 
-The database's broad endpoint tags require this context before becoming health labels. The reviewed malathion/malaoxon pair is a useful bounded next case because a qualitative transformation/health link exists while the local malaoxon study extraction is incomplete.
+The database's broad endpoint tags require this context before becoming health labels. The separate malathion/malaoxon quantitative case supplies acquired assay data and bounded models; the coverage snapshot here retains its original endpoint gaps and does not substitute for those later primary observations.
 
 ## Reproduce and review
 
@@ -90,6 +90,6 @@ Validation checked source acquisition hash, unchanged inputs, original selected 
 
 ## Next work
 
-The first [quantitative malathion/malaoxon AChE pass](MALATHION_MALAOXON_FINDINGS.md) is complete. Next seek independent replication and applicable exposure/internal-dose/clinical-outcome links. Resolve impurity/species, route, duration and effect context; distinguish reference points from guidance values and measured human outcomes. Expand exact-form coverage for nitrite, ammonium and copper octanoate without guessing chemical equivalence. The current assay-response prototype remains restricted to its measured protocols and cannot supply human-risk levels. Product-to-crop integration and risk-level training remain pending.
+The first [quantitative malathion/malaoxon AChE pass](MALATHION_MALAOXON_FINDINGS.md) is complete. Next seek independent replication and applicable exposure/internal-dose/clinical-outcome links. Resolve impurity/species, route, duration and effect context; distinguish reference points from guidance values and measured human outcomes. Expand exact-form coverage for nitrite, ammonium and copper octanoate without guessing chemical equivalence. The current assay-response prototype remains restricted to its measured protocols and cannot supply human-risk levels. Product/crop evidence integration is implemented in the current chain notebook. Matched exposure, causal outcome links and validated risk-level training remain unresolved.
 
 The [publisher's dataset description](https://zenodo.org/records/19388272) identifies OpenFoodTox as structured hazard information and says original scientific outputs take precedence over export discrepancies. The findings here describe the locally acquired export and its selection, not a new safety assessment.

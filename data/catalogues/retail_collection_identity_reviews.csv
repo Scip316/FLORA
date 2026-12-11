@@ -1,0 +1,4 @@
+product_id,source_asset_id,review_status,reason
+FP_90042978,HORTI_732AC97DDC17B5C6,blocked_identity_conflict,Retail name Vermiculte conflicts with manufacturer Perlite despite same barcode and 2 L pack
+FP_90045872,HORTI_A358AA6498B08AF3,blocked_identity_conflict,Retail Moss 1 KG conflicts with manufacturer Vermiculite 2 L despite same barcode
+FP_90042990,HORTI_086CD8280B9F5B3A,blocked_formulation_conflict,Retail Captan 40Wp conflicts with manufacturer source active-constituent 50 percent and truncated chemical name

@@ -97,13 +97,13 @@ These papers, reports, references and discovery indexes are retained for their r
 | RS092 | [Understanding the impact of a non-ionic surfactant alkylphenol ethoxylate on SERS analysis of pesticides on apple surfaces](https://www.sciencedirect.com/science/article/abs/pii/S138614252300639X) | journal_article_2023 |
 | RS098 | [Simultaneous detection of mycotoxins and pesticides in human urine samples: a 24-h diet intervention comparing conventional and organic diets in Spain](https://pubmed.ncbi.nlm.nih.gov/38599273/) | journal_article_2024 |
 
-## Collection next steps
+## Source coverage and open questions
 
 - Read source methods or documentation and inspect a representative data/codebook sample where accessible.
 - Retain original identifiers, quantities, conditions, versions and unknowns before harmonising anything.
 - Keep related versions and shared upstream datasets linked to avoid counting them as independent observations.
 - Store useful research even when data is unavailable or it answers a different project question.
-- Reuse completed source-specific EDA. Current work is bounded chemical-to-health endpoint review; see the [work plan](../../TODO.md). Retain conditions, dose and evidence status before interpreting effects.
+- Reuse completed source-specific EDA. Current work follows the Product A/B ingredient, interaction and crop/human-health workflow; see the [work plan](../../TODO.md). Retain conditions, dose and evidence status before interpreting effects.
 
 ## Bounded AChE case
 

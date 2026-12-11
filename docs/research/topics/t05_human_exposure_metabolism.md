@@ -145,10 +145,10 @@ These papers, reports, references and discovery indexes are retained for their r
 | RS100 | [PFAS in land-applied biosolids: accumulation in soils, crop uptake, and potential dietary risk](https://pmc.ncbi.nlm.nih.gov/articles/PMC13373352/) | journal_article_2026 |
 | RS101 | [Bisphenol A: BfR proposes health based guidance value; current exposure data needed for a full risk assessment](https://zenodo.org/records/8340281) | BfR_018_2023 |
 
-## Collection next steps
+## Source coverage and open questions
 
 - Read source methods or documentation and inspect a representative data/codebook sample where accessible.
 - Retain original identifiers, quantities, conditions, versions and unknowns before harmonising anything.
 - Keep related versions and shared upstream datasets linked to avoid counting them as independent observations.
 - Store useful research even when data is unavailable or it answers a different project question.
-- Reuse completed source-specific EDA. Current work is bounded chemical-to-health endpoint review; see the [work plan](../../TODO.md). Retain conditions, dose and evidence status before interpreting effects.
+- Reuse completed source-specific EDA. Current work follows the Product A/B ingredient, interaction and crop/human-health workflow; see the [work plan](../../TODO.md). Retain conditions, dose and evidence status before interpreting effects.

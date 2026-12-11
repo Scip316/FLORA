@@ -1,6 +1,6 @@
 # T01: Crop growth, varieties and end-product outcomes
 
-Supporting research for later crop/application-to-harvest integration. Immediate T1 work is chemicals to human health. Crop growth/quality findings do not establish consumer-health outcomes.
+Supporting research for current crop/application-to-harvest evidence in the product/substance/interaction/food/health chain. Crop growth or quality findings do not establish consumer-health outcomes.
 
 [Research hub](../README.md) | [Current T1 contract](../../specifications/T1_FOOD_ASSESSMENT.md)
 
@@ -86,10 +86,10 @@ These papers, reports, references and discovery indexes are retained for their r
 | RS080 | [Uptake, Partitioning, and Accumulation of High and Low Rates of Carbamazepine in Hydroponically Grown Lettuce](https://pmc.ncbi.nlm.nih.gov/articles/PMC12297975/) | journal_article_2025 |
 | RS084 | [The effects of PFOA on physiological processes and oxidative damage in edible vegetables](https://pmc.ncbi.nlm.nih.gov/articles/PMC12917592/) | journal_article_2026 |
 
-## Collection next steps
+## Source coverage and open questions
 
 - Read source methods or documentation and inspect a representative data/codebook sample where accessible.
 - Retain original identifiers, quantities, conditions, versions and unknowns before harmonising anything.
 - Keep related versions and shared upstream datasets linked to avoid counting them as independent observations.
 - Store useful research even when data is unavailable or it answers a different project question.
-- Reuse completed source-specific EDA. Current work is bounded chemical-to-health endpoint review; see the [work plan](../../TODO.md). Retain conditions, dose and evidence status before interpreting effects.
+- Reuse completed source-specific EDA. Current work follows the Product A/B ingredient, interaction and crop/human-health workflow; see the [work plan](../../TODO.md). Retain conditions, dose and evidence status before interpreting effects.

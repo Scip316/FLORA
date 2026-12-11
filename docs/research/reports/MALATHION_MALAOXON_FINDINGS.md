@@ -1,6 +1,6 @@
 # Malathion/malaoxon: quantitative AChE case and bounded prototype
 
-Reviewed and analysed: 2 December 2026. Immediate scope: chemicals -> human-health evidence. The later cultivation window remains planting through harvest; this case introduces no washing or post-harvest scenario inputs.
+Reviewed and analysed: 2 December 2026. Case scope: chemical-to-health assay evidence. The cultivation window remains planting through harvest; this case introduces no washing or post-harvest scenario inputs.
 
 [Run the notebook](../../../EDA/notebooks/chemical_health/03_malathion_malaoxon.ipynb) | [Terminal prototype](../../../T1_Pipeline/health_case.py) | [Earlier coverage EDA](CHEMICAL_HEALTH_FINDINGS.md)
 

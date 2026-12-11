@@ -1,6 +1,6 @@
 # T09: Fruit and vegetable properties, interactions and coverage
 
-Supporting references for later crop/part applicability. Crop, cultivar, edible part and chemical species affect interpretation; do not transfer a reaction or health finding across all produce. Immediate T1 work focuses on chemical-to-health evidence.
+Supporting references for current crop/part applicability across the product/substance/interaction/food/health chain. Crop, cultivar, edible part and chemical species affect interpretation; do not transfer a reaction or health finding across all produce.
 
 [Research hub](../README.md) | [Current T1 contract](../../specifications/T1_FOOD_ASSESSMENT.md)
 
@@ -168,7 +168,7 @@ Research is retained independently of a current claim or a downloadable dataset.
 | RS092 | [Understanding the impact of a non-ionic surfactant alkylphenol ethoxylate on SERS analysis of pesticides on apple surfaces](https://www.sciencedirect.com/science/article/abs/pii/S138614252300639X) | journal_article_2023 |
 | RS099 | [Reclaimed water irrigation in hydroponics: Dose-dependent uptake of PMT substances and implications for lettuce and human health](https://www.sciencedirect.com/science/article/pii/S0269749125015763) | journal_article_2025 |
 
-## Collection next steps
+## Source coverage and open questions
 
 - Use completed source-specific EDA for acquired composition and lettuce files; inspect still-unacquired tomato leads with their codebooks.
 - Expand regional species and split grouped herb/berry records; resolve botanical names, cultivar and edible part.

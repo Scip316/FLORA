@@ -1,6 +1,6 @@
 # Data
 
-Repository status reviewed: 2 December 2026.
+Repository status reviewed: 6 December 2026.
 
 | Folder | Contents |
 |---|---|
@@ -27,4 +27,8 @@ The [ignore rules](../.gitignore) exclude local caches, temporary downloads, edi
 
 Use the [download guide](../downloads/README.md) for separate batch manifests and the [EDA guide](../EDA/README.md) for generated outputs. The [existing T1 data contract](../docs/research/notes/T1_DATA_CONTRACT.md) preserves source fields, units and unresolved sampling/preparation state.
 
-Chemical identity, product composition, applied quantity, measured crop concentration and human dose are separate records. The immediate research focus is chemicals -> human health; later crop scenarios cover planting through harvest. Existing post-harvest orange scenarios remain background.
+Chemical identity, product composition, applied quantity, measured crop concentration and human dose are separate records. Current research follows products, substances, interactions, growing food and human-health consequences from planting through harvest. Existing post-harvest orange scenarios remain background.
+
+## Linked reference database
+
+The [linked dataset findings](../docs/research/reports/LINKED_DATASET_FINDINGS.md) describe `raw/linked_databases/`, generated `processed/t1/linked_chemical_evidence.sqlite` and matching CSVs under `EDA/tables/linked_databases/`. Separate source IDs, native study/sample/reaction identifiers and checked foreign keys preserve evidence meaning. The acquisition manifest and dataset review remain versionable. Raw files and reproducible CSV/database outputs are already covered by `.gitignore`.

@@ -1,0 +1,3 @@
+﻿product_id,declaration_id,chemical_original,casrn,expected_cid,identity_asset_id,identity_status,limits
+FP_90091003,COL_DECL_0124,salicylic acid,69-72-7,338,CHAIN_SALICYLIC_ID,exact_declared_name_and_CAS_synonym,"Declared constituent, concentration/purity and commercial-product health effects remain unknown."
+FP_90170634,DIRECT006,1-((6-chloro-3-pyridinyl)methyl)-N-nitro-2- imidazolidinimine,138261-41-3,86287518,CHAIN_EMIT_ID,exact_literal_name_CAS_stereochemistry_unspecified,Non-stereospecific returned CID and source literal retained; do not substitute a stereospecific test material or assume crop-use authorisation.

@@ -139,7 +139,7 @@ These papers, reports, references and discovery indexes are retained for their r
 
 DB102 supplies 4,513 historical plant/matrix dissipation half-lives, with source references and incomplete condition flags. DB090's UK annual workbook was recovered: 3,550 samples across 57 food/region strata, with sample-detail totals reconciled against every analytical-summary table. See the [follow-up EDA](../reports/ACQUIRED_DATA_FINDINGS.md). Preserve residue definitions, reporting limits, crop/part and storage conditions; no global half-life or co-occurrence-to-toxicity rule follows. DB103/RS104, the PPDB 2017 data descriptor, remains useful independent research while its supplement is inaccessible.
 
-## Collection next steps
+## Source coverage and open questions
 
 - Read source methods or documentation and inspect a representative data/codebook sample where accessible.
 - Retain original identifiers, quantities, conditions, versions and unknowns before harmonising anything.

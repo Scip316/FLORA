@@ -1,0 +1,5 @@
+category_slug,collection_role,chemical_mapping_scope
+fertilisers,growing_input,declared nutrients materials and active ingredients
+pesticides-1,growing_input,source-classified pesticides; crop use not assumed
+potting-soil,growing_medium,declared substrate materials and additives
+gardening-seeds,seed,plant identity and disclosed treatment only; no invented seed composition

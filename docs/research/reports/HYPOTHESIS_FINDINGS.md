@@ -3,7 +3,7 @@
 Repository review: 2 December 2026. Source analysis/review: 30 November 2026. Retained as evidence and correlation tracking; current implementation is in the topic notebooks. Original study dates and scope remain explicit.
 
 
-Date: 30 November 2026. This extends the [acquired-batch EDA](ACQUIRED_DATA_FINDINGS.md). The historical pass selected **measured residue concentration in food**, including by-products and health-reference links. Immediate T1 work now focuses on chemical-to-health endpoints; post-harvest analyses remain background. Manufacturer labels and traceable usage examples remain the intended product inputs under the [T1 policy](../../specifications/T1_FOOD_ASSESSMENT.md#12-current-research-direction-and-source-policy).
+Date: 30 November 2026. This extends the [acquired-batch EDA](ACQUIRED_DATA_FINDINGS.md). The historical pass selected **measured residue concentration in food**, including by-products and health-reference links. Current T1 work links products, substances, interactions, growing food and human health; post-harvest analyses remain background. Manufacturer labels and traceable usage examples remain the intended product inputs under the [T1 policy](../../specifications/T1_FOOD_ASSESSMENT.md#12-current-research-direction-and-source-policy).
 
 ## What was done
 

@@ -2,7 +2,7 @@
 
 Contract version 1, established 30 November 2026. Repository implementation and scope reviewed: 2 December 2026. Generated files live under `data/processed/t1/`; the builder is [01_consolidated_evidence.ipynb](../../../EDA/notebooks/retrieval/01_consolidated_evidence.ipynb). It consumes validated existing EDA exports. It does not recompute associations, refit clusters, replace original measurements or imply that a commercial product caused an observed residue.
 
-**Scope, 1 December 2026:** Immediate research focuses on chemicals to human health. Later T1 cultivation scenarios run from planting through harvest. This existing broad research export is not a validated pre-harvest dataset. Records whose treatment stage is unresolved cannot be assumed to describe harvest conditions; explicit post-harvest scenarios and measurements remain background. Washing fields retain source/unknown metadata only and do not define a baseline or correction factor. No schema, source stage or scientific value is changed by this scope clarification.
+**Scope alignment, 6 December 2026; historical export contract retained:** Current research follows products, substances, interactions, growing food and human health. T1 cultivation scenarios run from planting through harvest. This existing broad research export is not a validated pre-harvest dataset. Records whose treatment stage is unresolved cannot be assumed to describe harvest conditions; explicit post-harvest scenarios and measurements remain background. Washing fields retain source/unknown metadata only and do not define a baseline or correction factor. No schema, source stage or scientific value is changed by this scope clarification.
 
 ## Build and validation
 

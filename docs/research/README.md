@@ -1,8 +1,8 @@
 # FLORA research
 
-Repository status reviewed: 2 December 2026. Bibliographic review and source-study dates retain their original meaning.
+Repository status reviewed: 6 December 2026. Bibliographic review and source-study dates retain their original meaning.
 
-Start with the [chemical-to-health guide](chemical_health/README.md). The first 15-target coverage EDA is complete. The next task is to establish compatible quantitative endpoint, route/dose/duration and test-system evidence for a bounded chemical-to-health question.
+Start with the [integrated product/fruit/health EDA](reports/PRODUCT_FRUIT_HEALTH_CHAIN_FINDINGS.md) and [health-evidence guide](chemical_health/README.md). Current work joins product declarations, direct-health endpoints, conditional interactions, growing-food observations and human-health interpretation; missing causal links remain unknown.
 
 Analysis and findings are now together in [topic notebooks](../../EDA/README.md): chemical health, pre-harvest products/reactions, residue monitoring, source coverage and evidence consolidation. Complete CSVs and required workbooks keep their established data paths; charts render inline in the notebooks.
 
@@ -19,12 +19,12 @@ The [source inventories](<../../research notes/README.md>) retain discovery cata
 | [T03 Mixtures/transformations](topics/t03_mixtures_transformations.md) | Core supporting research; reactions, incompatibility and biological effects remain distinct |
 | [T05 Exposure/metabolism](topics/t05_human_exposure_metabolism.md) | Core route, dose and internal-exposure context |
 | [T06 Cells/genetics/health](topics/t06_cells_genetics_health.md) | Core endpoint and evidence-system context |
-| [T02 Products/formulations](topics/t02_products_formulations.md) | Later product-to-chemical integration |
-| [T01 Crop growth](topics/t01_banana_growth.md) | Later application-to-harvest integration |
+| [T02 Products/formulations](topics/t02_products_formulations.md) | Current product-to-substance evidence |
+| [T01 Crop growth](topics/t01_banana_growth.md) | Current application-to-harvest evidence |
 | [T04 Residues/processing](topics/t04_residues_food_processing.md) | Growth-period residue evidence; post-harvest sections are background |
 | [T07 Composition/nutrition](topics/t07_composition_nutrition_radioactivity.md) | Natural-constituent references and background |
-| [T08 Environment/cultivation](topics/t08_environment_cultivation_planning.md) | Later condition and cultivation integration |
-| [T09 Crop properties](topics/t09_crop_specific_properties.md) | Later crop/part applicability and coverage |
+| [T08 Environment/cultivation](topics/t08_environment_cultivation_planning.md) | Current condition and cultivation context |
+| [T09 Crop properties](topics/t09_crop_specific_properties.md) | Current crop/part applicability and coverage |
 
 Topic collections retain their recorded review dates and access limits. They are source reviews, not current availability checks or a harmonised observation dataset. Use acquisition manifests and completed reports for later acquisition/EDA status.
 
@@ -35,7 +35,7 @@ Topic collections retain their recorded review dates and access limits. They are
 - [Initial source review](notes/T1_SOURCE_REVIEW.md).
 - [Lifecycle review and stage map](notes/FRUIT_LIFECYCLE_RESEARCH.md).
 
-The later cultivation window ends at harvest; post-harvest factors are excluded and washing is not a baseline. Health-evidence route and dose remain necessary to interpret potential consequences.
+The cultivation window ends at harvest; post-harvest factors are excluded and washing is not a baseline. Health-evidence route and dose remain necessary to interpret potential consequences.
 
 Original downloads stay under data/raw/, acquisition code under downloads/, analyses under EDA/, and runtime retrieval under T1_Pipeline/. This organisation does not relabel source observations or change executable assessment behaviour.
 

@@ -2,7 +2,7 @@
 
 Repository status reconciled: 2 December 2026. Source review date remains unchanged.
 
-This is an earlier pathway/source review, retained to support current chemical-to-health research and later product/crop integration. Post-harvest food-contact, processing and preparation sections are background. See the [current T1 contract](../../specifications/T1_FOOD_ASSESSMENT.md).
+This is an earlier pathway/source review, retained to support current product/substance/interaction/food/human-health research. Post-harvest food-contact, processing and preparation sections are background. See the [current T1 contract](../../specifications/T1_FOOD_ASSESSMENT.md).
 
 [Research hub](../README.md) | [Source-linked study notes](<../../../research notes/notes/chemical_food_notes.csv>) | [Research catalogue](<../../../research notes/catalogues/research_catalog.xlsx>)
 

@@ -1,28 +1,34 @@
 # Project FLORA
 
-Updated: 2 December 2026.
+Updated: 6 December 2026.
 
-FLORA is an agricultural research and decision-support project. T1 investigates chemicals and potential human-health effects, with bounded product/compound/pair/crop evidence maps now implemented. Matched preventive cultivation predictions remain to validate. T2 is a deferred crop-planning workstream.
+FLORA is an agricultural research and decision-support project. T1 follows products, declared substances, chemical/biological interactions, growing food and human-health consequences. The integrated evidence map is implemented; matched preventive predictions remain to validate. T2 is deferred crop planning.
 
 ## Immediate research goal
 
-Build a traceable **chemical -> human-health** evidence base before attempting the full product-to-food chain. For each substance, establish exact identity and structure, relevant health endpoints, exposure route, dose, duration, population or test system, source and uncertainty. Investigate transformation products and combined biological effects where applicable evidence exists.
+Given Product A and Product B, identify disclosed ingredients and gaps, compare substance health evidence, check documented ingredient interactions, then trace supported crop and human effects. Follow the full product -> substances -> interactions -> growing food -> human-health chain. The [T1 contract](specifications/T1_FOOD_ASSESSMENT.md) is authoritative; current tools retrieve linked evidence rather than validated arbitrary-mixture risk predictions.
+
+The [integrated pass](research/reports/PRODUCT_FRUIT_HEALTH_CHAIN_FINDINGS.md) covers all 67 collected non-seed retail products plus three reviewed formulations, 122 declaration links and all 2,415 product pairs. Eight named reference CAS identities support endpoint lookup. The earlier four-chemical/six-pair review is retained as supporting evidence, with animal/cell biology distinct from chemical transformations and exact commercial-mixture outcomes.
 
 A molecular formula identifies composition; it does not predict toxicity, reaction conditions or exposure. Correlation and shared product ingredients do not establish a causal reaction or human-health outcome. Hazard evidence is interpreted under its tested conditions.
 
-## Later product and crop integration
+## Product and crop integration
 
-The intended chain is products -> ingredients/contaminants -> crop uptake, transformation or accumulation -> harvest outcomes -> relevant human-health evidence. Support prevention during cultivation using compatible observations and explicit assumptions.
+The current research chain is products -> ingredients/contaminants -> crop uptake, transformation or accumulation -> harvest outcomes -> relevant human-health evidence. Support prevention during cultivation using compatible observations and explicit assumptions.
 
-The agricultural assessment window is planting through harvest, inclusive. Future inputs include crop/cultivar and part, farming method, location, soil/substrate, water, weather, growth stage and product/application history. Exclude post-harvest washing, transport, storage, packaging, preparation and consumption behaviour as scenario factors. Health-reference route and dose still matter when interpreting evidence. Washing is not a standard baseline.
+The agricultural assessment window is planting through harvest, inclusive. Cultivation records include crop/cultivar and part, farming method, location, soil/substrate, water, weather, growth stage and product/application history. Exclude post-harvest washing, transport, storage, packaging, preparation and consumption behaviour as scenario factors. Health-reference route and dose still matter when interpreting evidence. Washing is not a standard baseline.
 
 Manufacturer labels identify declared composition and formulation versions. Traceable published examples or videos may provide provisional usage assumptions, with URLs, passages/timestamps, original units and uncertainty. Such examples are not observed farm averages, measured food residues or validated exposure defaults.
 
 ## Existing implementation
 
-The [product-chemistry notebook and CLI](research/reports/PRODUCT_CHEMISTRY_FINDINGS.md) map seven growing products to partial declarations, all 21 product pairs and source-qualified crop effects. Class restrictions, mechanisms and claims remain distinct from tested pairs and exact-product outcomes. Related field evidence for calcium nitrate on navel oranges and a banana/malathion publisher abstract do not identify the treatment or residues of a selected retail fruit.
+The [product-chain notebook and selector](research/reports/PRODUCT_FRUIT_HEALTH_CHAIN_FINDINGS.md) join the expanded inventory, partial declarations, original OpenFoodTox endpoints/references, conditional product-pair context and fruit evidence. A source-reviewed malathion citrus field trial retains 12 parent/metabolite/tissue records as one trial, with its historical dietary assessment and different formulation. No selected retail fruit is assigned that treatment.
 
-The [T1 executable](../T1_Pipeline/README.md) retrieves source-linked evidence and performs limited declared-ingredient mass arithmetic. Its orange scenarios are post-harvest and remain historical demonstrations. It does not enforce the future pre-harvest scenario boundary or predict health risk.
+The [reaction/health/food review](research/reports/REACTION_HEALTH_FOOD_FINDINGS.md) adds four partial health profiles, all six distinct resolved-chemical pairs and source-qualified growing-food findings. Twenty-seven claim rows retain evidence systems and conditions. Three pairs have nonhuman biological evidence; an additional snail named-pair record has an unresolved CAS discrepancy. No pair-specific chemical product, direct human pair outcome or harvest-food pair outcome is established. The notebook accounts for all 113 retail declaration links while preserving unresolved ingredient forms.
+
+The [expanded collection](research/reports/RETAIL_COLLECTION_FINDINGS.md) reconciles 223 public FairPrice category listings, retains three historical pilot additions and links 113 declarations to 41 products. Fifteen manufacturer label images were reviewed alongside source text. All complete formulations remain unknown; identity/pack conflicts block borrowing. The paid vendor dataset and Cold Storage/Giant farming feeds are not verified. The existing seven-product interaction/crop pass retains its own scope and does not inherit unsupported pair verdicts for the larger catalogue.
+
+The [product-chemistry notebook and CLI](research/reports/PRODUCT_CHEMISTRY_FINDINGS.md) map seven growing products to partial declarations, all 21 product pairs and source-qualified crop effects. Class restrictions, mechanisms and claims remain distinct from tested pairs and exact-product outcomes. Related field evidence for calcium nitrate on navel oranges and a banana/malathion publisher abstract do not identify the treatment or residues of a selected retail fruit.
 
 A separate [malathion/malaoxon case](research/reports/MALATHION_MALAOXON_FINDINGS.md) now provides quantitative human AChE assay EDA and two bounded assay-response models with a terminal interface. These are laboratory-response prototypes, not human-health risk or cultivation recommendation engines.
 

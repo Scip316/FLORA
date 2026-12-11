@@ -4,7 +4,6 @@ Repository review: 2 December 2026. Source analysis/review: 30 November 2026. Re
 
 > Historical post-harvest label/study review. Retained for source provenance and retrieval reproduction; it supplies no pre-harvest defaults. See [current work](../../TODO.md).
 
-> Scope update, 1 December 2026: These orange products/scenarios and post-harvest study records are retained background. Active T1 covers planting through harvest; these records must not be relabelled or used as pre-harvest defaults. Washing is not an assessment baseline. Reviewed growth-period scenarios remain to collect.
 
 Reviewed: 30 November 2026. This adds a small traceable product catalogue and original-source study extraction for the fresh-fruit pathway. It does not establish the brand or application history behind existing monitoring samples, nor predict food residue or human harm from a product amount.
 
@@ -45,4 +44,4 @@ Four supplemental PDFs are stored under `data/raw/manufacturer_labels/labels/` a
 
 These supplemental sources are distinct from the original 52-file acquired batch. Its acquisition manifest and original checksums are unchanged. Reproduce them with `python -B downloads/acquire_manufacturer_sources.py --sample`, then `python -B downloads/acquire_manufacturer_sources.py`; use `--dry-run` for a read-only preview. The [supplemental downloader](../../../downloads/acquire_manufacturer_sources.py) reuses shared HTTPS/validation logic and checks pinned versions before publishing, without merging into the original batch manifest.
 
-These records support reproduction of the historical retrieval prototype. Current priorities are chemical-to-health endpoint review and, later, named growth-period product/application histories linked to crop outcomes at harvest. The washing trials remain source-specific background. See the [work plan](../../TODO.md).
+These records support reproduction of the historical retrieval prototype. Current priorities follow the Product A/B substance, interaction and crop/human-health contract; these orange post-harvest records retain only their dated source-reproduction and scientific-correlation roles. The washing trials remain source-specific background. See the [work plan](../../TODO.md).

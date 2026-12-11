@@ -1,6 +1,6 @@
 # Pre-harvest product, reaction and hazard EDA
 
-Repository review: 2 December 2026. Analysis date: 1 December 2026. Supporting research window: planting through harvest, inclusive. Immediate T1 priority is now chemicals to human health; product/crop integration follows later. This is the first source-linked catalogue/chemistry/hazard batch under that boundary. It is not a trained risk model or an application recommendation.
+Repository review: 2 December 2026. Analysis date: 1 December 2026. Supporting research window: planting through harvest, inclusive. The current T1 target follows products, substances, interactions, growing food and human health (scope aligned 6 December 2026). This is the first source-linked catalogue/chemistry/hazard batch under that boundary. It is not a trained risk model or an application recommendation.
 
 ## Requested outcomes and delivered evidence
 

@@ -1,8 +1,8 @@
 # FLORA documentation
 
-Repository status reviewed: 2 December 2026.
+Repository status reviewed: 6 December 2026.
 
-Current focus: **chemicals -> human health**. Product/crop integration follows later, within the planting-through-harvest boundary.
+Current focus: **Product A/B ingredients -> substance health evidence -> documented interactions -> supported crop/human consequences**, from planting through harvest. The full product/substance/growing-food/human-health chain and its uncertainty remain explicit. Start with the [integrated findings](research/reports/PRODUCT_FRUIT_HEALTH_CHAIN_FINDINGS.md).
 
 | Document | Role |
 |---|---|

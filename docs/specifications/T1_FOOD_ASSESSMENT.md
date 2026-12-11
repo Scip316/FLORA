@@ -1,79 +1,63 @@
-# T1: chemical and human-health research
+# T1: Product A/B, chemical interactions and health evidence
 
-Updated: 2 December 2026. This specification separates the immediate research phase from later product/crop integration and the existing historical executable.
+Updated: 6 December 2026. This is the current T1 contract.
 
 ## 1 Purpose
 
-Establish what the evidence says about individual chemicals, transformation products and mixtures affecting human health, including the conditions, magnitude and limits of those findings.
+Support prevention during cultivation by investigating products -> substances -> interactions -> growing fruit/crops -> human health. Retain direct chemical/product and mixture health effects alongside the food-mediated pathway. The agricultural window is planting through harvest, inclusive.
 
-The chemical-health chain is **chemical -> human health**. Current bounded mapping also covers **product -> declared compounds**, **product-pair conditions** and **product -> growing-crop evidence**. The full **product -> chemicals -> crop/food -> human health** prediction chain remains to establish, supporting prevention during cultivation.
+### 1.1 Product A/B workflow
 
-### 1.1 Immediate workflow
+1. Identify the exact products, formulation/version and all source-disclosed ingredients. Preserve amounts, original units, chemical form, identifiers and undisclosed portions. A partial label is not a complete recipe.
+2. Compare identified substances with applicable human-health evidence. Keep endpoint, route, dose, duration, population/species, evidence system, authority/date and uncertainty. Unresolved substances remain unresolved.
+3. Check documented interactions between ingredients in A and B, including relevant coformulants and known transformation products. Record reactants/products or schematic status, source conditions, timing and evidence strength. Distinguish chemical conversion, physical incompatibility and biological interaction. Formula matching or co-occurrence does not establish a reaction.
+4. Trace supported effects to growing fruit/crops and humans, both directly and through affected food. Keep plant injury, yield/composition changes, residues, exposure and clinical outcomes as different endpoints. Explain which links are established and which are unknown.
 
-1. Identify each substance, preserving exact name, CAS/other identifiers, chemical form, molecular formula, structure and ambiguity.
-2. Organise harmful, beneficial, unchanged and conflicting health findings by endpoint and test system.
-3. Retain route, dose/concentration, units, duration, population/organism, effect size, uncertainty and source.
-4. Record documented reactions, degradation, biological transformations and mixture responses with their conditions. Distinguish balanced equations, schematic pathways, model predictions and measured outcomes.
-5. Conduct source-specific EDA on available, compatible records. Expose identity gaps, duplicate study exports, endpoint coverage and condition-dependent findings.
-6. Develop a bounded algorithm or trained model only after its target, data suitability and validation are established. A .pkl file is a possible delivery format, not evidence of scientific validity.
+This workflow defines the research target. Current tools provide linked evidence queries and a general pair table; they do not exhaustively predict arbitrary reactions or provide a validated safe/unsafe verdict.
 
 ### 1.2 Current research direction and source policy
 
-Use acquired reference data and authoritative or primary sources with explicit review depth. Keep exact formulation/chemical species, source version, original fields and units. A reference row or flattened study-export row is not necessarily an independent experiment.
+Use manufacturer labels/SDS and authoritative or primary scientific sources, retaining exact product/chemical identities, source dates, review depth and original fields. Published usage examples may supply explicitly sourced assumptions, never invented exposure defaults. Retail category placement is not evidence of edible-crop suitability. Unknown coformulants remain unknown, and nutrient guarantees do not identify molecular salts or free reactive oxides.
 
-For the product layer, manufacturer labels supply declared composition. Published examples/videos can supply provisional usage assumptions if the URL, relevant passage/timestamp, original quantity basis and uncertainty are retained. User actual-use records, such assumptions and measured crop outcomes remain separate. Undisclosed coformulants remain unknown. A nutrient guarantee does not identify its molecular salts; an oil-spray restriction is not automatically applicable to every hydrocarbon solvent. Pair restrictions must retain exact products, partner identity/class, crop, concentration/pH/water context and mixture or sequential timing.
+Keep human clinical, animal, cell, computational, authority-assessment and manufacturer-claim evidence separate. Handling-route references are not dietary thresholds. ADI, ARfD, AOEL and other values retain their original population, endpoint, units and purpose. Source restrictions and biological synergism are not themselves measured human harm or new chemical products.
 
-For health evidence, preserve human, animal, cell and computational evidence separately. An occupational inhalation reference cannot automatically become a dietary threshold. ADI, ARfD, AOEL and other values retain their endpoint, population, units and intended scope; do not average them into one universal toxicity score.
+Preserve source row/entity grain, censoring, actual zeros, missingness, repeated trial lists, crop extrapolation and cohort overlap. A source summary is not necessarily an independent experiment. Unsupported or incompatible comparisons return unknown with a reason. Source-specific uncertainty and contradictory findings remain visible.
 
-Chemical formula matches are identity evidence. Correlation, co-declaration, crop injury, precipitation, hazard classification and observed human illness are different outcomes. Missing interaction evidence means unknown.
+## 2 Inputs and evidence records
 
-## 2 Inputs and research records
+### 2.1 Products and chemical records
 
-### 2.1 Immediate chemical inputs
+Exact product IDs or names, manufacturer, market, pack/formulation/version and declared composition start lookup. Include CAS or other identifiers only when corroborated. Salts, ions, stereochemistry, material grade and purity may matter. An unresolved ingredient class must not be replaced with a convenient single compound.
 
-A chemical name or identifier starts lookup; unresolved names and multiple candidates need explicit review. Include species, salt/ion/form, purity or formulation context where known. A shared elemental formula cannot substitute for substance or species identity.
-
-| Record | Required context |
+| Evidence | Required context |
 |---|---|
-| Chemical identity | Source ID, original name/identifiers, exact or ambiguous match, formula/structure source |
-| Health finding | Chemical, endpoint, evidence/test system, route, dose, units, duration, result, source and limitations |
-| Reference value | Authority/date, endpoint, type, species/population, original value/units and applicability |
-| Transformation | Participants/products, equation or schematic status, mechanism, matrix, conditions, time, source and observed/predicted status |
-| Mixture finding | Participants, concentrations/ratios, endpoint, conditions, reference model, observed result and uncertainty |
-| Source provenance | Original file/URL, version/date, row/page/section, access/review depth and hash where acquired |
+| Ingredient | Product/source identity, original name, quantity basis, resolved or ambiguous identity, undisclosed portions |
+| Health finding | Substance, endpoint, evidence system, route, dose, units, duration, population/organism, result and limits |
+| Interaction | Participants, products/equation or schematic status, medium, pH, temperature, concentration/ratio, light, time and source |
+| Crop finding | Crop/cultivar, part, treatment/formulation, application context, stage, endpoint, measurement and source |
+| Fruit-to-human link | Applicable measured residue/analyte basis, exposure and health-endpoint context; distinguish observed and assessed results |
+| Provenance | Original source/URL, authority/version/date, row/page/section, acquisition/review status and hash where acquired |
 
-The broad research contract does not imply a universal health-risk engine. The separate [bounded AChE prototype](../research/reports/MALATHION_MALAOXON_FINDINGS.md) accepts an exact chemical CAS, deposited assay ID and molar assay concentration; it returns an assay-response estimate or unknown. It does not accept farm exposure as interchangeable with laboratory concentration.
+### 2.2 Cultivation inputs
 
-### 2.2 Later cultivation inputs
+Crop/cultivar, plant part, farming method, location, soil/substrate, irrigation/water, temperature/light/weather, season, growth stage and product/application history. Application details include amount, quantity basis, dilution, method, frequency, timing and whether products were mixed or applied sequentially.
 
-Crop/cultivar, plant part, farming method, location, soil/substrate, irrigation/water, temperature/light/weather, season, growth stage and product/application history. Product identity includes formulation/version, amount, quantity basis, dilution, application method, frequency, timing and relevant combinations.
-
-The agricultural window is **planting through harvest, inclusive**. Exclude post-harvest washing, coatings, packaging, transport, storage, cooking and consumption behaviour as scenario factors. Washing varies by product/method and is not a baseline. Health route/dose evidence remains necessary for interpreting potential consequences; it does not add downstream farming inputs.
-
-The intended later interface lets the user select products and a crop, with sourced assumptions and optional actual-use details. It cannot infer missing exposure links from selection alone.
+Exclude post-harvest washing, coatings, packaging, transport, storage, preparation and consumption behaviour as scenario factors. Washing is not a baseline. Source toxicology/exposure context remains necessary to interpret human-health evidence and does not add downstream farming inputs. Stage-unknown samples stay stage-unknown.
 
 ## 3 Expected outputs
 
-A traceable chemical evidence profile: identity resolution, documented health endpoints under applicable conditions, supported transformation/mixture findings, contradictions, missing fields and explicit unknowns. Source citations and quantity bases accompany conclusions.
+A source-linked comparison of A and B: declared ingredients and gaps; individual substance health findings; documented ingredient-pair interactions and conditions; supported crop/human effects; uncertainty, contradictions and missing causal links. Distinguish tested commercial formulations, related substances/materials, class restrictions and unresolved cases.
 
-EDA should report coverage, missingness, duplicate/export grain, exact identity matches, compatible endpoint distributions and condition-specific relationships. Clusters and associations remain exploratory. Risk levels need a defined outcome, exposure basis, justified decision rule and validation; presence or hazard alone does not determine them.
+The general combination table preserves every distinct inventory pair, including unknown pairs. More rows or missing adverse findings do not establish compatibility. Risk levels require an applicable exposure basis, a defined outcome and independent validation. No universal toxicity score or automatic reaction/harm prediction is implemented.
 
-## 4 Existing implementation and limits
+## 4 Current implementation
 
-The [product/compound/pair/crop EDA](../research/reports/PRODUCT_CHEMISTRY_FINDINGS.md) now maps the seven reviewed growing products, all 21 distinct pairs, seven conditional partner-class findings and eleven crop records. One original related-chemical field paper and one publisher abstract supply different evidence depths. Product/fruit rows supply identity context only; composition remains partial, pair verdicts remain unknown and no exact-product harvest outcome or risk prediction is inferred. New `products.py` commands expose these qualified maps separately from the historical assessment.
+The [integrated notebook and findings](../research/reports/PRODUCT_FRUIT_HEALTH_CHAIN_FINDINGS.md) cover 70 inventoried products: 67 non-seed retail records plus three reviewed formulations. They contain 122 declaration links, eight named reference CAS identities, all 2,415 distinct product pairs, 16 qualified cases and 19 product-context links. Complete formulations remain unknown. Seeds with undisclosed treatment identities are excluded from chemical pairing.
 
-[assess.py](../../T1_Pipeline/assess.py) is an existing terminal/Excel **evidence-retrieval prototype** with limited declared-product-mass arithmetic. Its orange scenarios are post-harvest examples. It retrieves broad monitoring/reference evidence without enforcing the later cultivation boundary.
+Structured extraction adds 83 crop/region summary rows, 929 source-list entries, fifteen clinical observations, two animal inhalation endpoints, fourteen harvested-fruit/context records, fourteen source-fitted field parameters and metabolism context. These counts have different grains; they are not combined into independent trial or patient totals. The thirteen point-level fruit-residue observations retain their separate source grain.
 
-[Pre-harvest EDA](../research/reports/PREHARVEST_FINDINGS.md) adds catalogue/identity analysis, aqueous equations, formulation declarations and condition/hazard records. It does not supply a general reaction database or validated chemical-to-human health model.
+The [selector guide](../../T1_Pipeline/README.md) documents product declarations, individual health evidence, pair context and crop traces. The separate AChE prototype models a measured laboratory endpoint under its supported protocols. No validated cultivation-to-human-risk model is implemented. T2 and the web interface remain deferred.
 
-The separate [retail catalogue pilot](../research/reports/RETAIL_CATALOGUE_FINDINGS.md) now supports selecting gardening inputs and fresh-fruit listings and comparing declared fruit attributes. Reviewed composition may link an exact product to chemical evidence. Retail fruit identity is not a measured farm/harvest sample: product application, crop-health effects, residues and human risk remain unknown unless compatible evidence is acquired. Retail preparation/storage text remains background and does not change the cultivation boundary.
+## 5 Outstanding evidence
 
-[Formula snapshots and research notes](../research/chemical_health/README.md) support identity and pathway review. Formula exports are validated. The [first chemical-health coverage EDA](../research/reports/CHEMICAL_HEALTH_FINDINGS.md) preserves original study/reference fields, resolves source entities and critical-endpoint links, and retains two targeted source reviews. A separate [quantitative malathion/malaoxon case](../research/reports/MALATHION_MALAOXON_FINDINGS.md) now fits two bounded assay-response models from primary data. Human-risk interpretation and a validated T1 risk model remain pending.
-
-The [existing data contract](../research/notes/T1_DATA_CONTRACT.md) remains the contract for the historical consolidation; this specification does not silently change its fields or source stages.
-
-## 5 Completion evidence for the immediate phase
-
-A bounded chemical/endpoint question has reviewed identity, source-linked health evidence and applicable route/dose/duration context. EDA reconciles source grain, missingness and findings. Any algorithm/model has a stated target, baseline, leakage-aware evaluation and documented limitations. Unsupported or incompatible cases return unknown with a reason.
-
-Product-to-harvest integration, product substitution, T2 and the web interface remain later work. See [current status and pending work](../TODO.md).
+Resolve 26 non-seed compositions, undisclosed coformulants, exact forms/material grades and seed treatments. Acquire applicable exact-formulation pair measurements, matched preharvest application/fruit-part data and compatible human exposure/endpoint evidence. Retain unresolved source access and identity conflicts. The [work plan](../TODO.md) and [readiness report](../research/reports/DATA_READINESS.md) track the gaps.

@@ -112,7 +112,7 @@ The EDA therefore supports selecting bounded hypotheses and building traceable s
 
 ## Current interpretation and next research
 
-These source-specific findings support the chemical-to-health evidence work. Compatible application, crop/part, exposure and endpoint observations remain necessary for later product/crop integration. Post-harvest preparation is background and washing is not a baseline. See the [current work plan](../../TODO.md).
+These source-specific findings support the current product/substance/interaction/food/human-health evidence chain. Compatible application, crop/part, exposure and endpoint observations remain necessary to establish missing causal links. Post-harvest preparation is background and washing is not a baseline. See the [current work plan](../../TODO.md).
 
 ## Source-specific checks retained from acquisition follow-up
 

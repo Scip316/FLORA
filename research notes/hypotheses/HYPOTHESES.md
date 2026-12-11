@@ -1,6 +1,6 @@
 # The 140 research hypotheses
 
-Repository status reviewed: 2 December 2026. Immediate T1 work is chemicals to human health; post-harvest questions below remain background.
+Repository status reviewed: 2 December 2026. Current T1 work follows the Product A/B ingredient, interaction and crop/human-health contract; post-harvest questions below remain background.
 
 Historical 30 November 2026 EDA target: measured food residue concentration, extending to by-products and human-health links. These are exploratory questions. The status below records what the current data could assess; it does not mean a hypothesis was proven.
 
