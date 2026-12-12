@@ -8,6 +8,7 @@ import argparse
 import concurrent.futures
 import csv
 import hashlib
+import http.client
 import http.cookiejar
 import json
 from pathlib import Path
@@ -137,7 +138,7 @@ def acquire(row, previous, target_path=None):
         partial.rename(target)
         result.update(status="acquired", local_file=target.relative_to(ROOT.parent).as_posix(),
                       bytes=size, sha256=digest.hexdigest())
-    except (urllib.error.URLError, TimeoutError, OSError, ValueError, zipfile.BadZipFile) as error:
+    except (urllib.error.URLError, http.client.IncompleteRead, TimeoutError, OSError, ValueError, zipfile.BadZipFile) as error:
         result.update(status="failed", error=f"{type(error).__name__}: {error}")
         if "partial" in locals() and partial.exists():
             partial.unlink()

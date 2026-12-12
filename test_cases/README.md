@@ -1,6 +1,6 @@
 # Test cases
 
-Checks reviewed: 11 December 2026. All 189 offline tests pass. Source-specific regressions cover the existing workflows and the product/component/reaction database; organisation checks cover categorical paths, source-inventory conflicts, workbook preservation and Windows batch failure/dry-run handling.
+Checks reviewed: 13 December 2026. All 196 offline tests pass. Source-specific regressions cover the existing workflows and the product/component/reaction database; organisation checks cover categorical paths, source-inventory conflicts, workbook preservation and Windows batch failure/dry-run handling.
 
 Standard-library unittest checks cover the current product/substance/interaction/crop/health evidence pipeline, structured extraction, acquisition and bounded supporting prototypes. Existing scientific inputs are not modified by these fixtures. T2 and a validated exposure/clinical-risk engine remain unimplemented.
 
@@ -79,3 +79,10 @@ Ten [linked dataset regressions](test_linked_databases.py) cover CAS checksums, 
 ## Folder organisation and source inventories
 
 `python -B -m unittest test_cases.test_repository_organisation` runs six cases covering explicit export categories, unattempted and manifest-only routes, conflicting asset URLs, acquired-versus-local-file state, idempotent Excel refreshes preserving unrelated sheets, and native Windows batch failure/dry-run propagation. The current acceptance receipt is `EDA/metadata/repository_organisation_validation_2026-12-11.json`.
+
+
+## Additional toxicology sources and interrupted transfers
+
+Six extraction cases in [test_toxicology_extension.py](test_toxicology_extension.py) preserve exact-CAS selection, source row grain, original precision/qualifiers, protocol fields, missing values, empty target coverage and required-source failures. Human records with undetermined experimental status remain review-required rather than being labelled guidance. [test_interrupted_download.py](test_interrupted_download.py) verifies that incomplete HTTP responses become source failures and cannot publish partial files.
+
+Actual source/database reconciliation is separate from these synthetic tests: [additional toxicology findings](../docs/research/reports/TOXICOLOGY_EXTENSION_FINDINGS.md) and `EDA/scripts/validate_toxicology_extension.py` retain the source, pre-build baseline and publication checks.

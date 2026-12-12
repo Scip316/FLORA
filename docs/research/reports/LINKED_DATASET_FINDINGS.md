@@ -1,6 +1,6 @@
 # Linked chemical, product, health and reaction datasets
 
-Collected: 6 December 2026. The deliverable is machine-readable source data, linked CSV exports and a SQLite reference database. Planting through harvest remains the T1 intervention boundary. Missing evidence stays unknown; a crop effect alone does not establish human harm.
+Initial collection: 6 December 2026. Toxicology expansion: 12 December 2026. The deliverable is machine-readable source data, linked CSV exports and a SQLite reference database. Planting through harvest remains the T1 intervention boundary. Missing evidence stays unknown; a crop effect alone does not establish human harm.
 
 ## Files and reproduction
 
@@ -13,7 +13,7 @@ python -B EDA/scripts/notebook_support.py linked_databases --rebuild
 python -B EDA/scripts/notebook_support.py linked_databases --rebuild --sample
 ```
 
-Matching source snapshots are reused by SHA-256. Existing unmatched raw files are never overwritten. The acquisition helper checkpoints each completed asset, verifies archives and owner byte counts, and allows recovery of completed files from an interrupted pre-manifest batch only with an exact owner byte count and structural check. Eighteen planned assets were acquired. The first ChemExpo transfer failed ZIP validation; a second transfer passed. Twelve completed files from the interrupted first batch were recovered with explicit provenance notes; unavailable original HTTP headers were not invented.
+Matching source snapshots are reused by SHA-256. Existing unmatched raw files are never overwritten. The acquisition helper checkpoints each completed asset, verifies archives and owner byte counts, and allows recovery of completed files from an interrupted pre-manifest batch only with an exact owner byte count and structural check. The initial eighteen planned assets were acquired; six additional ToxVal workbooks bring the current plan and manifest to 24 acquired assets. See [additional toxicology findings](TOXICOLOGY_EXTENSION_FINDINGS.md). The first ChemExpo transfer failed ZIP validation; a second transfer passed. Twelve completed files from the interrupted first batch were recovered with explicit provenance notes; unavailable original HTTP headers were not invented.
 
 The [source plan](<../../../research notes/acquisition/linked_database_source_plan.csv>), [manifest](<../../../research notes/acquisition/linked_database_source_manifest.csv>) and [dataset review](<../../../research notes/catalogues/linked_database_review.csv>) establish source identity, versions, byte counts, hashes, keys and applicability. Older discovery catalogues retain their discovery-time status; this manifest establishes current acquisition.
 
@@ -23,7 +23,7 @@ The [source plan](<../../../research notes/acquisition/linked_database_source_pl
 |---|---|---|
 | [EPA ChemExpo / CPDat](https://comptox.epa.gov/chemexpo/get_data/) | Bulk composition CSV inside a ZIP | Curated CAS and DTXSID; external document/product groups use source + document ID + product name. That composite is not a native retailer SKU. All disclosed co-ingredient rows in selected groups are retained, including repeated product-use-category contexts. |
 | [EPA ToxRefDB](https://www.epa.gov/comptox-tools/downloadable-computational-toxicology-data) | Version 3.0 POD CSV, study/chemical workbook and dictionary | Study ID + DTXSID joins POD records to the CAS-bearing study table. Purity, source-chemical and protocol comments remain intact. Animal study points of departure are not human safe doses. |
-| [EPA ToxValDB](https://www.epa.gov/comptox-tools/downloadable-computational-toxicology-data) | Version 9.7.0 OPP, EFSA, ToxRefDB, ECOTOX and WHO IPCS workbooks, dictionary and source information | CAS, DTXSID, source hash, original source URL and workbook row. These are five source workbooks, not the whole release. Overlapping source studies are not pooled into independent experiments. |
+| [EPA ToxValDB](https://www.epa.gov/comptox-tools/downloadable-computational-toxicology-data) | Version 9.7.0 OPP, EFSA, ToxRefDB, ECOTOX, WHO IPCS, IRIS, HESS, PPRTV, ATSDR MRLs, ChemIDplus and ECHA IUCLID workbooks, dictionary and source information | CAS, DTXSID, source hash, original source URL and workbook row. These are eleven source workbooks, not the whole release. Overlapping source studies are not pooled into independent experiments. |
 | [USDA Pesticide Data Program](https://www.ams.usda.gov/datasets/pdp/pdpdata) | Complete 2024 and 2025 ZIPs containing sample/result text files, reference workbooks and dictionaries | Year + sample key links analytical results to samples. Year + pesticide code links to reference names. Five parent names have an explicit reviewed CAS crosswalk; metabolites are not substituted for parents. Monitoring is background, excluded from preharvest training and treatment inference. |
 | [Rhea](https://www.rhea-db.org/help/download) and its synchronized ChEBI snapshot | Reaction RDF, ChEBI OWL, direction-ID crosswalk and pH 7.3 microspecies mapping | Master reaction IDs, sides, participants, compound IDs, ChEBI and source registry cross-references. This is biochemical chemistry, not arbitrary product-mixing prediction. Enzyme/organism applicability, farm conditions and crop/human consequences require separate evidence. |
 
@@ -39,7 +39,7 @@ ChemExpo is a broad chemical/product reference and includes personal-care and ot
 | External CPDat document/product groups containing a target CAS | 4,497 |
 | Associated CPDat composition/PUC rows, including disclosed co-ingredients | 75,222 |
 | Groups with an original Agriculture category / composition rows in that category | 535 / 1,860 |
-| Selected ToxVal endpoint/reference records | 1,186 |
+| Selected ToxVal endpoint/reference records | 1,346 |
 | Selected ToxRef studies / POD records | 42 / 458 |
 | USDA samples / selected parent-chemical analytical results | 19,780 / 81,050 |
 | Rhea master reactions / participant-side links | 19,005 / 92,281 |
@@ -49,11 +49,11 @@ ChemExpo is a broad chemical/product reference and includes personal-care and ot
 
 The 81,050 selected monitoring results comprise 79,576 nondetections, 199 below-quantification records and 1,275 other source-reported detections. These are analytical records, not counts of affected people, unsafe foods or independent preharvest experiments. The source dictionaries describe each code and qualifier.
 
-Source selection was reconciled against 3,574,049 CPDat rows, 61,976 rows across the five selected ToxVal workbooks, 6,341 ToxRef study/chemical rows, 42,435 POD rows and 5,783,839 USDA analytical results. Full raw files remain available; the exported toxicology/monitoring tables are target-specific subsets. Salicylic acid and copper octanoate have no exact-CAS endpoint rows in these five selected ToxVal sources. That is a coverage gap, not evidence of safety. Six point-level fruit observations concern a metabolite outside the eight declared reference identities and are not silently reassigned to the parent.
+Source selection was reconciled against 3,574,049 CPDat rows, 182,115 rows across the eleven selected ToxVal workbooks, 6,341 ToxRef study/chemical rows, 42,435 POD rows and 5,783,839 USDA analytical results. Full raw files remain available; the exported toxicology/monitoring tables are target-specific subsets. Salicylic acid now has thirteen exact-CAS records from the added sources. Copper octanoate still has no matching ToxVal endpoint rows; that is a coverage gap, not evidence of safety. Six point-level fruit observations concern a metabolite outside the eight declared reference identities and are not silently reassigned to the parent.
 
 ## Database contract
 
-Every exported CSV has the same table in SQLite. `source_assets` contains provenance for the eighteen newly acquired files; reused outcomes retain their original source IDs, URLs and hash/review limitations. `input_files` fingerprints derived inputs, and source records retain row/member locations. `extraction_coverage` reconciles source and selected counts. `chemical_coverage` reports each target's available evidence without assigning a risk score.
+Every exported CSV has the same table in SQLite. `source_assets` contains provenance for the 24 acquired files; reused outcomes retain their original source IDs, URLs and hash/review limitations. `input_files` fingerprints derived inputs, and source records retain row/member locations. `extraction_coverage` reconciles source and selected counts. `chemical_coverage` reports each target's available evidence without assigning a risk score.
 
 ToxVal's original `CASRN` column is exported as `source_casrn`, with the same value in the join column `casrn`, because SQLite column names ignore case. Other source units, qualifiers, comments and missing-value strings remain available; numeric helper columns do not replace original values.
 
@@ -97,7 +97,11 @@ SELECT result_state, COUNT(*) FROM pdp_results GROUP BY result_state;
 - Existing qualified clinical, crop-residue, composition, metabolism and field-parameter tables are reused without pooling cohorts, expanding multiplicities into invented trials or transferring commercial formulation claims. Their original limits remain applicable.
 - No new tested exact Product A + Product B outcome, safe-mixture verdict, human-risk score or complete product -> reaction -> affected fruit -> human outcome is established by these joins.
 
-## Verification
+## Current verification (13 December 2026)
+
+Full and separate sample outputs were rebuilt through the canonical notebook definitions using direct Python execution. All 41 linked CSVs and 29 extension CSVs match their SQLite tables/views; full/sample CSV hashes agree. Source-cell reconciliation checks all eleven ToxVal tables and preserves the original values and context. One existing undetermined human record receives a documented scope-only correction. The 196-test offline suite passes. Current kernel startup remains blocked by missing `wcwidth`; no current rendered-notebook acceptance is claimed. See `EDA/metadata/toxicology_extension_validation_2026-12-12.json` and the [extension findings](TOXICOLOGY_EXTENSION_FINDINGS.md).
+
+## Initial verification (6 December 2026)
 
 The full and separate sample-namespace notebook rebuilds executed successfully in real Python kernels; sample mode deliberately retains the complete reference graph. All 41 CSV tables match their SQLite tables row for row, and full/sample CSV hashes agree. SQLite integrity and foreign-key checks pass, covering 28 declared relationships; all 1,061 reused product-outcome references resolve to their named destination records. Censored monitoring results have no derived exact numeric concentration.
 

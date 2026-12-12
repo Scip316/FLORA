@@ -1,6 +1,6 @@
 # Product, component, reaction and impact database
 
-Source collection: 8 December 2026. Layout updated: 11 December 2026. The deliverable is a self-contained SQLite database and 29 CSV exports. It extends the existing linked database, preserving the original 70 FLORA products, 122 declarations and all 2,415 product combinations. External registered products remain separate identities.
+Source collection: 8 December 2026. Layout updated: 11 December 2026. Linked toxicology expanded: 12 December 2026. The deliverable is a self-contained SQLite database and 29 CSV exports. It extends the existing linked database, preserving the original 70 FLORA products, 122 declarations and all 2,415 product combinations. External registered products remain separate identities.
 
 ## Files and source inventory
 
@@ -8,7 +8,7 @@ Source collection: 8 December 2026. Layout updated: 11 December 2026. The delive
 - [CSV directory](../../../data/derived/T1/product_reaction_database/) and [build summary](../../../data/derived/T1/product_reaction_database/summary.json)
 - [Product components](../../../data/derived/T1/product_reaction_database/products/product_components.csv): names, quantities, units, declaration sources, reference CAS and unresolved identities.
 - [Reaction catalogue](../../../data/derived/T1/product_reaction_database/reactions/reaction_catalog.csv) and [reaction impacts](../../../data/derived/T1/product_reaction_database/reactions/reaction_impacts.csv)
-- [Impact records](../../../data/derived/T1/product_reaction_database/health/impact_records.csv): 1,336 existing clinical, animal, fruit, crop and toxicological records, with original values, units, qualifiers and full source context.
+- [Impact records](../../../data/derived/T1/product_reaction_database/health/impact_records.csv): 1,496 clinical, animal, fruit, crop and toxicological records, with original values, units, qualifiers and full source context.
 - [Product reaction associations](../../../data/derived/T1/product_reaction_database/reactions/product_reaction_candidates.csv): 307 reference associations, retaining identity basis and participant role.
 - [Product coverage](../../../data/derived/T1/product_reaction_database/products/product_evidence_coverage.csv): every existing product, including unresolved composition and missing evidence.
 
@@ -44,7 +44,7 @@ These are source records with preserved overlap, not unique elementary reactions
 
 This is all records in the acquired catalogues, not all possible commercial-product reactions. The exposomics deposit's uncurated PubChem reaction dump is 1,206,386,688 bytes; it and Tables 2/5 exceed the existing shared acquisition limit and were not acquired. Metadata and exclusions remain recorded. Smaller model tables do not replace that raw dump or experimental formulation tests.
 
-`product_component_impacts` supplies 2,015 reference-CAS associations to existing endpoints. The inherited `product_outcome_links` table also retains source-specific product/material associations for records without resolved CAS; those do not become chemical-identity matches. Original values, units, qualifiers, routes, species, duration and crop/part fields are exposed without rescaling; complete source records remain in JSON. Metabolites such as malaoxon and omethoate remain separate in `impact_chemical_references`. Missing CAS is SQL NULL, with original blanks preserved in JSON. Metabolites are not inserted into product formulations. Missing/nonfinite/censored soil values do not become zero; original expressions and validity flags remain available.
+`product_component_impacts` supplies 2,205 reference-CAS associations to existing endpoints. The inherited `product_outcome_links` table also retains source-specific product/material associations for records without resolved CAS; those do not become chemical-identity matches. Original values, units, qualifiers, routes, species, duration and crop/part fields are exposed without rescaling; complete source records remain in JSON. Metabolites such as malaoxon and omethoate remain separate in `impact_chemical_references`. Missing CAS is SQL NULL, with original blanks preserved in JSON. Metabolites are not inserted into product formulations. Missing/nonfinite/censored soil values do not become zero; original expressions and validity flags remain available.
 
 `reaction_impacts` retains reviewed fruit/human context and unknown effects elsewhere. Ingredient endpoints are never automatically assigned as reaction consequences. Model ADMET is not measured human toxicity. Monitoring/downstream records retain their source/background roles. Planting through harvest remains the active scenario boundary. Crop injury, occurrence and composition alone do not establish human harm or benefit. Matched exposure-to-health chains and exact commercial-pair outcomes remain unestablished.
 
@@ -93,7 +93,7 @@ SELECT evidence_scope,endpoint_original,value_original,unit_original,
 FROM product_component_impacts WHERE product_id='FP_175093';
 ```
 
-Current verification checks SQLite integrity/foreign keys, every exported CSV against its SQL table/view, input fingerprints and complete product/pair coverage. The current relocation/acceptance receipt is `EDA/metadata/repository_organisation_validation_2026-12-11.json`. Previous build checks and kernel limitations are recorded in [LEGACY.md](../../LEGACY.md). Source measurements and study dates retain their original provenance.
+Current verification checks SQLite integrity/foreign keys, every exported CSV against its SQL table/view, input fingerprints and complete product/pair coverage. The current toxicology-expansion receipt is `EDA/metadata/toxicology_extension_validation_2026-12-12.json`; the earlier layout/preservation receipt remains `EDA/metadata/repository_organisation_validation_2026-12-11.json`. The [additional toxicology findings](TOXICOLOGY_EXTENSION_FINDINGS.md) explain the new records and the one scope-only correction. Previous build checks and kernel limitations are recorded in [LEGACY.md](../../LEGACY.md). Source measurements and study dates retain their original provenance.
 
 ## Remaining source gaps
 

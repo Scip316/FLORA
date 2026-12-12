@@ -44,10 +44,17 @@ htmlcov/
 # Dataset database/columnar files wherever a local export is placed.
 # Download inventories, authored curated inputs and blank templates stay versioned.
 *.sqlite
-*.sqlite3
 *.sqlite-wal
 *.sqlite-shm
+*.sqlite-journal
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.sqlite3-journal
 *.db
+*.db-wal
+*.db-shm
+*.db-journal
 *.parquet
 *.arrow
 *.feather
@@ -57,6 +64,9 @@ htmlcov/
 # Interrupted downloads/writes and editor temporary files
 *.part
 .flora-*.tmp
+# SQLite build stages and byte-verified audit copies may include source-like CSVs.
+.flora-evidence-*/
+/flora_audit_snapshot_*/
 *.swp
 *.swo
 ~$*

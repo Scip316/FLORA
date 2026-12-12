@@ -1,6 +1,6 @@
 # FLORA: current work
 
-Updated: 11 December 2026.
+Updated: 13 December 2026.
 
 ## Target
 
@@ -15,7 +15,7 @@ Given Product A and Product B: identify disclosed ingredients, compare each iden
 | General product pairs | 2,415 distinct pairs; fifteen have conditional class/candidate context and eight have related biological evidence; exact commercial-pair outcomes unestablished |
 | Health and crop cases | Sixteen qualified cases linked to nineteen product contexts; thirteen point-level fruit-residue records across two source contexts |
 | Structured outcomes | Eight extraction units from seven acquired assets: 83 crop/region rows, 929 source-list entries, fifteen clinical observations, two animal endpoints, fourteen harvested-fruit/context records and fourteen fitted field parameters |
-| Linked source datasets | Eighteen acquired assets from CPDat, ToxRefDB, selected ToxValDB sources, USDA PDP and Rhea/ChEBI; CSV and SQLite reference joins retain applicability limits |
+| Linked source datasets | Twenty-four acquired assets from CPDat, ToxRefDB, eleven selected ToxValDB source tables (1,346 endpoint/reference records), USDA PDP and Rhea/ChEBI; CSV and SQLite reference joins retain applicability limits |
 | Health references | Original OpenFoodTox extraction: 105 document entities and 32 reference-family records; additional clinical/crop observations remain separate |
 | Product/reaction database extension | 24 additional assets; APVMA external components, soil fate, source annotations and a 38,828-entry reaction/context catalogue with predictions labelled; [coverage](research/reports/PRODUCT_REACTION_DATABASE_FINDINGS.md) |
 | Analysis delivery | Nineteen topic notebooks with inline charts, maintained Markdown findings and source-qualified selector queries |

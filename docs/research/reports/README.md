@@ -6,6 +6,7 @@ The current focus follows products, substances, interactions, growing food and h
 
 | Report | Role |
 |---|---|
+| [Additional toxicology references](TOXICOLOGY_EXTENSION_FINDINGS.md) | Six additional EPA-distributed ToxValDB source tables, exact-CAS extraction, preserved endpoint context and validation status |
 | [Product/component/reaction database](PRODUCT_REACTION_DATABASE_FINDINGS.md) | Additional APVMA, soil-fate, PubChem and model datasets; SQLite/CSV product links, acquired reaction catalogue, qualified impacts and coverage gaps |
 | [Linked CSV and SQLite datasets](LINKED_DATASET_FINDINGS.md) | Acquired composition, toxicology, residue-monitoring and reaction data; checked identifiers, source grains, SQL examples and unresolved applicability |
 | [Product, fruit and health chain](PRODUCT_FRUIT_HEALTH_CHAIN_FINDINGS.md) | Integrated 70-product/122-declaration/2,415-pair EDA, substance health endpoints, conditional interactions and traceable fruit-to-human evidence gaps |
